@@ -1,12 +1,63 @@
 {
-  "updatedAt": "2026-11-28T08:42:17.225Z",
+  "updatedAt": "2026-11-29T08:21:25.353Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
+    {
+      "title": "瑞典新設診所提供自閉症及ADHD重新評估",
+      "url": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-11-28T16:12:29.000Z",
+      "summary": "BBC採訪維爾達，她表示診斷移除後很開心，因為她以前「不認識自己」，未察覺自己有自閉症。",
+      "sourceName": "BBC 新聞（健康）",
+      "sourceId": "bbc-health",
+      "images": [
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3284/live/be4ba240-eb43-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Vilda, who had her autism diagnosis removed"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e73/live/90642570-ea33-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Volodymyr Zelensky in a gold and blue ballroom."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3aac/live/db690eb0-ea73-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Stephen Crean shown on CCTV tackling the Huntingdon train attacker"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0d72/live/05be88a0-ea67-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Catherine during roundtable discussion, seeing sitting by a window"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4834/live/cb627900-ea8e-11f1-99b6-a35a62fa4264.png",
+          "alt": "Left, a woman in a cream jacket. Right, Nick Beake."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cda3/live/d6364450-ea2b-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Two people wade through waist-high flood water on a street."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/52d5/live/d4056860-e96c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Left, UGC of the blaze. Right, two burned out cars."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ab64/live/3e820a50-e8f4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Gordon Ramsay and the Stig in a fast car."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7c45/live/c86e5fb0-e8b4-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Laura Bicker on the left and Pakistani astronaut Muhammad Zeeshan Ali on the right"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9a39/live/eef14440-e89b-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Composite image of Beau Lamarre holding up a surfboard bag in a shop, and Beau Lamarre dressed as an UberEats rider on a Sydney street"
+        }
+      ],
+      "featured": true
+    },
     {
       "title": "數千人等候ADHD及自閉症評估，長輪候被形容為「一場悲劇」",
       "url": "https://www.bbc.co.uk/news/articles/ckvg6gyddx5vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T11:23:54.000Z",
-      "summary": "全科醫生警告，ADHD及自閉症評估輪候時間漫長，最需要接受評估的人士反而未能獲得診斷。",
+      "summary": "全科醫生警告，ADHD及自閉症評估輪候時間太長，令最有需要人士未能獲得診斷。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -31,35 +82,35 @@
           "alt": "Mother Abbie McNeill has long, blonde hair and is wearing a dark green, V-neck jumper and a silver necklace. She is looking at her son Dalton, who is cuddled into her and has short, wavy, blond hair. Dalton is wearing a purple and green knitted jumper and has a dummy in his mouth."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fe79/live/f71b1760-e9bb-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "The Premier League footballer allergic to grass..."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d6d1/live/a4d9ca90-ebc4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Carly Rae Jepsen has red hair and wearing a jumper"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c0a0/live/1d9463e0-eaf4-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Jack Thomas has his arm around June Thomas"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/384b/live/44bfaed0-ebca-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mike Love during an interview wears a tshirt saying &#x27;50th&#x27;"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/afe1/live/1d053480-eafa-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A man holds his son&#x27;s hands up both looking happy"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a777/live/eb846af0-ebc3-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "A weather presenter stands in front of a weather board"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/036b/live/552a4a40-eaae-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Concert-goers at the Co-Op Live"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a8b9/live/619ad350-ebc4-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "A woman during an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5b15/live/0a703790-ea6c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A young Asian woman suffering from a cold, blowing her nose with a paper tissue while sitting on bed wrapped in a blanket."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1902/live/de1575b0-eb52-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Joe Inwood, a man with short grey hair, wearing a suit and shirt with his hands clasped in front of him"
         }
       ],
-      "featured": true
+      "featured": false
     },
     {
-      "title": "為何在英國國民健康服務體系取得ADHD或自閉症診斷如此困難？",
+      "title": "為何在NHS取得ADHD或自閉症診斷如此困難？",
       "url": "https://www.bbc.co.uk/news/videos/c3j4rwxr1zgyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T08:44:13.000Z",
-      "summary": "Lynne Balmain表示，等待ADHD評估不但造成經濟壓力，也影響她的心理健康及生活質素。",
-      "sourceName": "BBC 新聞（健康）",
-      "sourceId": "bbc-health",
+      "summary": "萊恩鮑爾梅因稱，等待ADHD評估不但造成經濟壓力，也影響其精神健康及身心狀況。",
+      "sourceName": "BBC 新聞（障礙）",
+      "sourceId": "bbc-disability",
       "images": [
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/85a2/live/358e2e50-e972-11f1-99b6-a35a62fa4264.jpg",
@@ -108,7 +159,7 @@
       "title": "英國、法國及德國推出全新游泳賽事",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "Aquatics GB與法國及德國合辦新的三國盃賽事，並表示是時候讓「頂尖游泳競爭進化」。",
+      "summary": "英國游泳協會聯同法國及德國舉辦三國盃，指是時候讓「頂級游泳比賽Evolve」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -117,49 +168,49 @@
           "alt": "Adam Peaty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e383/live/6bcd92b0-e9ab-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Pascal Gross smiles in a green Brighton tracksuit"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6b07/live/fd1ce080-eb82-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Danny Murphy talking during Match of the Day"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/74f4/live/b3a0c4c0-ea7f-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Gary Wilson"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9789/live/b582b0d0-eb53-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino and Jason Mohammad"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5a3/live/55a14ed0-ea89-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Roberto de Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0bfb/live/822dbc30-eb5c-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Aaron McLean talks about Manchester United players"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67a3/live/bca6dde0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/09c4/live/13aaa940-eb3d-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Senne Lammens, Mauricio Pochettino &amp; Kasper Schmeichel"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fe79/live/f71b1760-e9bb-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "The Premier League footballer allergic to grass..."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a7df/live/51bdfd40-eb51-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman &amp; Chris Jones"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f18/live/77f38760-ea83-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Marc Marquez reveals reasons behind retirement"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f671/live/5fa5e9f0-eb3c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Andrew Mehrtens"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2298/live/cac18cd0-ea88-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Ryan Harrison explains the latest tennis doubles drama involving his brother Christian."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a4d/live/b258fc10-eb3b-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Fin Smith"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5897/live/7e20b3c0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Mauricio Pochettino: &#x27;I am not nice&#x27;"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bab3/live/8afc3ce0-ea91-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Moyes and Andoni Iraola"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f419/live/27813820-ea71-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Michael Vaughan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/172f/live/812577e0-e983-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Fiona the hippo and FC Cincinnati logo"
         }
       ],
       "featured": false
     },
     {
-      "title": "史丹福科學家發現ADHD及焦慮症背後有三種隱藏腦類型",
+      "title": "史丹福科學家發現ADHD及焦慮症背後有三種隱藏腦部類型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童的腦部掃描，揭示ADHD及焦慮症背後三種不符傳統診斷的腦部類型。這些隱藏的生物模式可於診斷前出現，或有助及早發現及提供更有效、個人化的治療。",
+      "summary": "史丹福以人工智能分析數千名兒童腦部掃描，發現ADHD及焦慮症背後有三種腦部類型，能在診斷前出現，或有助及早識別及提供更有效個人化治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -175,10 +226,10 @@
       "featured": false
     },
     {
-      "title": "福利檢討建議加快向部分殘疾人士發放款項",
+      "title": "福利檢討建議加快向部分殘疾人士支付款項",
       "url": "https://www.bbc.co.uk/news/articles/cvx2xjed2r3ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-24T10:04:13.000Z",
-      "summary": "Timms檢討將建議病情嚴重人士毋須再接受評估，才可繼續領取個人獨立預付款（Pip）。",
+      "summary": "蒂姆斯檢討將建議，病情嚴重者毋須再接受評估便可繼續領取個人獨立付款。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -203,33 +254,33 @@
           "alt": "A man and a woman wearing hard hats, safety glasses and high-visibility workwear stand beside large industrial machinery inside a factory. One person holds a tablet while the other points towards equipment on a metal workbench."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fe79/live/f71b1760-e9bb-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "The Premier League footballer allergic to grass..."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d6d1/live/a4d9ca90-ebc4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Carly Rae Jepsen has red hair and wearing a jumper"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c0a0/live/1d9463e0-eaf4-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Jack Thomas has his arm around June Thomas"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/384b/live/44bfaed0-ebca-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mike Love during an interview wears a tshirt saying &#x27;50th&#x27;"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/afe1/live/1d053480-eafa-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A man holds his son&#x27;s hands up both looking happy"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a777/live/eb846af0-ebc3-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "A weather presenter stands in front of a weather board"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/036b/live/552a4a40-eaae-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Concert-goers at the Co-Op Live"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a8b9/live/619ad350-ebc4-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "A woman during an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5b15/live/0a703790-ea6c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A young Asian woman suffering from a cold, blowing her nose with a paper tissue while sitting on bed wrapped in a blanket."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1902/live/de1575b0-eb52-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Joe Inwood, a man with short grey hair, wearing a suit and shirt with his hands clasped in front of him"
         }
       ],
       "featured": false
     },
     {
-      "title": "為何更多年輕蘇格蘭人申領殘疾津貼？",
+      "title": "為何更多年輕蘇格蘭人申領殘疾福利？",
       "url": "https://www.bbc.co.uk/news/articles/cw8r7kmgd8dxo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-22T09:28:24.000Z",
-      "summary": "新冠疫情後，蘇格蘭申領殘疾津貼的人數急升，原因何在？",
+      "summary": "自新冠疫情以來，蘇格蘭申領殘疾福利的人數急升，原因何在？",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -258,29 +309,29 @@
           "alt": "An image of Mairi McAllan - a young woman with shoulder-length brown hair, wearing a bright pink blazer - speaking in the Scottish Parliament chamber"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fe79/live/f71b1760-e9bb-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "The Premier League footballer allergic to grass..."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d6d1/live/a4d9ca90-ebc4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Carly Rae Jepsen has red hair and wearing a jumper"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c0a0/live/1d9463e0-eaf4-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Jack Thomas has his arm around June Thomas"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/384b/live/44bfaed0-ebca-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mike Love during an interview wears a tshirt saying &#x27;50th&#x27;"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/afe1/live/1d053480-eafa-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A man holds his son&#x27;s hands up both looking happy"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a777/live/eb846af0-ebc3-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "A weather presenter stands in front of a weather board"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/036b/live/552a4a40-eaae-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Concert-goers at the Co-Op Live"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a8b9/live/619ad350-ebc4-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "A woman during an interview"
         }
       ],
       "featured": false
     },
     {
-      "title": "曼徹斯特轉籍激勵獎牌收穫——摩根",
+      "title": "摩頓搬遷激勵摘牌佳績——摩根",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-19T17:32:21.000Z",
-      "summary": "什羅普郡游泳選手奧利・摩根表示，轉到曼徹斯特後，有助他重拾奪牌狀態。",
+      "summary": "什羅普郡游泳選手奧利・摩根表示，搬到摩頓有助激勵自己重拾奪牌佳態。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -289,100 +340,49 @@
           "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e383/live/6bcd92b0-e9ab-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Pascal Gross smiles in a green Brighton tracksuit"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6b07/live/fd1ce080-eb82-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Danny Murphy talking during Match of the Day"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/74f4/live/b3a0c4c0-ea7f-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Gary Wilson"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9789/live/b582b0d0-eb53-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino and Jason Mohammad"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5a3/live/55a14ed0-ea89-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Roberto de Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0bfb/live/822dbc30-eb5c-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Aaron McLean talks about Manchester United players"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67a3/live/bca6dde0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/09c4/live/13aaa940-eb3d-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Senne Lammens, Mauricio Pochettino &amp; Kasper Schmeichel"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fe79/live/f71b1760-e9bb-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "The Premier League footballer allergic to grass..."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a7df/live/51bdfd40-eb51-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman &amp; Chris Jones"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f18/live/77f38760-ea83-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Marc Marquez reveals reasons behind retirement"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f671/live/5fa5e9f0-eb3c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Andrew Mehrtens"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2298/live/cac18cd0-ea88-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Ryan Harrison explains the latest tennis doubles drama involving his brother Christian."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a4d/live/b258fc10-eb3b-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Fin Smith"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5897/live/7e20b3c0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Mauricio Pochettino: &#x27;I am not nice&#x27;"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bab3/live/8afc3ce0-ea91-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Moyes and Andoni Iraola"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f419/live/27813820-ea71-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Michael Vaughan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/172f/live/812577e0-e983-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Fiona the hippo and FC Cincinnati logo"
         }
       ],
       "featured": false
     },
     {
-      "title": "幫助特殊教育需要兒童的羊駝農場",
-      "url": "https://www.bbc.co.uk/news/videos/cmj6lzll35gjo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-18T10:15:53.000Z",
-      "summary": "一名患有自閉症及注意力缺陷多動症的男孩，將自家羊駝農場打造成其他特殊教育需要兒童的安全天地。",
-      "sourceName": "BBC 新聞（障礙）",
-      "sourceId": "bbc-disability",
-      "images": [
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9245/live/c3b356e0-e299-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "An alpaca is looking at the camera. Another is eating."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e73/live/90642570-ea33-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Volodymyr Zelensky in a gold and blue ballroom."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3aac/live/db690eb0-ea73-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Stephen Crean shown on CCTV tackling the Huntingdon train attacker"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0d72/live/05be88a0-ea67-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Catherine during roundtable discussion, seeing sitting by a window"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4834/live/cb627900-ea8e-11f1-99b6-a35a62fa4264.png",
-          "alt": "Left, a woman in a cream jacket. Right, Nick Beake."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cda3/live/d6364450-ea2b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Two people wade through waist-high flood water on a street."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/52d5/live/d4056860-e96c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Left, UGC of the blaze. Right, two burned out cars."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ab64/live/3e820a50-e8f4-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Gordon Ramsay and the Stig in a fast car."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7c45/live/c86e5fb0-e8b4-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Laura Bicker on the left and Pakistani astronaut Muhammad Zeeshan Ali on the right"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9a39/live/eef14440-e89b-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Composite image of Beau Lamarre holding up a surfboard bag in a shop, and Beau Lamarre dressed as an UberEats rider on a Sydney street"
-        }
-      ],
-      "featured": false
-    },
-    {
-      "title": "拉姆齊－皮蒂領銜復出國際游泳聯盟避免操之過急",
+      "title": "拉姆塞－皮蒂領銜，復活的國際游泳聯盟慎勿操之過急",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ck1wvzryg015o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-17T17:17:18.000Z",
-      "summary": "亞當・拉姆齊－皮蒂將領銜國際游泳聯盟復出的全明星賽；主辦方承諾在過往財務問題後不會「過度操縱」。",
+      "summary": "亞當・拉姆塞－皮蒂將領銜國際游泳聯盟復出明星賽；主辦方吸取過往財政問題，誓言不會「操之過急」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -391,49 +391,49 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e383/live/6bcd92b0-e9ab-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Pascal Gross smiles in a green Brighton tracksuit"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6b07/live/fd1ce080-eb82-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Danny Murphy talking during Match of the Day"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/74f4/live/b3a0c4c0-ea7f-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Gary Wilson"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9789/live/b582b0d0-eb53-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino and Jason Mohammad"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5a3/live/55a14ed0-ea89-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Roberto de Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0bfb/live/822dbc30-eb5c-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Aaron McLean talks about Manchester United players"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67a3/live/bca6dde0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/09c4/live/13aaa940-eb3d-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Senne Lammens, Mauricio Pochettino &amp; Kasper Schmeichel"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fe79/live/f71b1760-e9bb-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "The Premier League footballer allergic to grass..."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a7df/live/51bdfd40-eb51-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman &amp; Chris Jones"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f18/live/77f38760-ea83-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Marc Marquez reveals reasons behind retirement"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f671/live/5fa5e9f0-eb3c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Andrew Mehrtens"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2298/live/cac18cd0-ea88-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Ryan Harrison explains the latest tennis doubles drama involving his brother Christian."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a4d/live/b258fc10-eb3b-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Fin Smith"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5897/live/7e20b3c0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Mauricio Pochettino: &#x27;I am not nice&#x27;"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bab3/live/8afc3ce0-ea91-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Moyes and Andoni Iraola"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f419/live/27813820-ea71-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Michael Vaughan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/172f/live/812577e0-e983-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Fiona the hippo and FC Cincinnati logo"
         }
       ],
       "featured": false
     },
     {
-      "title": "南非游泳總會主席：史密斯轉投荷蘭令人Sad",
+      "title": "南非游泳主席稱史密斯轉投荷蘭令人傷心",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmy86x3y5dd8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-12T11:40:04.000Z",
-      "summary": "塔佳娜・史密斯決定轉投荷蘭，南非游泳總會主席表示對此感到「Sad」。",
+      "summary": "南非游泳聯合會主席表示，塔季揚娜・史密斯決定轉為代表荷蘭參賽，對南非而言令人「傷心」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -442,49 +442,49 @@
           "alt": "Tatjana Smith poses on the podium after winning women’s 100m breaststroke gold at the Paris 2024 Olympic Games"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e383/live/6bcd92b0-e9ab-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Pascal Gross smiles in a green Brighton tracksuit"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6b07/live/fd1ce080-eb82-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Danny Murphy talking during Match of the Day"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/74f4/live/b3a0c4c0-ea7f-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Gary Wilson"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9789/live/b582b0d0-eb53-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino and Jason Mohammad"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5a3/live/55a14ed0-ea89-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Roberto de Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0bfb/live/822dbc30-eb5c-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Aaron McLean talks about Manchester United players"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67a3/live/bca6dde0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/09c4/live/13aaa940-eb3d-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Senne Lammens, Mauricio Pochettino &amp; Kasper Schmeichel"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fe79/live/f71b1760-e9bb-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "The Premier League footballer allergic to grass..."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a7df/live/51bdfd40-eb51-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman &amp; Chris Jones"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f18/live/77f38760-ea83-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Marc Marquez reveals reasons behind retirement"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f671/live/5fa5e9f0-eb3c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Andrew Mehrtens"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2298/live/cac18cd0-ea88-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Ryan Harrison explains the latest tennis doubles drama involving his brother Christian."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a4d/live/b258fc10-eb3b-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Fin Smith"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5897/live/7e20b3c0-ea7d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Mauricio Pochettino: &#x27;I am not nice&#x27;"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bab3/live/8afc3ce0-ea91-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Moyes and Andoni Iraola"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f419/live/27813820-ea71-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Michael Vaughan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/172f/live/812577e0-e983-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Fiona the hippo and FC Cincinnati logo"
         }
       ],
       "featured": false
     },
     {
-      "title": "「就像我的哥哥們一樣」：腦麻痺男孩利用眼動追蹤技術通過英國普通中學考試",
+      "title": "「就像我的哥哥們一樣」：腦麻痺男孩利用眼動追蹤技術通過英國普通中等教育證書考試",
       "url": "https://www.theguardian.com/education/2026/oct/02/patrick-mccabe-success-cheshire-reveals-limits-send-tech",
       "publishedAt": "2026-10-02T17:18:06.000Z",
-      "summary": "Patrick McCabe在切郡法利布魯姆學院以眼動追蹤技術應試，並通過GCSE。他以輪椅代步，校友協助他移動，展現特殊教育及殘障支援系統的局限與可能。",
+      "summary": "派特里克·麥凱布在法利布魯姆學院以眼動追蹤技術協助完成課業並通過GCSE考試。他的經歷既突顯特殊教育及disabled制度的限制，也展示其可能性。",
       "sourceName": "《衛報》教育",
       "sourceId": "guardian-education",
       "images": [
@@ -532,10 +532,10 @@
       "featured": false
     },
     {
-      "title": "研究190萬人：ADHD與腸胃問題存在顯著關聯",
+      "title": "研究190萬人發現ADHD與腸胃問題存在顯著關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的資料，發現ADHD患者出現消化問題的比率顯著較高，其中便秘風險近乎倍增、腸躁症風險高58%，遺尿症風險則超過四倍。",
+      "summary": "研究人員分析逾190萬人的資料，發現ADHD與較高比率的消化問題相關。ADHD患者便秘機率接近兩倍，腸躁症機率高58%，遺糞症機率則超過四倍。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -551,10 +551,10 @@
       "featured": false
     },
     {
-      "title": "從小具備ADHD特徵的隱藏健康影響",
+      "title": "自小具備ADHD特徵的隱藏健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年、涵蓋近萬人的研究顯示，兒童時期的ADHD特徵可能帶來遠超學業及行為的後果。10歲時有明顯ADHD特徵者，到了中年較可能出现多種健康問題及健康相關殘障。",
+      "summary": "一項歷時數十年的大型研究顯示，兒童階段的ADHD特徵可能影響日後身心健康。研究追蹤近1.1萬人至中年，發現10歲時有明顯ADHD特徵者，日後出現多種健康問題及健康相關殘障的機率較高。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -570,10 +570,10 @@
       "featured": false
     },
     {
-      "title": "研究發現ADHD的強項與更佳心理健康有關",
+      "title": "研究發現ADHD的強項與較佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示ADHD較明亮的一面：成年人如能認識並運用自身強項，便會較快樂、健康及壓力較低。ADHD患者較常視創意、幽默及高度專注等特徵為個人優點，而運用這些強項與較佳生活質素及較少精神健康問題有關。",
+      "summary": "新研究顯示ADHD較光明的一面：成年ADHD患者若能認識並運用自己的強項，往往更開心、更健康，压力亦較低。運用創意、幽默及高度专注等特徵，與較佳生活質素及較少心理健康問題相關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -589,10 +589,10 @@
       "featured": false
     },
     {
-      "title": "機構警告：多國未能防止兒童遭受暴力",
+      "title": "各國未能防止兒童遭受暴力，機構發出警告",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球約半數兒童，即每年近10億人，遭受身體、性或心理暴力，並因而受傷、殘疾甚至死亡。世界衛生組織、聯合國兒童基金會等機構指出，各國未能落實既有的兒童保護策略。",
+      "summary": "各國未能執行既有兒童保護策略，導致全球每年約一半兒童、即約10億人遭受身體、性或心理暴力，並因而受傷、殘障甚至死亡。世界衛生組織、UNICEF等機構發布新報告作出警告。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -612,10 +612,10 @@
       "featured": false
     },
     {
-      "title": "為面對疾病死亡威脅的1100萬名兒童帶來希望",
+      "title": "為1100萬面臨疾病死亡威脅的兒童帶來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向，匯集減少兒童死亡及長期殘疾的關鍵措施，並旨在減少每年140萬名青少年的死亡。去年兒童及青少年的死亡人數是前年的兩倍……",
+      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向，結合多項措施，以減少兒童死亡及長期殘疾，並每年減少140萬名青少年死亡。去年死亡兒童及青少年人數增至前年的兩倍。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
