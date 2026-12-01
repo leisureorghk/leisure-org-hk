@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30T09:30:17.495Z",
+  "updatedAt": "2026-12-01T17:02:44.857Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "「有人說我不配領取 Pip」——殘疾權益倡議者憂慮福利改革辯論",
+      "title": "「有人說我配不上領取私人住房津貼（Pip）」——殘疾權益倡議者憂慮福利改革辯論",
       "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T14:57:13.000Z",
-      "summary": "Cerys Davage 表示，社會公眾對領取 Pip 人士的態度日益敵視。",
+      "summary": "Cerys Davage表示，社會大眾對領取Pip人士的態度愈來愈敵視。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -35,35 +35,59 @@
           "alt": "A teenager smiles at the camera, she is driving a boat and is wearing a coat with an illuminous hood."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cbb7/live/b7b26790-ec4f-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Alberto Nunez Feijoo at podium"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ca9a/live/4fee4620-ed9d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A BBC reporter confronts a woman wearing a puffer coat holding a large microphone."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a83c/live/17526360-ec20-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "The Princess of Wales wearing a cap with her hair tied back, with mountains in the background"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cf77/live/48514900-ed96-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Jason Wilcox stands with his arms folded wearing a suit and red tie."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/34d7/live/b8813630-ec84-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Man looks at camera in disbelief while wearing device that stops his tics"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e004/live/243d5250-ed93-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A laptop with a smartphone displaying the words ‘Netflix’ placed on top of it, with a pair of headphones on the phone’s screen."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/653d/live/3ce2c9d0-ec84-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Two women riding bicycles. The women in the foregroud to the right has blinde hair and sungkasses and the woman in the background to the left has dark hair and sunglasses."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6a32/live/ed4cbf30-ed81-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "The Channel 4 logo"
         }
       ],
       "featured": false
     },
     {
-      "title": "瑞典新診所提供自閉症及 ADHD 重新評估",
+      "title": "瑞典新設診所提供自閉症及ADHD重新評估服務",
       "url": "https://www.bbc.co.uk/news/videos/c54gnv8gvg47o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-28T16:12:29.000Z",
-      "summary": "BBC 採訪 Vilda，她表示原本不認為自己是自閉症患者，並很高興診斷已被移除。",
+      "summary": "BBC採訪Vilda；她表示原本不認為自己是自閉症患者，並對診斷獲撤銷感到欣慰。",
       "sourceName": "BBC 新聞（健康）",
       "sourceId": "bbc-health",
       "images": [
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3284/live/be4ba240-eb43-11f1-a094-5fdc692f3e33.jpg",
           "alt": "Vilda, who had her autism diagnosis removed"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c877/live/8680cba0-ed6a-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Singer Rihanna holds up her hand near her head as she speaks into a hand-held microphone on a stage."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6732/live/9fd22530-ecf8-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "On the left, Anna Hollian. On the right, Rodrigo Duterte"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5b22/live/16794f20-ece9-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Supporters of the Spanish People&#x27;s Party (PP) celebrate the party&#x27;s victory in the general elections outside the party&#x27;s national headquarters on Calle Genova in Madrid, Spain, on November 29, 2026."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Left, Xi Jinping, Middle, Laura Bicker, Right, Kim Jong Un."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/32bb/live/d6874280-ecf4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "A semi-truck and a vehicle are seen almost crashing."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
+          "alt": "A split screen of a BBC reporter speaking at night next to a group of people celebrating and waving Spanish flags"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9884/live/3af31590-ebc5-11f1-99b6-a35a62fa4264.jpg",
@@ -76,39 +100,15 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e73/live/90642570-ea33-11f1-99b6-a35a62fa4264.jpg",
           "alt": "Volodymyr Zelensky in a gold and blue ballroom."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3aac/live/db690eb0-ea73-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Stephen Crean shown on CCTV tackling the Huntingdon train attacker"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0d72/live/05be88a0-ea67-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Catherine during roundtable discussion, seeing sitting by a window"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4834/live/cb627900-ea8e-11f1-99b6-a35a62fa4264.png",
-          "alt": "Left, a woman in a cream jacket. Right, Nick Beake."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cda3/live/d6364450-ea2b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Two people wade through waist-high flood water on a street."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/52d5/live/d4056860-e96c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Left, UGC of the blaze. Right, two burned out cars."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ab64/live/3e820a50-e8f4-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Gordon Ramsay and the Stig in a fast car."
         }
       ],
       "featured": true
     },
     {
-      "title": "輪候時間長是「一場悲劇」，數千人尋求 ADHD 及自閉症評估",
+      "title": "數千人輪候ADHD及自閉症評估，長輪候時間「是一場悲劇」",
       "url": "https://www.bbc.co.uk/news/articles/ckvg6gyddx5vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T11:23:54.000Z",
-      "summary": "全科醫生警告，ADHD 和自閉症評估輪候時間長，最有需要的人士未能獲得檢視。",
+      "summary": "全科醫生警告，ADHD及自閉症評估輪候時間長，導致最有需要的人士未能獲得診斷。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -133,39 +133,63 @@
           "alt": "Mother Abbie McNeill has long, blonde hair and is wearing a dark green, V-neck jumper and a silver necklace. She is looking at her son Dalton, who is cuddled into her and has short, wavy, blond hair. Dalton is wearing a purple and green knitted jumper and has a dummy in his mouth."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a83c/live/17526360-ec20-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "The Princess of Wales wearing a cap with her hair tied back, with mountains in the background"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ca9a/live/4fee4620-ed9d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A BBC reporter confronts a woman wearing a puffer coat holding a large microphone."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/34d7/live/b8813630-ec84-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Man looks at camera in disbelief while wearing device that stops his tics"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cf77/live/48514900-ed96-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Jason Wilcox stands with his arms folded wearing a suit and red tie."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/653d/live/3ce2c9d0-ec84-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Two women riding bicycles. The women in the foregroud to the right has blinde hair and sungkasses and the woman in the background to the left has dark hair and sunglasses."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e004/live/243d5250-ed93-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A laptop with a smartphone displaying the words ‘Netflix’ placed on top of it, with a pair of headphones on the phone’s screen."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9788/live/e5825cb0-ec0a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Huw Edwards, a man with short grey hair, looks at the camera, dressed in a white shirt and dark blue cardigan."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6a32/live/ed4cbf30-ed81-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "The Channel 4 logo"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d6d1/live/a4d9ca90-ebc4-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Carly Rae Jepsen has red hair and wearing a jumper"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b03c/live/c16b72c0-ed5a-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Huw Edwards wearing sunglasses outside court."
         }
       ],
       "featured": false
     },
     {
-      "title": "為何在 NHS 取得 ADHD 或自閉症診斷如此困難？",
+      "title": "為何在英國國民保健署（NHS）取得ADHD或自閉症診斷如此困難？",
       "url": "https://www.bbc.co.uk/news/videos/c3j4rwxr1zgyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T08:44:13.000Z",
-      "summary": "Lynne Balmain 說，輪候 ADHD 評估不僅造成經濟壓力，也影響她的心理健康與身心狀況。",
+      "summary": "Lynne Balmain表示，等待ADHD評估不僅造成經濟壓力，也影響其精神健康及身心福祉。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/85a2/live/358e2e50-e972-11f1-99b6-a35a62fa4264.jpg",
           "alt": "Splitscreen showing a head and shoulders shot of a blonde woman with glasses in the top half, and a woman wearing black looking through papers on a sofa in the bottom half."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c877/live/8680cba0-ed6a-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Singer Rihanna holds up her hand near her head as she speaks into a hand-held microphone on a stage."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6732/live/9fd22530-ecf8-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "On the left, Anna Hollian. On the right, Rodrigo Duterte"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5b22/live/16794f20-ece9-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Supporters of the Spanish People&#x27;s Party (PP) celebrate the party&#x27;s victory in the general elections outside the party&#x27;s national headquarters on Calle Genova in Madrid, Spain, on November 29, 2026."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Left, Xi Jinping, Middle, Laura Bicker, Right, Kim Jong Un."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/32bb/live/d6874280-ecf4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "A semi-truck and a vehicle are seen almost crashing."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
+          "alt": "A split screen of a BBC reporter speaking at night next to a group of people celebrating and waving Spanish flags"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9884/live/3af31590-ebc5-11f1-99b6-a35a62fa4264.jpg",
@@ -178,30 +202,6 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e73/live/90642570-ea33-11f1-99b6-a35a62fa4264.jpg",
           "alt": "Volodymyr Zelensky in a gold and blue ballroom."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3aac/live/db690eb0-ea73-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Stephen Crean shown on CCTV tackling the Huntingdon train attacker"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0d72/live/05be88a0-ea67-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Catherine during roundtable discussion, seeing sitting by a window"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4834/live/cb627900-ea8e-11f1-99b6-a35a62fa4264.png",
-          "alt": "Left, a woman in a cream jacket. Right, Nick Beake."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cda3/live/d6364450-ea2b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Two people wade through waist-high flood water on a street."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/52d5/live/d4056860-e96c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Left, UGC of the blaze. Right, two burned out cars."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ab64/live/3e820a50-e8f4-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Gordon Ramsay and the Stig in a fast car."
         }
       ],
       "featured": false
@@ -210,7 +210,7 @@
       "title": "英國、法國及德國推出全新游泳賽事",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "Aquatics GB 聯同法國及德國舉辦新的三國盃，並表示是時候讓「精英游泳比賽 evolve」。",
+      "summary": "英國游泳體協（Aquatics GB）聯同法國及德國籌辦三國盃，指是時候讓「頂尖游泳賽事Evolve（升級演變）」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -219,49 +219,49 @@
           "alt": "Adam Peaty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef30/live/8b935130-ec5c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Troy Deeney and his Team of the Week graphic"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b462/live/69816760-ed9e-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "VAR &#x27;still owe us a lot&#x27; - Arteta"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/32bb/live/3cd71730-ec1a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Matt Weston and Prince William"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/efba/live/9a2545c0-ed95-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jason Wilcox (right) and Bryan Mbeumo (left)"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a8b5/live/c6705cc0-ec99-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Arsenal fan MK"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f7c2/live/813a4830-ed90-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Jason Wilcox leaves Manchester United"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed5d/live/3bcc0ad0-ec51-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Kiernan Dewsbury-Hall playing for Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pqszl9.jpg",
+          "alt": "Man Utd fan Jay Motty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/035e/live/7bf96f60-ec1c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "LA FC&#x27;s Son Heung-Min celebrates after scoring against St. Louis City"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7206/live/02c69dc0-ed7a-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Enzo Maresca"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f77b/live/32999fa0-e773-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mortimer &amp; Whitehouse: Gone Christmas Fishing"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eec1/live/3dc16cd0-e75c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "BBC Women&#x27;s Football pundit and former England International Danielle Carter"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d4eb/live/e2fbada0-e9a0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Desert Island Discs: Ronnie O&#x27;Sullivan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f49a/live/fc2e7460-ed9c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Hull City fan Ryan Frankish"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea70/live/6807fbc0-ea46-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Rewarding"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d863/live/6f927150-ed79-11f1-a094-5fdc692f3e33.png",
+          "alt": "Maya Le Tissier talking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/images/ic/480x270/p0lmfqv8.jpg",
-          "alt": ""
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/33bb/live/34f9ba90-ed64-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "sami mokbel"
         }
       ],
       "featured": false
     },
     {
-      "title": "史丹福科學家發現ADHD與焦慮症背後隱藏三種腦部類型",
+      "title": "史丹福科學家發現隱藏於注意力不足過動症及焦慮症背後的三種腦部類型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "史丹福科學家利用人工智能分析數千名兒童的腦部掃描，發現ADHD與焦慮症背後有三種不同腦部類型，不易歸入傳統診斷。這些隱藏的生物特徵可能在診斷前出現，有助更早識別病情及提供更有效、個人化的治療。",
+      "summary": "一項以人工智能分析數千名兒童腦部掃描結果的研究，揭示了傳統診斷無法準確歸類、與注意力不足過動症及焦慮症相關的三種腦部類型。這些隱藏的生物特徵可能在診斷前出現，有助更早發現病情及提供更有效、個人化的治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -277,10 +277,10 @@
       "featured": false
     },
     {
-      "title": "福利檢討將建議加快向部分殘疾人士付款",
+      "title": "福利檢討將建議加快向部分殘疾人士發放款項",
       "url": "https://www.bbc.co.uk/news/articles/cvx2xjed2r3ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-24T10:04:13.000Z",
-      "summary": "蒂姆斯福利檢討將建議病情嚴重者毋須再接受資格覆核，便可繼續領取個人獨立預付款（Pip）。",
+      "summary": "蒂姆斯福利檢討將建議病情嚴重人士毋須再接受資格評審，便可繼續領取個人獨立預算（Pip）。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -305,33 +305,33 @@
           "alt": "A man and a woman wearing hard hats, safety glasses and high-visibility workwear stand beside large industrial machinery inside a factory. One person holds a tablet while the other points towards equipment on a metal workbench."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cbb7/live/b7b26790-ec4f-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Alberto Nunez Feijoo at podium"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ca9a/live/4fee4620-ed9d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A BBC reporter confronts a woman wearing a puffer coat holding a large microphone."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a83c/live/17526360-ec20-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "The Princess of Wales wearing a cap with her hair tied back, with mountains in the background"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cf77/live/48514900-ed96-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Jason Wilcox stands with his arms folded wearing a suit and red tie."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/34d7/live/b8813630-ec84-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Man looks at camera in disbelief while wearing device that stops his tics"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e004/live/243d5250-ed93-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A laptop with a smartphone displaying the words ‘Netflix’ placed on top of it, with a pair of headphones on the phone’s screen."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/653d/live/3ce2c9d0-ec84-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Two women riding bicycles. The women in the foregroud to the right has blinde hair and sungkasses and the woman in the background to the left has dark hair and sunglasses."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6a32/live/ed4cbf30-ed81-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "The Channel 4 logo"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9788/live/e5825cb0-ec0a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Huw Edwards, a man with short grey hair, looks at the camera, dressed in a white shirt and dark blue cardigan."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b03c/live/c16b72c0-ed5a-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Huw Edwards wearing sunglasses outside court."
         }
       ],
       "featured": false
     },
     {
-      "title": "莫頓稱搬到曼市促使自己重拾獎牌佳態",
+      "title": "摩甘：轉投曼徹斯特激勵自己重拾獎牌佳態",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-19T17:32:21.000Z",
-      "summary": "什羅普郡游泳選手奧利·莫頓表示，搬到曼徹斯特有助激勵自己重拾摘金狀態。",
+      "summary": "什羅普郡游泳選手奧利・摩甘表示，轉往曼徹斯特訓練有助激勵自己重拾奪牌佳態。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -340,49 +340,49 @@
           "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef30/live/8b935130-ec5c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Troy Deeney and his Team of the Week graphic"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b462/live/69816760-ed9e-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "VAR &#x27;still owe us a lot&#x27; - Arteta"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/32bb/live/3cd71730-ec1a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Matt Weston and Prince William"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/efba/live/9a2545c0-ed95-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jason Wilcox (right) and Bryan Mbeumo (left)"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a8b5/live/c6705cc0-ec99-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Arsenal fan MK"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f7c2/live/813a4830-ed90-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Jason Wilcox leaves Manchester United"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed5d/live/3bcc0ad0-ec51-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Kiernan Dewsbury-Hall playing for Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pqszl9.jpg",
+          "alt": "Man Utd fan Jay Motty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/035e/live/7bf96f60-ec1c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "LA FC&#x27;s Son Heung-Min celebrates after scoring against St. Louis City"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7206/live/02c69dc0-ed7a-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Enzo Maresca"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f77b/live/32999fa0-e773-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mortimer &amp; Whitehouse: Gone Christmas Fishing"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eec1/live/3dc16cd0-e75c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "BBC Women&#x27;s Football pundit and former England International Danielle Carter"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d4eb/live/e2fbada0-e9a0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Desert Island Discs: Ronnie O&#x27;Sullivan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f49a/live/fc2e7460-ed9c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Hull City fan Ryan Frankish"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea70/live/6807fbc0-ea46-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Rewarding"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d863/live/6f927150-ed79-11f1-a094-5fdc692f3e33.png",
+          "alt": "Maya Le Tissier talking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/images/ic/480x270/p0lmfqv8.jpg",
-          "alt": ""
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/33bb/live/34f9ba90-ed64-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "sami mokbel"
         }
       ],
       "featured": false
     },
     {
-      "title": "拉姆塞－皮蒂領銜，復興國際游泳聯盟慎防過度擴張",
+      "title": "拉姆塞－皮蒂領銜，復活的國際游泳聯賽慎防操之過急",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ck1wvzryg015o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-17T17:17:18.000Z",
-      "summary": "亞當·拉姆塞－皮蒂將領銜國際游泳聯盟重開的明星賽；主辦方承諾不會因過往財務問題而「過度擴張」。",
+      "summary": "亞當・拉姆塞－皮蒂將領銜國際游泳聯賽復出的明星賽；主辦方承諾吸取過往財務問題的教訓，不會讓賽事規模過度膨脹。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -391,49 +391,49 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef30/live/8b935130-ec5c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Troy Deeney and his Team of the Week graphic"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b462/live/69816760-ed9e-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "VAR &#x27;still owe us a lot&#x27; - Arteta"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/32bb/live/3cd71730-ec1a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Matt Weston and Prince William"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/efba/live/9a2545c0-ed95-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jason Wilcox (right) and Bryan Mbeumo (left)"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a8b5/live/c6705cc0-ec99-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Arsenal fan MK"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f7c2/live/813a4830-ed90-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Jason Wilcox leaves Manchester United"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed5d/live/3bcc0ad0-ec51-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Kiernan Dewsbury-Hall playing for Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pqszl9.jpg",
+          "alt": "Man Utd fan Jay Motty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/035e/live/7bf96f60-ec1c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "LA FC&#x27;s Son Heung-Min celebrates after scoring against St. Louis City"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7206/live/02c69dc0-ed7a-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Enzo Maresca"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f77b/live/32999fa0-e773-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mortimer &amp; Whitehouse: Gone Christmas Fishing"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eec1/live/3dc16cd0-e75c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "BBC Women&#x27;s Football pundit and former England International Danielle Carter"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d4eb/live/e2fbada0-e9a0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Desert Island Discs: Ronnie O&#x27;Sullivan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f49a/live/fc2e7460-ed9c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Hull City fan Ryan Frankish"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea70/live/6807fbc0-ea46-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Rewarding"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d863/live/6f927150-ed79-11f1-a094-5fdc692f3e33.png",
+          "alt": "Maya Le Tissier talking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/images/ic/480x270/p0lmfqv8.jpg",
-          "alt": ""
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/33bb/live/34f9ba90-ed64-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "sami mokbel"
         }
       ],
       "featured": false
     },
     {
-      "title": "南非游泳總會主席：史密斯轉投荷蘭令人傷心",
+      "title": "南非泳協主席：史密斯轉投荷蘭令人沮喪",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmy86x3y5dd8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-12T11:40:04.000Z",
-      "summary": "塔佳娜·史密斯決定轉投荷蘭，對南非而言令人「傷心」，該國游泳聯合會主席如此表示。",
+      "summary": "塔季揚娜・史密斯決定轉投荷蘭代表出賽，南非游泳協會主席對此表示「令人沮喪」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -442,100 +442,49 @@
           "alt": "Tatjana Smith poses on the podium after winning women’s 100m breaststroke gold at the Paris 2024 Olympic Games"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef30/live/8b935130-ec5c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Troy Deeney and his Team of the Week graphic"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b462/live/69816760-ed9e-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "VAR &#x27;still owe us a lot&#x27; - Arteta"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/32bb/live/3cd71730-ec1a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Matt Weston and Prince William"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/efba/live/9a2545c0-ed95-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jason Wilcox (right) and Bryan Mbeumo (left)"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a8b5/live/c6705cc0-ec99-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Arsenal fan MK"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f7c2/live/813a4830-ed90-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Jason Wilcox leaves Manchester United"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed5d/live/3bcc0ad0-ec51-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Kiernan Dewsbury-Hall playing for Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pqszl9.jpg",
+          "alt": "Man Utd fan Jay Motty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/035e/live/7bf96f60-ec1c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "LA FC&#x27;s Son Heung-Min celebrates after scoring against St. Louis City"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7206/live/02c69dc0-ed7a-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Enzo Maresca"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/f77b/live/32999fa0-e773-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mortimer &amp; Whitehouse: Gone Christmas Fishing"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eec1/live/3dc16cd0-e75c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "BBC Women&#x27;s Football pundit and former England International Danielle Carter"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/d4eb/live/e2fbada0-e9a0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Desert Island Discs: Ronnie O&#x27;Sullivan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f49a/live/fc2e7460-ed9c-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Hull City fan Ryan Frankish"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/480/cpsprodpb/ea70/live/6807fbc0-ea46-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Rewarding"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d863/live/6f927150-ed79-11f1-a094-5fdc692f3e33.png",
+          "alt": "Maya Le Tissier talking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/images/ic/480x270/p0lmfqv8.jpg",
-          "alt": ""
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/33bb/live/34f9ba90-ed64-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "sami mokbel"
         }
       ],
       "featured": false
     },
     {
-      "title": "「就像我的哥哥們一樣」：腦癱男孩借助視線追蹤技術通過普通中學畢業考試",
-      "url": "https://www.theguardian.com/education/2026/oct/02/patrick-mccabe-success-cheshire-reveals-limits-send-tech",
-      "publishedAt": "2026-10-02T17:18:06.000Z",
-      "summary": "Patrick McCabe在切爾希爾郡法利布魯姆學院與同學一起上課。他的突破既反映特殊教育及殘疾支援制度的局限，也展示其可能性。",
-      "sourceName": "《衛報》教育",
-      "sourceId": "guardian-education",
-      "images": [
-        {
-          "src": "https://sb.scorecardresearch.com/p?c1=2&c2=6035250&cv=2.0&cj=1&cs_ucfr=0&comscorekw=education",
-          "alt": ""
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/99923f4b9bfb620979e6e17438032458fa5c7c82/548_0_7200_5760/master/7200.jpg?width=465&amp;dpr=1&amp;s=none&amp;crop=none",
-          "alt": "Patrick McCabe looking at a screen with eye-tracking technology"
-        },
-        {
-          "src": "https://i.guim.co.uk/img/uploads/2017/12/26/Sally_Weale,_L.png?width=75&amp;dpr=1&amp;s=none&amp;crop=none",
-          "alt": "Sally Weale"
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/1dbe465caf5cca192ea2ae8142df8b39e41e9461/492_182_6972_5578/master/6972.jpg?width=445&amp;dpr=1&amp;s=none&amp;crop=none",
-          "alt": "Patrick posing with Jo, who has her arm around him"
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/6bd29b468c296ab442b051545eaf98fb5430038d/448_345_6766_5413/master/6766.jpg?width=445&amp;dpr=1&amp;s=none&amp;crop=none",
-          "alt": "Patrick at school"
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/efd4be7a85fd7fb5118c712b7087c758bbf45e6b/0_0_1000_1000/1000.jpg?width=100&amp;dpr=2&amp;s=none&amp;crop=1%3A1",
-          "alt": ""
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/ca747e14b1c06a8b6394b4aa49604f00e1ad34ad/960_0_4800_3840/master/4800.jpg?width=220&amp;dpr=1&amp;s=none&amp;crop=5%3A4",
-          "alt": ""
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/d7ba6ce55486be5a3f55a3b38de77ab5e684df6a/550_182_6639_5311/master/6639.jpg?width=220&amp;dpr=1&amp;s=none&amp;crop=5%3A4",
-          "alt": ""
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/b31390076cd9ca56e6c7bd7a7d912bc359cff31f/507_0_2607_2086/master/2607.jpg?width=220&amp;dpr=1&amp;s=none&amp;crop=5%3A4",
-          "alt": ""
-        },
-        {
-          "src": "https://i.guim.co.uk/img/media/d63d715564d1687df57365133133995fe38521ba/342_0_2500_2000/master/2500.jpg?width=220&amp;dpr=1&amp;s=none&amp;crop=5%3A4",
-          "alt": ""
-        }
-      ],
-      "featured": false
-    },
-    {
-      "title": "190萬人研究發現注意力不足多動症與腸胃問題有顯著關聯",
+      "title": "研究 190 萬人發現 ADHD 與腸胃問題存在顯著關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究分析逾190萬人的資料，發現注意力不足多動症患者出現消化問題的機率顯著較高，包括便秘、腸躁症及糞便失禁。",
+      "summary": "研究人員分析逾 190 萬人的資料，發現 ADHD 與消化問題發生率大幅上升有關。ADHD 患者便秘機率接近兩倍、腸躁症機率高 58%，糞失禁機率更超過四倍。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -551,10 +500,10 @@
       "featured": false
     },
     {
-      "title": "帶著注意力不足多動症特徵長大的隱藏健康影響",
+      "title": "Growing up with ADHD traits 隱藏的健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，兒童期顯現的注意力不足多動症特徵，可能帶來超越學業與行為的長遠健康影響。",
+      "summary": "一項歷時數十年的的大型研究顯示，兒童时期的 ADHD 特徵可能帶來遠超校園與行為層面的後果。研究追蹤近 1.1 萬人由兒童時期至中年，發現 10 歲時有明顯 ADHD 特徵者，日後較易出現多項生理健康問題及健康相關殘疾。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -570,10 +519,10 @@
       "featured": false
     },
     {
-      "title": "研究發現注意力不足多動症的優勢有助改善心理健康",
+      "title": "研究發現 ADHD 的優點與更佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究顯示，成年人如能認識並運用自己在創意、幽默及高度集中等方面的優勢，往往更愉快、更健康，压力亦較少。",
+      "summary": "新研究揭示 ADHD 較光明的一面：成年人若能認識並運用自身優點，會更快乐、更健康，壓力亦較低。ADHD 患者較常將創意、幽默及高度專注視為個人優點，而運用這些優點與較佳生活質素及較少心理健康問題有關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -589,10 +538,10 @@
       "featured": false
     },
     {
-      "title": "多國未能防止暴力對待兒童，相關機構發出警告",
+      "title": "機構警告：各國未能防止兒童遭受暴力",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "世衞組織、兒童基金會及其他機構警告，全球約半數兒童每年遭受身體、性或心理暴力，各國未落實既定保護策略令人憂慮。",
+      "summary": "全球半數兒童每年約有 10 億人遭受身體、性或心理暴力，並因各國未落實既定保護策略而受傷、殘疾甚至死亡。這是世衛組織、聯合國兒童基金會等機構最新報告的發現。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -612,10 +561,10 @@
       "featured": false
     },
     {
-      "title": "為1100萬面臨疾病死亡威脅的兒童帶來希望",
+      "title": "1100萬名面臨疾病死亡的兒童迎來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會有力支持兒童及青少年健康的新策略方向，透過整合關鍵措施減少兒童死亡及長期殘疾，並致力於降低每年140萬宗青少年死亡個案。去年的兒童及青少年死亡人數是去年的兩倍",
+      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向，當中整合減少兒童死亡及長期殘疾的關鍵措施，並旨在每年減少 140 萬名青少年的死亡。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
