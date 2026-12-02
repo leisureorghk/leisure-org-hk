@@ -8,9 +8,10 @@
     <title>正向行為管理與 SEN 游泳課堂 | 新天地</title>
     <meta name="robots" content="noindex, nofollow">
     <link rel="icon" type="image/svg+xml" href="images/icons/app-icon.svg">
-    <link rel="stylesheet" href="css/style.css?v=20261030a">
+    <link rel="stylesheet" href="css/style.css?v=20261124c">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
     <div class="loading" id="loading"><div class="loading-spinner"></div></div>
     <div class="nav-backdrop" id="nav-backdrop"></div>
     <header class="header" id="header">
@@ -46,7 +47,7 @@
   · <button type="button" id="coach-page-logout" style="border:0;background:none;color:var(--ocean-blue);cursor:pointer;font:inherit;padding:0">登出</button>
 </div>
 <script>document.getElementById('coach-page-logout')?.addEventListener('click',function(){CoachGate&&CoachGate.logout();});</script>
-    <section class="page-header"><div class="container"><h1>正向行為與 SEN 游泳課堂</h1><p>行為是訊息：先理解原因，再調整環境與教學</p></div></section>
+    <section class="page-header" id="main-content"><div class="container"><h1>正向行為與 SEN 游泳課堂</h1><p>行為是訊息：先理解原因，再調整環境與教學</p></div></section>
 <div class="learn-hero"><figure>
 <img src="images/learn/hero-sen-adhd.webp" alt="共融插畫：教練以清晰結構與正向回饋引導孩子" width="960" height="540" loading="lazy" decoding="async">
 <figcaption>正向行為：清晰、簡潔、一致、可預測</figcaption>
@@ -105,10 +106,6 @@
             </div>
         </div>
     </footer>
-    <script src="js/site-ui.js?v=20261022b" defer></script>
-    <script src="js/share.js?v=20261021a" defer></script>
-    <script src="js/analytics.js?v=20260525a" defer></script>
-    <script src="js/security.js"></script>
     <script>
         const mobileMenuBtn=document.getElementById('mobile-menu-btn'),nav=document.getElementById('nav'),navBackdrop=document.getElementById('nav-backdrop'),navCloseBtn=document.getElementById('nav-close-btn');
         function openNav(){nav.classList.add('active');navBackdrop.classList.add('active');document.body.style.overflow='hidden';}
@@ -120,5 +117,9 @@
     
     <script src="js/coach-gate.js?v=20261027a"></script>
     <script>window.CoachGate&&CoachGate.requireCoachAccess();</script>
+    <script src="js/site-ui.js?v=20261022b" defer></script>
+    <script src="js/share.js?v=20261021a" defer></script>
+    <script src="js/analytics.js?v=20260525a" defer></script>
+    <script src="js/security.js"></script>
 </body>
 </html>

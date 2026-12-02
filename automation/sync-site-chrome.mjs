@@ -101,6 +101,34 @@ function bumpCss(html) {
   );
 }
 
+const SKIP_LINK =
+  '<a class="skip-link" href="#main-content">略過導覽，前往正文</a>';
+
+function ensureSkipLink(html) {
+  if (/class="skip-link"/i.test(html)) return html;
+  if (!/<body[^>]*>/i.test(html)) return html;
+  return html.replace(/<body([^>]*)>/i, `<body$1>\n    ${SKIP_LINK}`);
+}
+
+function ensureMainContentId(html) {
+  if (/\bid=["']main-content["']/i.test(html)) return html;
+  const targets = [
+    /(<section\s+class="hero"[^>]*)(>)/i,
+    /(<section\s+class="page-header"[^>]*)(>)/i,
+    /(<article\b[^>]*)(>)/i,
+    /(<div\s+class="article-body"[^>]*)(>)/i,
+  ];
+  for (const re of targets) {
+    if (re.test(html)) {
+      return html.replace(re, (m, open, close) => {
+        if (/\bid=/i.test(open)) return m;
+        return `${open} id="main-content"${close}`;
+      });
+    }
+  }
+  return html;
+}
+
 let n = 0;
 for (const file of listRootHtml()) {
   const fp = path.join(root, file);
@@ -125,6 +153,8 @@ for (const file of listRootHtml()) {
   html = replaceFooter(html, file);
   html = replaceScripts(html);
   html = bumpCss(html);
+  html = ensureSkipLink(html);
+  html = ensureMainContentId(html);
   fs.writeFileSync(fp, html, 'utf8');
   console.log('Synced', file);
   n++;

@@ -97,16 +97,19 @@ export function buildSearchIndex(rootDir = root) {
     const digest = JSON.parse(fs.readFileSync(digestPath, 'utf8'));
     for (const it of digest.items || []) {
       if (!it?.url) continue;
+      const slug = it.slug || '';
+      const rel = slug ? `digest/${slug}.html` : `digest-article.html?u=${encodeURIComponent(it.url)}`;
       pushItem(items, seen, {
         type: 'digest',
-        path: `digest-article.html?u=${encodeURIComponent(it.url)}`,
-        url: absUrl(site, `/digest-article.html?u=${encodeURIComponent(it.url)}`),
+        path: rel,
+        url: absUrl(site, `/${rel}`),
         title: it.title || '',
         description: it.summary || '',
         keywords: [it.sourceName, 'SEN游泳', '產業摘要'].filter(Boolean).join(', '),
         publishedAt: it.publishedAt,
         featured: !!it.featured,
         externalUrl: it.url,
+        slug: slug || undefined,
       });
     }
   }

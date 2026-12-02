@@ -1,5 +1,5 @@
-<!DOCTYPE html>
-<html lang="zh-TW">
+﻿<!DOCTYPE html>
+<html lang="zh-Hant-HK">
 <head>
     <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="線上預約新天地 SEN 游泳及多功能發展課程。自閉症、ADHD、讀寫障礙等學生均可查詢合適班別，WhatsApp 即時回覆。">
@@ -58,11 +58,12 @@
     <!-- /seo-jsonld -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="images/icons/app-icon.svg">
-    <link rel="stylesheet" href="css/style.css?v=20261030a">
+    <link rel="stylesheet" href="css/style.css?v=20261124c">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
     <div class="particles" aria-hidden="true">
         <div class="particle particle-1"></div><div class="particle particle-2"></div><div class="particle particle-3"></div>
         <div class="particle particle-4"></div><div class="particle particle-5"></div><div class="particle particle-6"></div>
@@ -102,7 +103,7 @@
         </div>
     </header>
 
-    <section class="page-header">
+    <section class="page-header" id="main-content">
         <div class="container">
             <h1>預約課程</h1>
             <p>預約合適課程，開始孩子的水中之旅</p>
@@ -178,17 +179,18 @@
         <div class="container">
             <div class="section-header">
                 <h2>填寫預約表格</h2>
-                <p>所有資料保密，僅用於預約安排</p>
+                <p>所有資料保密，僅用於預約安排。提交後會開啟 WhatsApp，把資料傳送給我們。</p>
             </div>
             <div class="reveal card" style="max-width: 750px; margin: 0 auto;">
-                <form id="bookingForm" class="booking-form">
+                <form id="bookingForm" class="booking-form" novalidate>
+                    <div id="booking-form-error" class="booking-form-error" role="alert" aria-live="polite" hidden></div>
                     <div class="form-group">
                         <label for="parent-name">家長姓名 *</label>
-                        <input type="text" id="parent-name" name="parent-name" required placeholder="請輸入家長姓名">
+                        <input type="text" id="parent-name" name="parent-name" required placeholder="請輸入家長姓名" autocomplete="name">
                     </div>
                     <div class="form-group">
                         <label for="phone">聯絡電話 *</label>
-                        <input type="tel" id="phone" name="phone" required placeholder="請輸入聯絡電話">
+                        <input type="tel" id="phone" name="phone" required placeholder="例如 97083907 或 +852 9708 3907" autocomplete="tel" inputmode="tel">
                     </div>
                     <div class="form-group">
                         <label for="email">電郵地址</label>
@@ -248,10 +250,10 @@
                         <textarea id="message" name="message" rows="4" placeholder="例如：溝通方式（口語／圖卡／AAC）、觸發不安的因素、入水是否需要協助、醫生活動限制、之前學游泳的經驗。"></textarea>
                     </div>
                     <div class="form-group">
-                        <p style="font-size: var(--text-sm); color: var(--text-muted);">點擊提交後會經 WhatsApp 發送，我們會盡快回覆。緊急請致電 9708 3907。</p>
+                        <p style="font-size: var(--text-sm); color: var(--text-muted);">點擊「提交預約」會開啟 WhatsApp，並帶入你剛填寫的資料（含孩子姓名與 SEN 類別）。請在 WhatsApp 按下傳送；若視窗被封鎖，請允許彈出視窗後再試。緊急請致電 9708 3907。</p>
                     </div>
                     <div class="text-center">
-                        <button type="button" class="btn btn-primary btn-lg" onclick="submitBookingForm()">提交預約</button>
+                        <button type="submit" class="btn btn-primary btn-lg" id="booking-submit-btn">提交預約</button>
                     </div>
                 </form>
             </div>
@@ -345,7 +347,7 @@
             </div>
         </div>
     
-                                                <!-- SEO JSON-LD Structured Data -->
+                        <!-- SEO JSON-LD Structured Data -->
         <script type="application/ld+json">
         {
                 "@context": "https://schema.org",
@@ -363,7 +365,10 @@
                 ],
                 "description": "香港專為 SEN（特殊教育需要）學生設立的游泳及多功能發展機構，提供游泳教學、感統訓練、社交技巧及專注力訓練。",
                 "url": "https://www.leisure.org.hk",
-                "image": "https://www.leisure.org.hk/images/hero-banner.webp",
+                "image": [
+                        "https://www.leisure.org.hk/images/learn/hero-booking.webp",
+                        "https://www.leisure.org.hk/images/learn/hero-home.webp"
+                ],
                 "logo": "https://www.leisure.org.hk/images/icons/app-icon.svg",
                 "telephone": "+85297083907",
                 "email": "info@leisure.org.hk",
@@ -421,37 +426,97 @@
 </footer>
 
     <script>
-        function submitBookingForm() {
-            const f = document.getElementById('bookingForm');
-            const pn = f.querySelector('#parent-name').value.trim();
-            const ph = f.querySelector('#phone').value.trim();
-            const em = f.querySelector('#email').value.trim();
-            const cn = f.querySelector('#child-name').value.trim();
-            const ca = f.querySelector('#child-age').value;
-            const di = f.querySelector('#diagnosis').value;
-            const ct = f.querySelector('#course-type').value;
-            const pt = f.querySelector('#preferred-time').value;
-            const ms = f.querySelector('#message').value.trim();
-            if (!pn || !ph || !cn || !ca || !ct) { alert('請填寫所有必填欄位（標示 * 的項目）'); return; }
-            if (ca < 2 || ca > 18) { alert('孩子年齡請輸入 2-18 之間'); return; }
-            let msg = '新天地 - 預約查詢\n====================\n';
-            msg += '家長姓名：' + pn + '\n';
-            msg += '聯絡電話：' + ph + '\n';
-            if (em) msg += '電郵：' + em + '\n';
-            msg += '孩子姓名：' + cn + '\n';
-            msg += '孩子年齡：' + ca + '\n';
-            if (di) { const dopts = {'autism':'自閉症譜系','adhd':'ADHD','dyslexia':'讀寫障礙','developmental-delay':'發展遲緩','sensory':'感統失調','other':'其他','undiagnosed':'未確診/觀察中'}; msg += 'SEN類別：' + (dopts[di]||di) + '\n'; }
-            const copts = {'individual':'個別教學','group':'小組課程','parent-child':'親子游泳','not-sure':'未決定/想先諮詢'};
-            msg += '有興趣課程：' + (copts[ct]||ct) + '\n';
-            if (pt) { const popts = {'weekday-morning':'平日早上','weekday-afternoon':'平日下午','weekday-evening':'平日傍晚','sat-morning':'星期六早上','sat-afternoon':'星期六下午','sun-morning':'星期日早上','sun-afternoon':'星期日下午'}; msg += '偏好時段：' + (popts[pt]||pt) + '\n'; }
-            if (ms) msg += '備註：' + ms + '\n';
-            msg += '====================\n請盡快聯絡我跟進，謝謝！';
-            window.open('https://wa.me/85297083907?text=' + encodeURIComponent(msg), '_blank');
-        }
-        function hideLoading(){const loading=document.getElementById('loading');if(loading)loading.classList.add('hidden')}
-        window.addEventListener('DOMContentLoaded',function(){setTimeout(hideLoading,300)});
-        window.addEventListener('load',function(){setTimeout(hideLoading,500)});
-        setTimeout(hideLoading,4000);
+        (function () {
+            var form = document.getElementById('bookingForm');
+            var errEl = document.getElementById('booking-form-error');
+            if (!form) return;
+
+            function showError(msg, focusId) {
+                if (errEl) {
+                    errEl.hidden = false;
+                    errEl.textContent = msg;
+                }
+                if (focusId) {
+                    var el = document.getElementById(focusId);
+                    if (el) el.focus();
+                }
+            }
+
+            function clearError() {
+                if (errEl) {
+                    errEl.hidden = true;
+                    errEl.textContent = '';
+                }
+            }
+
+            function phoneOk(raw) {
+                var digits = String(raw || '').replace(/\D/g, '');
+                if (digits.indexOf('852') === 0) digits = digits.slice(3);
+                return digits.length >= 8 && digits.length <= 11;
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                clearError();
+                var pn = form.querySelector('#parent-name').value.trim();
+                var ph = form.querySelector('#phone').value.trim();
+                var em = form.querySelector('#email').value.trim();
+                var cn = form.querySelector('#child-name').value.trim();
+                var ca = form.querySelector('#child-age').value;
+                var di = form.querySelector('#diagnosis').value;
+                var ct = form.querySelector('#course-type').value;
+                var pt = form.querySelector('#preferred-time').value;
+                var ms = form.querySelector('#message').value.trim();
+                if (!pn) { showError('請填寫家長姓名。', 'parent-name'); return; }
+                if (!ph) { showError('請填寫聯絡電話。', 'phone'); return; }
+                if (!phoneOk(ph)) { showError('請輸入有效的香港電話號碼（約 8 位數字）。', 'phone'); return; }
+                if (!cn) { showError('請填寫孩子姓名。', 'child-name'); return; }
+                if (!ca || Number(ca) < 2 || Number(ca) > 18) {
+                    showError('孩子年齡請輸入 2–18。', 'child-age');
+                    return;
+                }
+                if (!ct) { showError('請選擇有興趣的課程。', 'course-type'); return; }
+
+                var msg = '新天地 - 預約查詢\n====================\n';
+                msg += '家長姓名：' + pn + '\n';
+                msg += '聯絡電話：' + ph + '\n';
+                if (em) msg += '電郵：' + em + '\n';
+                msg += '孩子姓名：' + cn + '\n';
+                msg += '孩子年齡：' + ca + '\n';
+                if (di) {
+                    var dopts = {
+                        autism: '自閉症譜系', adhd: 'ADHD', dyslexia: '讀寫障礙',
+                        dcd: '動作協調障礙（DCD）', 'developmental-delay': '發展遲緩',
+                        physical: '肢體／視覺／聽力', intellectual: '智力或多重障礙',
+                        down: '唐氏綜合症', language: '語言／溝通需要', sensory: '感統失調',
+                        other: '其他', undiagnosed: '未確診/觀察中'
+                    };
+                    msg += 'SEN類別：' + (dopts[di] || di) + '\n';
+                }
+                var copts = {
+                    individual: '個別教學', group: '小組課程',
+                    'parent-child': '親子游泳', 'not-sure': '未決定/想先諮詢'
+                };
+                msg += '有興趣課程：' + (copts[ct] || ct) + '\n';
+                if (pt) {
+                    var popts = {
+                        'weekday-morning': '平日早上', 'weekday-afternoon': '平日下午',
+                        'weekday-evening': '平日傍晚', 'sat-morning': '星期六早上',
+                        'sat-afternoon': '星期六下午', 'sun-morning': '星期日早上',
+                        'sun-afternoon': '星期日下午'
+                    };
+                    msg += '偏好時段：' + (popts[pt] || pt) + '\n';
+                }
+                if (ms) msg += '備註：' + ms + '\n';
+                msg += '====================\n請盡快聯絡我跟進，謝謝！';
+
+                var url = 'https://wa.me/85297083907?text=' + encodeURIComponent(msg);
+                var win = window.open(url, '_blank');
+                if (!win) {
+                    showError('瀏覽器封鎖了彈出視窗。請允許本站彈出視窗後再提交，或改用頁面下方的 WhatsApp 連結。');
+                }
+            });
+        })();
     </script>
         <script>
         window.addEventListener('scroll',function(){document.getElementById('header').classList.toggle('scrolled',window.scrollY>50)});
@@ -465,7 +530,7 @@
         const r=document.querySelectorAll('.reveal');function c(){const h=window.innerHeight;r.forEach(e=>{if(e.getBoundingClientRect().top<h-100)e.classList.add('visible')})}
         window.addEventListener('scroll',c);window.addEventListener('load',c);setTimeout(c,100);
     </script>
-                                <script src="js/site-ui.js?v=20261022b" defer></script>
+                                    <script src="js/site-ui.js?v=20261022b" defer></script>
     <script src="js/share.js?v=20261021a" defer></script>
     <script src="js/analytics.js?v=20260525a" defer></script>
     <script src="js/security.js"></script>

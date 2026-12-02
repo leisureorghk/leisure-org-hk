@@ -5,7 +5,7 @@
     "nameFull": "新天地 SEN學生游泳及多功能發展中心",
     "locale": "zh_Hant_HK",
     "language": "zh-Hant-HK",
-    "defaultImage": "/images/hero-banner.webp",
+    "defaultImage": "/images/learn/hero-home.webp",
     "telephone": "+85297083907",
     "email": "info@leisure.org.hk",
     "areaServed": "香港",
@@ -613,7 +613,7 @@
     },
     {
       "question": "課程收費是多少？",
-      "answer": "個別教學、小組及親子課程收費各有不同，請瀏覽服務項目或預約頁面留下資料，我們會聯絡提供最新收費與優惠。"
+      "answer": "個別、小組及親子課程費用因安排而異，請查詢後報價。歡迎 WhatsApp 或到預約頁留下資料，我們會聯絡說明最新收費。"
     },
     {
       "question": "需要準備什麼物品？",

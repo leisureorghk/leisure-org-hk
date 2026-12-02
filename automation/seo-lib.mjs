@@ -36,6 +36,21 @@ export function renderSeoHead(site, page) {
   const ogType = page.ogType || 'website';
   const title = page.title;
   const desc = page.description;
+  const published = page.datePublished || page.lastmod || '';
+  const modified = page.dateModified || page.datePublished || page.lastmod || '';
+  const tags = String(page.keywords || '')
+    .split(/[,，]/)
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .slice(0, 8);
+  const articleMeta =
+    ogType === 'article'
+      ? `${published ? `    <meta property="article:published_time" content="${escAttr(published)}">\n` : ''}${
+          modified ? `    <meta property="article:modified_time" content="${escAttr(modified)}">\n` : ''
+        }${tags.map((t) => `    <meta property="article:tag" content="${escAttr(t)}">`).join('\n')}${
+          tags.length ? '\n' : ''
+        }`
+      : '';
 
   return `    <!-- seo-head -->
     <link rel="canonical" href="${escAttr(url)}">
@@ -59,7 +74,7 @@ export function renderSeoHead(site, page) {
     <meta property="og:url" content="${escAttr(url)}">
     <meta property="og:image" content="${escAttr(img)}">
     <meta property="og:image:alt" content="${escAttr(imgAlt)}">
-    <meta name="twitter:card" content="summary_large_image">
+${articleMeta}    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${escAttr(title)}">
     <meta name="twitter:description" content="${escAttr(desc)}">
     <meta name="twitter:image" content="${escAttr(img)}">
@@ -157,6 +172,7 @@ function articleJsonLd(site, page) {
     headline: page.title,
     description: page.description,
     url,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     inLanguage: 'zh-Hant-HK',
     datePublished: page.datePublished || page.lastmod || site.contentLastmod,
     dateModified: page.dateModified || page.lastmod || site.contentLastmod,
@@ -168,7 +184,32 @@ function articleJsonLd(site, page) {
   };
 }
 
-export function localBusinessJsonLd(site) {
+/** 本機組 LinkedIn／WhatsApp 短文（無模型輸出時的後備） */
+export function buildFallbackSocialCopy({ title, description, url, phone }) {
+  const tel = String(phone || '').replace(/\D/g, '') || '85297083907';
+  const t = String(title || '').trim();
+  const d = String(description || '').trim();
+  const u = String(url || '').trim();
+  const linkedinPost = [
+    `【新天地教練專欄】${t}`,
+    '',
+    d.slice(0, 140),
+    '',
+    u,
+    '',
+    `查詢：https://wa.me/${tel}`,
+  ]
+    .join('\n')
+    .trim();
+  const whatsappPost = [`${t}`, d.slice(0, 70), u].filter(Boolean).join('\n');
+  return { linkedinPost, whatsappPost };
+}
+
+/**
+ * @param {object} site
+ * @param {{ image?: string } | null} [page] 有則優先用該頁主圖（與 og:image 對齊）
+ */
+export function localBusinessJsonLd(site, page = null) {
   const addr = {
     '@type': 'PostalAddress',
     streetAddress: site.streetAddress || '香港（上課地點請 WhatsApp 查詢）',
@@ -186,6 +227,10 @@ export function localBusinessJsonLd(site) {
         }
       : undefined;
 
+  const pageImg = page?.image ? imageUrl(site, page.image) : null;
+  const defaultImg = imageUrl(site, site.defaultImage);
+  const image = pageImg && pageImg !== defaultImg ? [pageImg, defaultImg] : pageImg || defaultImg;
+
   const obj = {
     '@context': 'https://schema.org',
     '@type': ['LocalBusiness', 'SportsActivityLocation', 'EducationalOrganization'],
@@ -195,7 +240,7 @@ export function localBusinessJsonLd(site) {
     description:
       '香港專為 SEN（特殊教育需要）學生設立的游泳及多功能發展機構，提供游泳教學、感統訓練、社交技巧及專注力訓練。',
     url: site.baseUrl,
-    image: imageUrl(site, site.defaultImage),
+    image,
     logo: imageUrl(site, '/images/icons/app-icon.svg'),
     telephone: site.telephone,
     email: site.email,
@@ -232,17 +277,22 @@ export function localBusinessJsonLd(site) {
 
 export const OPTIMIZED_FONT_LINK = `<link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">`;
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">`;
 
 export function optimizeFontLinks(html) {
-  return html.replace(
+  let out = html.replace(
     /<link rel="preconnect" href="https:\/\/fonts\.googleapis\.com">[\s\S]*?family=Playfair[\s\S]*?rel="stylesheet">/gi,
     OPTIMIZED_FONT_LINK
   );
+  out = out.replace(
+    /https:\/\/fonts\.googleapis\.com\/css2\?family=Noto\+Sans\+TC:wght@[^"']+/gi,
+    'https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap'
+  );
+  return out;
 }
 
 const SITE_SCRIPTS = `    <script src="js/site-ui.js?v=20261021e" defer></script>
-    <script src="js/share.js?v=20260821a" defer></script>
+    <script src="js/share.js?v=20260302a" defer></script>
     <script src="js/analytics.js?v=20260525a" defer></script>
 `;
 
@@ -321,8 +371,8 @@ export function collectMonthlyInsightUrls(root) {
   return urls;
 }
 
-export function renderFooterLocalBusiness(site) {
-  const obj = localBusinessJsonLd(site);
+export function renderFooterLocalBusiness(site, page = null) {
+  const obj = localBusinessJsonLd(site, page);
   return `        <!-- SEO JSON-LD Structured Data -->
         <script type="application/ld+json">
 ${JSON.stringify(obj, null, 8).replace(/^/gm, '        ')}
@@ -489,16 +539,40 @@ export function writeRssFeed(root, config) {
   const metaPath = path.join(root, 'data', 'weekly-article-meta.json');
   if (fs.existsSync(metaPath)) {
     const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
-    const list = [...(meta.history || []), ...(meta.latest ? [meta.latest] : [])];
+    const list = [meta.latest, ...(meta.history || [])].filter(Boolean);
+    const seen = new Set();
     for (const e of list) {
-      if (!e?.slug) continue;
+      if (!e?.slug || seen.has(e.slug)) continue;
+      seen.add(e.slug);
       items.push({
         title: e.title || '每週專題',
         link: absUrl(site, `/${e.slug}`),
+        description: e.description || `${e.title || '每週專題'} — 新天地教練專欄`,
         pubDate: e.publishedAt || new Date().toISOString(),
       });
     }
   }
+
+  const digestPath = path.join(root, 'data', 'sen-swim-digest.json');
+  if (fs.existsSync(digestPath)) {
+    try {
+      const digest = JSON.parse(fs.readFileSync(digestPath, 'utf8'));
+      for (const it of digest.items || []) {
+        if (!it?.url || !it?.slug) continue;
+        items.push({
+          title: it.title || '產業摘要',
+          link: absUrl(site, `/digest/${it.slug}.html`),
+          description: it.summary || 'SEN／游泳相關公開資訊摘要',
+          pubDate: it.publishedAt || digest.updatedAt || new Date().toISOString(),
+        });
+      }
+    } catch {
+      /* ignore */
+    }
+  }
+
+  items.sort((a, b) => Date.parse(b.pubDate) - Date.parse(a.pubDate));
+
   const escXml = (s) =>
     String(s || '')
       .replace(/&/g, '&amp;')
@@ -506,11 +580,12 @@ export function writeRssFeed(root, config) {
       .replace(/>/g, '&gt;');
 
   const channelItems = items
-    .slice(0, 20)
+    .slice(0, 30)
     .map(
       (it) => `    <item>
       <title>${escXml(it.title)}</title>
       <link>${escXml(it.link)}</link>
+      <description>${escXml(it.description || '')}</description>
       <pubDate>${new Date(it.pubDate).toUTCString()}</pubDate>
       <guid isPermaLink="true">${escXml(it.link)}</guid>
     </item>`
@@ -522,7 +597,7 @@ export function writeRssFeed(root, config) {
   <channel>
     <title>${escXml(site.nameFull)} — 教練專欄</title>
     <link>${escXml(site.baseUrl)}/blog.html</link>
-    <description>SEN 游泳教學週報與專題文章</description>
+    <description>SEN 游泳教學週報、專題文章與產業摘要</description>
     <language>zh-HK</language>
 ${channelItems}
   </channel>
@@ -591,6 +666,26 @@ export function writeLlmsTxt(root, config) {
     lines.push('- （尚無週報）');
   }
 
+  lines.push('', '## 產業資訊摘要（本批靜態頁）', '');
+  const digestPath = path.join(root, 'data', 'sen-swim-digest.json');
+  if (fs.existsSync(digestPath)) {
+    try {
+      const digest = JSON.parse(fs.readFileSync(digestPath, 'utf8'));
+      const rows = (digest.items || []).filter((it) => it?.slug).slice(0, 8);
+      if (rows.length) {
+        for (const it of rows) {
+          lines.push(`- [${it.title || '摘要'}](${absUrl(site, `/digest/${it.slug}.html`)})`);
+        }
+      } else {
+        lines.push('- （尚無摘要靜態頁）');
+      }
+    } catch {
+      lines.push('- （尚無摘要靜態頁）');
+    }
+  } else {
+    lines.push('- （尚無摘要靜態頁）');
+  }
+
   if (faq?.length) {
     lines.push('', '## 常見問題', '');
     for (const item of faq.slice(0, 8)) {
@@ -620,11 +715,10 @@ export function writeLlmsTxt(root, config) {
 }
 
 /**
- * 依週報／頁面關鍵字挑選 2–3 則內鏈著陸頁
+ * 依週報／頁面關鍵字挑選 2–3 則可索引著陸頁（不含 noindex 頁）
  */
 export function pickRelatedLandingPages(config, textBlob, limit = 3) {
   const blob = String(textBlob || '').toLowerCase();
-  // 只連公開入門頁；深入主題改指向教練分享區
   const candidates = [
     {
       path: '/sen-swim-autism.html',
@@ -649,28 +743,7 @@ export function pickRelatedLandingPages(config, textBlob, limit = 3) {
     {
       path: '/sen-swim-first-lesson.html',
       title: '第一次 SEN 泳課',
-      keys: ['第一次', '試堂', '首課', '準備'],
-    },
-    {
-      path: '/coach-share.html',
-      title: '教練分享／會員區',
-      keys: [
-        '課堂',
-        '教案',
-        'teacch',
-        'step',
-        '溝通',
-        'pecs',
-        'aac',
-        '感統',
-        '感覺統合',
-        '行為',
-        '唐氏',
-        '智障',
-        '肢體',
-        '帕運',
-        '教練',
-      ],
+      keys: ['第一次', '試堂', '首課', '準備', '溝通', '感統', '感覺統合', 'sensory'],
     },
     {
       path: '/sen-support-hk.html',
@@ -724,4 +797,31 @@ export function pickRelatedLandingPages(config, textBlob, limit = 3) {
       url: absUrl(config.site, c.path),
     };
   });
+}
+
+/**
+ * 從 weekly-article-meta 挑其他週報做內鏈（排除 currentSlug）
+ */
+export function pickRelatedWeeklyArticles(root, currentSlug, limit = 2) {
+  const metaPath = path.join(root, 'data', 'weekly-article-meta.json');
+  if (!fs.existsSync(metaPath)) return [];
+  try {
+    const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+    const list = [meta.latest, ...(meta.history || [])].filter(Boolean);
+    const seen = new Set();
+    const out = [];
+    for (const e of list) {
+      if (!e?.slug || e.slug === currentSlug || seen.has(e.slug)) continue;
+      seen.add(e.slug);
+      out.push({
+        path: `/${e.slug}`,
+        title: e.title || e.slug,
+        description: e.description || '',
+      });
+      if (out.length >= limit) break;
+    }
+    return out;
+  } catch {
+    return [];
+  }
 }

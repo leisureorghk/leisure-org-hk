@@ -2,35 +2,44 @@
   "note": "由 automation/monthly-sen-course-upgrade.mjs 每月寫入。",
   "runs": [
     {
-      "at": "2026-11-28T11:03:26.944Z",
+      "at": "2026-12-02T02:57:29.263Z",
       "ym": "2026-11",
       "unitId": "2.8",
       "slug": "2-8-communication",
       "newChapterId": null,
-      "summary": "本月聚焦以功能階段規劃AAC、工具配合及池邊即時回應。",
+      "summary": "本機對照講義與 11 月專欄，升級除 4.3 外各單元；2.8 補語言年齡與轉場圖卡。",
       "sources": [
-        {
-          "title": "PECS官方網站",
-          "url": "https://www.pecs.com/"
-        },
-        {
-          "title": "香港匡智會",
-          "url": "https://www.hkec.org.hk/"
-        },
-        {
-          "title": "香港教育局：特殊教育需要",
-          "url": "https://www.edb.gov.hk/en/edu-system/special-educational-support/"
-        }
+        "Sen教案講義可抽取文字",
+        "2026-11 週報 W45–W48"
       ],
       "changes": [
-        "backup:/home/runner/work/leisure-org-hk/leisure-org-hk/Learn/特殊需要人士教師課程/history/2026-11/2-8-communication",
         "course-knowledge.json",
-        "unit:2-8-communication",
-        "extras:sen-swim-communication.html",
-        "generate-content-pages",
-        "sen-course-upgrade-state.json"
+        "units-rendered",
+        "sen-course-upgrade-state.json",
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "2.3",
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7",
+        "2.8",
+        "2.9",
+        "2.8b",
+        "U-list",
+        "3.2",
+        "3.3",
+        "4.2",
+        "4.4",
+        "4.5",
+        "4.6",
+        "CP"
       ],
-      "ok": true
+      "ok": true,
+      "note": "未呼叫 MiniMax。掃描版講義無法抽取正文。未寫入收費、戶口或個案。"
     },
     {
       "at": "2026-10-28T09:06:33.152Z",

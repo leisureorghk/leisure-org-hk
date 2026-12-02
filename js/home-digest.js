@@ -99,10 +99,11 @@
           var sum = softenDisplayText((it.summary || '').trim());
           if (sum.length > 160) sum = sum.slice(0, 157) + '…';
           var title = softenDisplayText(it.title || '（無標題）');
-          var detailHref =
-            'digest-article.html?u=' +
-            encodeURIComponent(it.url || '') +
-            '&from=home';
+          var detailHref = it.slug
+            ? 'digest/' + encodeURIComponent(it.slug) + '.html'
+            : 'digest-article.html?u=' +
+              encodeURIComponent(it.url || '') +
+              '&from=home';
           var st = stagger[Math.min(i, stagger.length - 1)];
           return (
             '<article class="digest-card reveal ' +

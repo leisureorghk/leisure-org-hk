@@ -13,6 +13,7 @@ import { spawnSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { minimaxChat, resolveMinimaxModel } from './minimax-chat.mjs';
 import { loadSeoConfig, absUrl, pickRelatedLandingPages } from './seo-lib.mjs';
+import { CSS_HREF } from './site-chrome.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -356,7 +357,7 @@ function buildMonthlyPage({ ym, title, description, keywords, bodyHtml, related,
     <title>${esc(title)} | 新天地</title>
     <link rel="canonical" href="${esc(absUrl(site, '/' + slug))}">
     <link rel="icon" type="image/svg+xml" href="images/icons/app-icon.svg">
-    <link rel="stylesheet" href="css/style.css?v=20260914a">
+    <link rel="stylesheet" href="${CSS_HREF}">
 </head>
 <body>
     <div class="loading" id="loading"><div class="loading-spinner"></div></div>

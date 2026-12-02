@@ -63,6 +63,10 @@ node render-course-unit.mjs 4-3-safety
 cd automation
 npm install
 node build-digest.mjs
+# 若只要依現有 JSON 重產摘要靜態頁／sitemap／RSS（不抓 RSS）：
+node render-digest-pages.mjs
+# 刷新 sitemap／RSS／llms／摘要靜態頁／既有週報 SEO：
+node refresh-discovery.mjs
 node build-search-index.mjs   # 站內搜尋索引
 node apply-seo.mjs            # SEO head、sitemap、llms.txt、search-index
 ```

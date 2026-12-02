@@ -16,6 +16,15 @@ import {
 } from './minimax-chat.mjs';
 import { isSenOrSwimRelevant, relevanceScore } from './sen-swim-relevance.mjs';
 import { buildSearchIndex } from './build-search-index.mjs';
+import { writeDigestStaticPages, collectDigestArticleUrls } from './digest-pages.mjs';
+import {
+  loadSeoConfig,
+  writeSitemap,
+  writeRssFeed,
+  writeLlmsTxt,
+  collectWeeklyArticleUrls,
+  collectMonthlyInsightUrls,
+} from './seo-lib.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -526,14 +535,29 @@ async function main() {
     items,
   };
 
+  const staticResult = writeDigestStaticPages(root, out);
+  out.items = staticResult.items;
+  console.error(
+    `Digest static pages: wrote ${staticResult.written.length}, removed ${staticResult.removed.length}`
+  );
+
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, JSON.stringify(out, null, 2), 'utf8');
-  console.error(`Wrote ${items.length} items -> ${outPath}`);
+  console.error(`Wrote ${out.items.length} items -> ${outPath}`);
+
   try {
+    const seoConfig = loadSeoConfig(root);
+    writeSitemap(root, seoConfig, [
+      ...collectWeeklyArticleUrls(root),
+      ...collectMonthlyInsightUrls(root),
+      ...collectDigestArticleUrls(root),
+    ]);
+    writeRssFeed(root, seoConfig);
+    writeLlmsTxt(root, seoConfig);
     const search = buildSearchIndex(root);
-    console.error(`Updated search-index (${search.count} items)`);
+    console.error(`Updated discovery + search-index (${search.count} items)`);
   } catch (e) {
-    console.error('search-index skip:', e.message || e);
+    console.error('discovery/search-index skip:', e.message || e);
   }
 }
 

@@ -45,14 +45,14 @@
 | [`.github/workflows/daily-digest.yml`](.github/workflows/daily-digest.yml) | 每日 UTC 01:00（約香港 09:00） | 執行 `automation/build-digest.mjs`，更新 [`data/sen-swim-digest.json`](data/sen-swim-digest.json)、搜尋索引／llms／sitemap，可選 IndexNow，**直接 commit 並 push 到 `main`**（觸發 Pages 部署；無需手動合併 PR）。 |
 | [`.github/workflows/weekly-article.yml`](.github/workflows/weekly-article.yml) | 每週一 UTC 03:00（約香港 11:00） | 執行 `automation/weekly-article.mjs`，成功後 **直接 push 到 `main`**（含 `blog-weekly-*.html`、sitemap、rss、llms、社群文案、IndexNow），並部署 Pages。建議發布前快速閱讀週報文稿。 |
 | [`.github/workflows/monthly-content-audit.yml`](.github/workflows/monthly-content-audit.yml) | 每月 28 日 UTC 03:00（約香港 11:00） | 執行 `automation/monthly-content-audit.mjs`：消化當月週報與 RSS 摘要，更新家長月報、首頁／服務／資源／專欄標記區塊、SEN 專頁補充 FAQ；接著執行 `automation/monthly-sen-course-upgrade.mjs`：逐步升級 `Learn/特殊需要人士教師課程`（每月約 1 單元，可增章／教學 SVG），並把精簡 FAQ 寫入現有 `sen-*.html`；再套用 SEO／IndexNow，**直接 push `main` 並部署**。不改收費、電話、預約表。 |
-| [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) | `main` push；digest／週報／每月審計成功後 | GitHub Pages 部署至 `www.leisure.org.hk`。 |
+| [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) | `main` push；digest／週報／每月審計成功後 | **唯一** Pages 部署：rsync 排除 `Learn/`、`private/`、`docs/`、`tools/` 後上傳 `_site`（concurrency `pages`）。摘要／週報／月審 **不再** 自行上傳整倉。 |
 
-digest、週報與每月審計 workflow 皆支援 **Actions 手動執行**（`workflow_dispatch`）。
+digest、週報與每月審計 workflow 皆支援 **Actions 手動執行**（`workflow_dispatch`）。內容 push 後由 **Deploy GitHub Pages** 部署；若僅要重部署可手動跑該 workflow。
 
 ## 審核與合規建議
 
-1. **每日 digest**：已自動 push 至 `main` 並部署 Pages；若需抽查，可在 Actions 日誌或 `data/sen-swim-digest.json` 的 `updatedAt` 確認。
-2. **每週專題**：務必由機構負責人閱讀全文；頁面已含「非抄襲／參考來源」聲明，仍可能有事實錯誤。
+1. **每日 digest**：已自動 push 至 `main` 並部署 Pages；若需抽查，可在 Actions 日誌或 `data/sen-swim-digest.json` 的 `updatedAt` 確認。排程會為本批摘要產出可索引靜態頁 `digest/{slug}.html`（只含標題與短摘要＋原文連結），並寫入 sitemap／RSS；**不轉載 RSS 全文**。掉出本批的舊摘要頁會刪除。
+2. **每週專題**：務必由機構負責人閱讀全文；頁面已含「非抄襲／參考來源」聲明，仍可能有事實錯誤。產文時一併產出 LinkedIn／WhatsApp **可複製短文**（`data/weekly-social-copy.txt` 與文章頁分享列）；**不接自動發文 API**。
 3. **每月內容審計**：會改常駐說明與 FAQ 補充，但凍結收費／聯絡；hub 區塊改由本機產生（省 token），模型只產月報與 `sen-guide` extras。建議抽查 `data/monthly-audit-log.json` 與當月 `monthly-insights-YYYY-MM.html`。
 4. **每月 SEN 教師課程升級**：會改寫 `Learn/特殊需要人士教師課程` 內選定單元（備份於 `history/YYYY-MM/`）、更新 `course-knowledge.json`，並精簡寫入對應 `sen-*.html` FAQ。預設不呼叫 MiniMax 畫 SVG、不強制重產粵語講稿。建議抽查 `data/sen-course-upgrade-log.json` 與該月升級單元 HTML。網上經 **[教練分享區](./coach-share.html)**（登入碼護欄）進入；教材隨 `main`／Pages 部署一併上線。
 5. **著作權**：摘要僅使用 RSS 之標題與短描述並連結至原文；站內不轉載全文。週報為模型依摘要**改寫與在地化**之文稿，文末列出參考連結。

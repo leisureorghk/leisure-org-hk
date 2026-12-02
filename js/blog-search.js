@@ -44,8 +44,16 @@
     if (item.type === 'reference' && item.externalUrl) {
       return item.externalUrl;
     }
-    if (item.type === 'digest' && item.externalUrl) {
-      return 'digest-article.html?u=' + encodeURIComponent(item.externalUrl);
+    if (item.type === 'digest') {
+      if (item.path && String(item.path).indexOf('digest/') === 0) {
+        return item.path;
+      }
+      if (item.slug) {
+        return 'digest/' + item.slug + '.html';
+      }
+      if (item.externalUrl) {
+        return 'digest-article.html?u=' + encodeURIComponent(item.externalUrl);
+      }
     }
     var p = item.path || '';
     if (p === '/' || p === '') return 'index.html';

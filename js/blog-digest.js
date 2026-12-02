@@ -93,10 +93,11 @@
             var sum = softenDisplayText((it.summary || '').trim());
             if (sum.length > 220) sum = sum.slice(0, 217) + '…';
             var title = softenDisplayText(it.title || '（無標題）');
-            var detailHref =
-              'digest-article.html?u=' +
-              encodeURIComponent(it.url || '') +
-              '&from=blog';
+            var detailHref = it.slug
+              ? 'digest/' + encodeURIComponent(it.slug) + '.html'
+              : 'digest-article.html?u=' +
+                encodeURIComponent(it.url || '') +
+                '&from=blog';
             var feat =
               it.featured
                 ? '<span class="digest-badge" style="margin-left:0.35rem">本週精選</span>'

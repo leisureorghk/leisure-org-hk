@@ -79,36 +79,4 @@ jobs:
           git commit -m "chore(content): weekly featured article [automated]"
           git push origin HEAD:main
           echo "pushed=true" >> "$GITHUB_OUTPUT"
-
-  deploy:
-    needs: weekly
-    if: >-
-      needs.weekly.result == 'success' &&
-      (needs.weekly.outputs.pushed == 'true' || github.event_name == 'workflow_dispatch')
-    runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    env:
-      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-    steps:
-      - name: Checkout main
-        uses: actions/checkout@v6
-        with:
-          ref: main
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v6
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
-        with:
-          path: '.'
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
+          # Pages 由 Deploy GitHub Pages（push main）以乾淨 _site 產物部署，勿在此上傳整倉

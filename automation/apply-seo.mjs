@@ -23,6 +23,7 @@ import {
   injectSiteScripts,
 } from './seo-lib.mjs';
 import { buildSearchIndex } from './build-search-index.mjs';
+import { collectDigestArticleUrls } from './digest-pages.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -44,7 +45,7 @@ function applyPage(site, page, config) {
 
   const schemas = page.schemas || [];
   if (schemas.includes('localBusiness')) {
-    html = replaceFooterJsonLd(html, renderFooterLocalBusiness(site));
+    html = replaceFooterJsonLd(html, renderFooterLocalBusiness(site, page));
   }
 
   html = optimizeFontLinks(html);
@@ -61,14 +62,16 @@ for (const page of config.pages) {
 
 const weeklyUrls = collectWeeklyArticleUrls(root);
 const monthlyUrls = collectMonthlyInsightUrls(root);
-writeSitemap(root, config, [...weeklyUrls, ...monthlyUrls]);
+const digestUrls = collectDigestArticleUrls(root);
+writeSitemap(root, config, [...weeklyUrls, ...monthlyUrls, ...digestUrls]);
 writeRssFeed(root, config);
 writeLlmsTxt(root, config);
 const search = buildSearchIndex(root);
 console.log(
-  'Updated sitemap.xml + rss.xml + llms.txt (%d indexed + %d weekly + %d monthly); search-index %d items',
+  'Updated sitemap.xml + rss.xml + llms.txt (%d indexed + %d weekly + %d monthly + %d digest); search-index %d items',
   config.pages.filter((p) => !(p.robots || '').includes('noindex')).length,
   weeklyUrls.length,
   monthlyUrls.length,
+  digestUrls.length,
   search.count
 );

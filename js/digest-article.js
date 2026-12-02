@@ -140,6 +140,11 @@
         return;
       }
 
+      if (it.slug) {
+        location.replace('digest/' + encodeURIComponent(it.slug) + '.html');
+        return;
+      }
+
       if (statusEl) {
         statusEl.textContent = '';
         statusEl.className = 'digest-article-status hidden';

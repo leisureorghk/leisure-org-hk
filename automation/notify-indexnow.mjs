@@ -12,6 +12,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { loadSeoConfig, collectWeeklyArticleUrls, collectMonthlyInsightUrls, absUrl } from './seo-lib.mjs';
+import { collectDigestArticleUrls } from './digest-pages.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -51,6 +52,9 @@ function collectDefaultUrls(rootDir) {
   if (fs.existsSync(monthlyMeta)) {
     const meta = JSON.parse(fs.readFileSync(monthlyMeta, 'utf8'));
     if (meta.latest?.slug) urls.push(absUrl(config.site, `/${meta.latest.slug}`));
+  }
+  for (const d of collectDigestArticleUrls(rootDir).slice(0, 5)) {
+    urls.push(d.loc);
   }
   return [...new Set(urls)];
 }

@@ -9,6 +9,7 @@ on:
     workflows:
       - Daily RSS digest
       - Weekly featured article (MiniMax)
+      - Monthly content audit (MiniMax)
     types:
       - completed
     branches:

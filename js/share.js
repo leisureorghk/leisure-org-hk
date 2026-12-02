@@ -1,6 +1,8 @@
 /**
- * 文章／週報分享：Web Share API、複製連結、WhatsApp、Facebook
- * 標記：[data-share-root] 可選 data-share-title / data-share-text / data-share-url
+ * 文章／週報分享：Web Share API、複製連結、WhatsApp、LinkedIn、Facebook、複製短文
+ * 標記：[data-share-root]
+ * 可選：data-share-title / data-share-text / data-share-url
+ *       data-share-whatsapp-text / data-share-linkedin-text
  */
 (function () {
   function findRoots() {
@@ -22,7 +24,19 @@
       (document.querySelector('link[rel="canonical"]') &&
         document.querySelector('link[rel="canonical"]').getAttribute('href')) ||
       location.href;
-    return { title: title, text: text, url: url };
+    var whatsappText =
+      (root && root.getAttribute('data-share-whatsapp-text')) ||
+      title + '\n' + url;
+    var linkedinText =
+      (root && root.getAttribute('data-share-linkedin-text')) ||
+      title + '\n\n' + text + '\n\n' + url;
+    return {
+      title: title,
+      text: text,
+      url: url,
+      whatsappText: whatsappText,
+      linkedinText: linkedinText,
+    };
   }
 
   function toast(msg) {
@@ -37,13 +51,31 @@
     }, 2200);
   }
 
+  function copyText(text, okMsg) {
+    var done = function () {
+      toast(okMsg || '已複製');
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(function () {
+        fallbackCopy(text, done);
+      });
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+
   function wire(root) {
     var meta = pageMeta(root);
     var wa = root.querySelector('[data-share-whatsapp]');
     if (wa) {
       wa.href =
-        'https://wa.me/?text=' +
-        encodeURIComponent(meta.title + '\n' + meta.url);
+        'https://wa.me/?text=' + encodeURIComponent(meta.whatsappText);
+    }
+    var li = root.querySelector('[data-share-linkedin]');
+    if (li) {
+      li.href =
+        'https://www.linkedin.com/sharing/share-offsite/?url=' +
+        encodeURIComponent(meta.url);
     }
     var fb = root.querySelector('[data-share-facebook]');
     if (fb) {
@@ -70,16 +102,21 @@
     var copyBtn = root.querySelector('[data-share-copy]');
     if (copyBtn) {
       copyBtn.addEventListener('click', function () {
-        var done = function () {
-          toast('已複製連結');
-        };
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(meta.url).then(done).catch(function () {
-            fallbackCopy(meta.url, done);
-          });
-        } else {
-          fallbackCopy(meta.url, done);
-        }
+        copyText(meta.url, '已複製連結');
+      });
+    }
+
+    var copyWa = root.querySelector('[data-share-copy-whatsapp]');
+    if (copyWa) {
+      copyWa.addEventListener('click', function () {
+        copyText(meta.whatsappText, '已複製 WhatsApp 短文');
+      });
+    }
+
+    var copyLi = root.querySelector('[data-share-copy-linkedin]');
+    if (copyLi) {
+      copyLi.addEventListener('click', function () {
+        copyText(meta.linkedinText, '已複製 LinkedIn 短文');
       });
     }
   }

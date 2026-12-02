@@ -24,8 +24,12 @@ import {
   writeRssFeed,
   writeLlmsTxt,
   collectWeeklyArticleUrls,
+  collectMonthlyInsightUrls,
   pickRelatedLandingPages,
+  pickRelatedWeeklyArticles,
+  buildFallbackSocialCopy,
 } from './seo-lib.mjs';
+import { collectDigestArticleUrls, updateBlogWeeklyStaticList } from './digest-pages.mjs';
 import { buildSearchIndex } from './build-search-index.mjs';
 import {
   CSS_HREF,
@@ -172,6 +176,8 @@ function buildStandalonePage({
   slug,
   site,
   publishedAt,
+  linkedinPost = '',
+  whatsappPost = '',
 }) {
   const esc = (s) =>
     String(s || '')
@@ -188,6 +194,8 @@ function buildStandalonePage({
     description,
     keywords: kwStr,
     ogType: 'article',
+    image: '/images/learn/hero-blog.webp',
+    imageAlt: site?.nameFull || '新天地教練專欄',
     breadcrumb: [
       { name: '教練專欄', path: '/blog.html' },
       { name: title.slice(0, 40), path: pagePath },
@@ -247,6 +255,7 @@ function buildStandalonePage({
       </section>`
       : '';
 
+  const pageUrlForLd = site ? absUrl(site, pagePath) : slug;
   const articleJsonLd = site
     ? `  <script type="application/ld+json">
   ${JSON.stringify(
@@ -256,14 +265,15 @@ function buildStandalonePage({
       headline: title,
       description,
       keywords: kwStr,
-      url: absUrl(site, pagePath),
+      url: pageUrlForLd,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrlForLd },
       inLanguage: 'zh-Hant-HK',
       datePublished: publishedAt,
       dateModified: publishedAt,
       author: { '@type': 'Organization', name: site.nameFull },
-      publisher: { '@id': `${site.baseUrl}/#organization` },
-      isPartOf: { '@id': `${site.baseUrl}/#website` },
-      image: absUrl(site, site.defaultImage || '/images/hero-banner.webp'),
+      publisher: { '@id': `${site.baseUrl.replace(/\/$/, '')}/#organization` },
+      isPartOf: { '@id': `${site.baseUrl.replace(/\/$/, '')}/#website` },
+      image: absUrl(site, '/images/learn/hero-blog.webp'),
     },
     null,
     2
@@ -291,6 +301,16 @@ function buildStandalonePage({
       : '';
 
   const pageUrl = site ? absUrl(site, pagePath) : slug;
+  const fallbackSocial = site
+    ? buildFallbackSocialCopy({
+        title,
+        description,
+        url: pageUrl,
+        phone: site.telephone,
+      })
+    : { linkedinPost: '', whatsappPost: '' };
+  const liPost = String(linkedinPost || fallbackSocial.linkedinPost || '').trim();
+  const waPost = String(whatsappPost || fallbackSocial.whatsappPost || '').trim();
 
   return `<!DOCTYPE html>
 <html lang="zh-Hant-HK">
@@ -306,7 +326,7 @@ ${articleJsonLd}
 ${faqJsonLd}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/icons/app-icon.svg">
   <link rel="stylesheet" href="${CSS_HREF}">
   <style>
@@ -341,11 +361,16 @@ ${renderHeader({ active: 'blog' })}
     <div class="weekly-share" data-share-root
          data-share-title="${esc(title)}"
          data-share-text="${esc(description)}"
-         data-share-url="${esc(pageUrl)}">
+         data-share-url="${esc(pageUrl)}"
+         data-share-whatsapp-text="${esc(waPost)}"
+         data-share-linkedin-text="${esc(liPost)}">
       <button type="button" class="btn btn-outline" data-share-native>分享</button>
       <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
       <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
+      <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
+      <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
     </div>
     <div class="weekly-ai-banner">
       <strong>聲明：</strong>本篇依多個公開 RSS 摘要與連結作為靈感參考，由撰寫流程輔助以繁體中文重新組織與改寫，主題<strong>僅限 SEN 學童／青少年與游泳教學實務</strong>，<strong>非原文翻譯或抄襲</strong>。內容可能仍有疏漏，請讀者自行查證原文；發布前建議由機構負責人審閱。
@@ -422,7 +447,9 @@ async function main() {
     .join('\n\n');
 
   const system = `你是「新天地」香港 SEN 游泳及多功能發展中心的寫作助理。
-寫作語言：繁體中文（香港書面語習慣）。
+寫作語言：繁體中文——香港書面中文（與報章／機構網頁相近）。
+- 可少量使用粵語詞彙（例如「游水」「屋企」），但禁止整段口語粵語、禁止「我哋／佢哋／唔好／係咪」等口語連篇。
+- 全文語氣前後一致，不要書面與口語混雜。
 
 主題範圍（必須嚴格遵守，不可偏題）：
 - 全文只討論「有特殊教育需要（SEN）的學童／青少年」以及「游泳」相關內容。
@@ -442,9 +469,11 @@ async function main() {
     {"question":"家長會問的問題1","answer":"簡短實務回答"},
     {"question":"家長會問的問題2","answer":"簡短實務回答"}
   ],
-  "bodyHtml": "文章主體 HTML 片段（只用 h2,h3,p,ul,li,strong,em；約 700–900 字；第一個 h2 可與 title 呼應但勿重複整段）"
+  "bodyHtml": "文章主體 HTML 片段（只用 h2,h3,p,ul,li,strong,em；約 700–900 字；第一個 h2 可與 title 呼應但勿重複整段）",
+  "linkedinPost": "可直接貼 LinkedIn 的繁中短文（約 120–180 字；含文章重點一句＋邀請查詢；勿加 hashtag 過多）",
+  "whatsappPost": "可直接轉傳 WhatsApp 的繁中短文（約 60–90 字；語氣親切）"
 }
-faqs 最多 2 則。`;
+faqs 最多 2 則。linkedinPost／whatsappPost 不要自行放入完整網址（系統會附上）。`;
 
   const user = `以下是本週隨機選出、且已篩選為與 SEN 或游泳相關的公開 RSS 摘要（僅作靈感，請勿抄寫句子）：\n\n${refText}\n\n請依規定只輸出 JSON。`;
 
@@ -464,6 +493,8 @@ faqs 最多 2 則。`;
   let keywords;
   let faqs;
   let bodyHtml;
+  let linkedinPost = '';
+  let whatsappPost = '';
 
   if (parsed && (parsed.bodyHtml || parsed.body_html)) {
     titlePlain = String(parsed.title || '').trim() || '本週專題：SEN 與游泳教學觀察';
@@ -475,6 +506,8 @@ faqs 最多 2 則。`;
     bodyHtml = softenPublicArticleHtml(
       sanitizeArticleHtml(parsed.bodyHtml || parsed.body_html)
     );
+    linkedinPost = String(parsed.linkedinPost || parsed.linkedin_post || '').trim();
+    whatsappPost = String(parsed.whatsappPost || parsed.whatsapp_post || '').trim();
   } else {
     console.error('JSON 解析失敗，回退為純 HTML 模式。');
     bodyHtml = softenPublicArticleHtml(sanitizeArticleHtml(rawOut));
@@ -495,11 +528,31 @@ faqs 最多 2 則。`;
   const { slug } = isoWeekInfo();
   const publishedAt = new Date().toISOString();
   const seoConfig = loadSeoConfig(root);
-  const related = pickRelatedLandingPages(
+  const pageUrl = absUrl(seoConfig.site, `/${slug}`);
+  const fallbackSocial = buildFallbackSocialCopy({
+    title: titlePlain,
+    description,
+    url: pageUrl,
+    phone: seoConfig.site.telephone,
+  });
+  if (linkedinPost) {
+    linkedinPost = `${linkedinPost}\n\n${pageUrl}`.trim();
+  } else {
+    linkedinPost = fallbackSocial.linkedinPost;
+  }
+  if (whatsappPost) {
+    whatsappPost = `${whatsappPost}\n${pageUrl}`.trim();
+  } else {
+    whatsappPost = fallbackSocial.whatsappPost;
+  }
+
+  const relatedLandings = pickRelatedLandingPages(
     seoConfig,
     `${titlePlain} ${description} ${keywords.join(' ')} ${stripHtml(bodyHtml)}`,
     3
   );
+  const relatedWeekly = pickRelatedWeeklyArticles(root, slug, 2);
+  const related = [...relatedWeekly, ...relatedLandings].slice(0, 5);
 
   const page = buildStandalonePage({
     title: titlePlain,
@@ -512,6 +565,8 @@ faqs 最多 2 則。`;
     slug,
     site: seoConfig.site,
     publishedAt,
+    linkedinPost,
+    whatsappPost,
   });
 
   const outHtmlPath = path.join(root, slug);
@@ -531,6 +586,8 @@ faqs 最多 2 則。`;
     keywords,
     faqs,
     publishedAt,
+    linkedinPost,
+    whatsappPost,
   };
   meta.latest = entry;
   meta.history = [entry, ...(meta.history || []).filter((h) => h.slug !== slug)].slice(0, 36);
@@ -539,7 +596,8 @@ faqs 最多 2 則。`;
   fs.writeFileSync(metaPath, JSON.stringify(meta, null, 2), 'utf8');
   console.error('Updated', metaPath);
 
-  const pageUrl = absUrl(seoConfig.site, `/${slug}`);
+  updateBlogWeeklyStaticList(root, meta);
+
   const socialCopy = [
     `【新天地教練專欄｜本週專題】`,
     titlePlain,
@@ -548,15 +606,20 @@ faqs 最多 2 則。`;
     '',
     pageUrl,
     '',
+    '—— LinkedIn 短文 ——',
+    linkedinPost,
+    '',
+    '—— WhatsApp 短文 ——',
+    whatsappPost,
+    '',
     `WhatsApp 查詢：https://wa.me/${String(seoConfig.site.telephone || '').replace(/\D/g, '')}`,
     '',
-    '（可貼上 Google 商家檔案／WhatsApp Status／家長群組）',
+    '（可貼上 Google 商家檔案／WhatsApp Status／家長群組／LinkedIn）',
   ].join('\n');
   fs.writeFileSync(socialPath, socialCopy, 'utf8');
   console.error('Updated', socialPath);
   console.error('--- social copy ---\n' + socialCopy + '\n---');
 
-  // 輕量把本週 FAQ 合併提示寫入（不覆寫全站 FAQ，避免膨脹）
   seoConfig.site.contentLastmod = publishedAt.slice(0, 10);
   fs.writeFileSync(
     path.join(root, 'data', 'seo-config.json'),
@@ -564,14 +627,115 @@ faqs 最多 2 則。`;
     'utf8'
   );
 
-  writeSitemap(root, seoConfig, collectWeeklyArticleUrls(root));
+  writeSitemap(root, seoConfig, [
+    ...collectWeeklyArticleUrls(root),
+    ...collectMonthlyInsightUrls(root),
+    ...collectDigestArticleUrls(root),
+  ]);
   writeRssFeed(root, seoConfig);
   writeLlmsTxt(root, seoConfig);
   buildSearchIndex(root);
   console.error('Updated sitemap.xml, rss.xml, llms.txt, search-index.json');
 }
 
-main().catch((e) => {
-  console.error(e);
-  process.exit(1);
-});
+function extractRefsFromHtml(html) {
+  const refs = [];
+  const section = String(html || '').match(
+    /<section class="weekly-ai-refs">[\s\S]*?<ul>([\s\S]*?)<\/ul>/i
+  );
+  if (!section) return refs;
+  const re = /<li><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>（([^）]*)）<\/li>/gi;
+  let m;
+  while ((m = re.exec(section[1]))) {
+    refs.push({
+      url: m[1],
+      title: stripHtml(m[2]),
+      sourceName: stripHtml(m[3]),
+    });
+  }
+  return refs;
+}
+
+/**
+ * 不呼叫模型：依 meta 與既有正文回寫週報 head／內鏈／分享列。
+ * @returns {number} 更新檔案數
+ */
+export function refreshExistingWeeklyPages(rootDir = root) {
+  const seoConfig = loadSeoConfig(rootDir);
+  let meta = { latest: null, history: [] };
+  try {
+    meta = JSON.parse(fs.readFileSync(path.join(rootDir, 'data', 'weekly-article-meta.json'), 'utf8'));
+  } catch {
+    return 0;
+  }
+  updateBlogWeeklyStaticList(rootDir, meta);
+
+  const list = [meta.latest, ...(meta.history || [])].filter(Boolean);
+  const seen = new Set();
+  let count = 0;
+  for (const entry of list) {
+    if (!entry?.slug || seen.has(entry.slug)) continue;
+    seen.add(entry.slug);
+    const file = path.join(rootDir, entry.slug);
+    if (!fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf8');
+    const bodyMatch = html.match(/<div class="weekly-ai-body">\s*<article[^>]*>([\s\S]*?)<\/article>/i);
+    if (!bodyMatch) continue;
+    const bodyHtml = bodyMatch[1].trim();
+    if (bodyHtml.length < 40) continue;
+
+    const title = entry.title || '本週專題';
+    const description =
+      entry.description ||
+      `${title} — 新天地教練專欄每週原創文章，聚焦香港 SEN 學童游泳教學與家長實務。`;
+    const keywords = normalizeKeywords(entry.keywords || []);
+    const faqs = normalizeFaqs(entry.faqs || []);
+    const publishedAt = entry.publishedAt || new Date().toISOString();
+    const pageUrl = absUrl(seoConfig.site, `/${entry.slug}`);
+    const fallback = buildFallbackSocialCopy({
+      title,
+      description,
+      url: pageUrl,
+      phone: seoConfig.site.telephone,
+    });
+    const linkedinPost = entry.linkedinPost || fallback.linkedinPost;
+    const whatsappPost = entry.whatsappPost || fallback.whatsappPost;
+    const relatedLandings = pickRelatedLandingPages(
+      seoConfig,
+      `${title} ${description} ${keywords.join(' ')} ${stripHtml(bodyHtml)}`,
+      3
+    );
+    const relatedWeekly = pickRelatedWeeklyArticles(rootDir, entry.slug, 2);
+    const related = [...relatedWeekly, ...relatedLandings].slice(0, 5);
+    const refs = extractRefsFromHtml(html);
+
+    const page = buildStandalonePage({
+      title,
+      description,
+      keywords,
+      faqs,
+      bodyHtml,
+      refs,
+      related,
+      slug: entry.slug,
+      site: seoConfig.site,
+      publishedAt,
+      linkedinPost,
+      whatsappPost,
+    });
+    fs.writeFileSync(file, page, 'utf8');
+    count += 1;
+  }
+  return count;
+}
+
+const isCli =
+  process.argv[1] &&
+  path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isCli) {
+  main().catch((e) => {
+    console.error(e);
+    process.exit(1);
+  });
+}

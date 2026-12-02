@@ -1,21 +1,23 @@
 {
   "runs": [
     {
-      "at": "2026-11-28T11:03:09.986Z",
+      "at": "2026-12-02T02:58:27.645Z",
       "ym": "2026-11",
       "weeklyCount": 4,
-      "digestCount": 10,
+      "digestCount": 0,
       "changes": [
         "monthly-insights-2026-11.html",
         "index.html",
         "services.html",
         "resources.html",
-        "blog.html",
-        "extras:sen-guide.html",
-        "generate-content-pages",
-        "seo:resources.html"
+        "blog.html"
       ],
-      "skipped": []
+      "skipped": [
+        {
+          "reason": "no-minimax",
+          "detail": "本機依 W45–W48 撰寫，未呼叫模型，亦未收錄與游泳無關的 RSS。"
+        }
+      ]
     },
     {
       "at": "2026-10-28T09:05:58.796Z",
