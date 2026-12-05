@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T01:46:59.789Z",
+  "updatedAt": "2026-12-05T08:49:21.003Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "《Access All》：殘疾新聞與心理健康",
+      "title": "全面掌握：殘疾議題新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "近距離回顧當前所有殘疾政治議題。",
+      "summary": "深入報道當前殘疾政治議題的最新發展",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -23,10 +23,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "「有人說我不配領取個人獨立津貼」——殘疾權益倡議者憂慮福利改革辯論",
+      "title": "「我被告知自己不配領取個人獨立付款」——殘疾倡議者憂慮福利改革辯論",
       "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T14:57:13.000Z",
-      "summary": "Cerys Davage表示，社會大眾對領取個人獨立津貼人士的態度愈來愈敵視。",
+      "summary": "Cerys Davage表示，社會大眾對領取個人獨立付款者的態度愈來愈敵視。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -55,30 +55,30 @@
           "alt": "A teenager smiles at the camera, she is driving a boat and is wearing a coat with an illuminous hood."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e22c/live/b8d499d0-ef57-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Africa correspondent Simi Jolaoso holds a microphone as she stands on a beach"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b48/live/82e5ecd0-f037-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "David Sillito standing in front of a BBC sign"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4953/live/eeae2070-eee0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "A picture of a young lady smiling at the camera. Only her face can be seen. She has brown hair and blue eyes."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c846/live/50f4d050-f074-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Greta and Arno sat smiling at each other"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f113/live/ff430340-ef50-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Jensen Huang sits in a Congress hearing."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0f18/live/be0afde0-f074-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A reporter holding a microphone with a small gift attached to it"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc25/live/79ad3530-ef2c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Bruno Fernandes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/83d2/live/b8501660-efed-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "The BBC&#x27;s Steve Rosenberg, has short white hair and is wearing a heavy dark coat with a red scarf."
         }
       ],
       "featured": false,
       "slug": "d8b5ed1dc8420"
     },
     {
-      "title": "數千人等候ADHD及自閉症評估，長輪候被形容為「一場悲劇」",
+      "title": "數千名人士等候ADHD與自閉症評估，漫长輪候被形容為「一場悲劇」",
       "url": "https://www.bbc.co.uk/news/articles/ckvg6gyddx5vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T11:23:54.000Z",
-      "summary": "全科醫生警告，ADHD及自閉症評估輪候時間過長，最有需要的人士未能及時獲得評估。",
+      "summary": "一名全科醫生警告，ADHD及自閉症評估輪候時間漫長，令最需要評估的人士未能及時獲得服務。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -103,40 +103,60 @@
           "alt": "Mother Abbie McNeill has long, blonde hair and is wearing a dark green, V-neck jumper and a silver necklace. She is looking at her son Dalton, who is cuddled into her and has short, wavy, blond hair. Dalton is wearing a purple and green knitted jumper and has a dummy in his mouth."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e22c/live/b8d499d0-ef57-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Africa correspondent Simi Jolaoso holds a microphone as she stands on a beach"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b48/live/82e5ecd0-f037-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "David Sillito standing in front of a BBC sign"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4953/live/eeae2070-eee0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "A picture of a young lady smiling at the camera. Only her face can be seen. She has brown hair and blue eyes."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c846/live/50f4d050-f074-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Greta and Arno sat smiling at each other"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f113/live/ff430340-ef50-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Jensen Huang sits in a Congress hearing."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0f18/live/be0afde0-f074-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A reporter holding a microphone with a small gift attached to it"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc25/live/79ad3530-ef2c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Bruno Fernandes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/83d2/live/b8501660-efed-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "The BBC&#x27;s Steve Rosenberg, has short white hair and is wearing a heavy dark coat with a red scarf."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/269f/live/1942e550-ef2c-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "A woman with tied-back dark hair looks directly at the camera."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/28c9/live/85ad5560-efe3-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Benjamin William Day is sat on a chair, staring directly into the camera. He wears a grey t-shirt."
         }
       ],
       "featured": true,
       "slug": "d7da42c0c6ea2"
     },
     {
-      "title": "為何在英國國民保健服務難以取得ADHD或自閉症診斷？",
+      "title": "為何在英國國民保健服務中如此難以取得ADHD或自閉症診斷？",
       "url": "https://www.bbc.co.uk/news/videos/c3j4rwxr1zgyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T08:44:13.000Z",
-      "summary": "Lynne Balmain表示，等候ADHD評估不但造成經濟壓力，也影響她的心理健康與身心安泰。",
+      "summary": "Lynne Balmain表示，等候ADHD評估不僅造成經濟壓力，也影響她的心理健康與身心狀況。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/85a2/live/358e2e50-e972-11f1-99b6-a35a62fa4264.jpg",
           "alt": "Splitscreen showing a head and shoulders shot of a blonde woman with glasses in the top half, and a woman wearing black looking through papers on a sofa in the bottom half."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Steve Rosenberg in a heavy overcoat"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png",
+          "alt": "An image showing Courtney Goffney on the left wearing a red top with a plant and a book case behind her, and her AI clone on the right on a grey background with an &quot;AI-generated&quot; label overlayed."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
+          "alt": "A person runs from a burning building"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc02/live/60e4f8a0-f029-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "David standing inside the BBC&#x27;s New Broadcasting House"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/04ef/live/a0ccec00-ef81-11f1-b7f6-5b8b6009a638.jpg",
+          "alt": "A man is dragged across train tracks by another person in Da Nang, Vietnam."
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b40a/live/03303640-ef41-11f1-99b6-a35a62fa4264.jpg",
@@ -153,26 +173,6 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c877/live/8680cba0-ed6a-11f1-99b6-a35a62fa4264.jpg",
           "alt": "Singer Rihanna holds up her hand near her head as she speaks into a hand-held microphone on a stage."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6732/live/9fd22530-ecf8-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "On the left, Anna Hollian. On the right, Rodrigo Duterte"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5b22/live/16794f20-ece9-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Supporters of the Spanish People&#x27;s Party (PP) celebrate the party&#x27;s victory in the general elections outside the party&#x27;s national headquarters on Calle Genova in Madrid, Spain, on November 29, 2026."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3dd9/live/c0544430-ec9b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Left, Xi Jinping, Middle, Laura Bicker, Right, Kim Jong Un."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/32bb/live/d6874280-ecf4-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "A semi-truck and a vehicle are seen almost crashing."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8ef7/live/e898f4a0-ec90-11f1-99a1-253766e7ad8b.png",
-          "alt": "A split screen of a BBC reporter speaking at night next to a group of people celebrating and waving Spanish flags"
         }
       ],
       "featured": false,
@@ -182,7 +182,7 @@
       "title": "英國、法國及德國推出全新游泳賽事",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "英國游泳協會聯同法國及德國舉辦三國盃，指是時候讓「精英游泳賽事evolution」。",
+      "summary": "英國游泳協會聯同法國及德國舉辦三國盃，指现在是時候讓「精英游泳賽事 evolutive」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -191,50 +191,50 @@
           "alt": "Adam Peaty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/30ba/live/f5d2e970-ef6d-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Lamine Yamal was injured in Barcelona&#x27;s 2-1 win over Atletico Madrid"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d37e/live/9eddcd60-ef59-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Why is Hugh Jackman looking to buy a stake in Norwich City?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc25/live/79ad3530-ef2c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Bruno Fernandes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8e29/live/9b261830-ef3b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Gregor Townsend"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bef0/live/78741500-ee94-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Neil Harris"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f2c4/live/a9ce7910-ef02-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "&#x27;He&#x27;ll be just like any other owner&#x27; - Mark Attansio on Hugh Jackman&#x27;s potential Norwich City investment"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
+          "alt": "FPL Heisenberg"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b86c/live/11a81070-ef38-11f1-99b6-a35a62fa4264.png",
-          "alt": "Lucy Bronze and Maya Le Tissier on England camp"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a3d1/live/fc073f60-ef33-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Daniel Dubois predicts &#x27;demolition job&#x27; for Joseph Parker fight"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/10cf/live/d75ded00-edb0-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Cristiano Ronaldo"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Journalist holding microphone"
         }
       ],
       "featured": false,
       "slug": "d8d5cd2c4c792"
     },
     {
-      "title": "史丹福科學家發現引致注意力缺陷多動症及焦慮的三種隱藏腦部類型",
+      "title": "史丹福科學家發現ADHD與焦慮症背後的三種隱藏腦型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童的腦部掃描，發現三種與注意力缺陷多動症及焦慮相關、難以套用傳統診斷的隱藏腦部類型。這些生物特徵可於診斷前出現，有助及早檢測及提供更有效個人化治療。",
+      "summary": "人工智能分析數千名兒童腦部掃描，揭示ADHD與焦慮症背後三種不符傳統診斷的獨特腦型。這些隱藏生理模式可能在診斷前出現，有助及早檢測及提供更有效個人化治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -251,10 +251,10 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "莫隊移居曼徹斯特成為摘牌動力——摩根",
+      "title": "摩城轉會激勵Morgan再奪獎牌",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-19T17:32:21.000Z",
-      "summary": "什羅普郡游泳運動員奧利・摩根表示，移居曼徹斯特有助激勵他重拾摘牌佳態。",
+      "summary": "什羅普郡泳手Ollie Morgan表示，轉會曼徹斯特有助他重拾奪獎牌狀態。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -263,50 +263,50 @@
           "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/30ba/live/f5d2e970-ef6d-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Lamine Yamal was injured in Barcelona&#x27;s 2-1 win over Atletico Madrid"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d37e/live/9eddcd60-ef59-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Why is Hugh Jackman looking to buy a stake in Norwich City?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc25/live/79ad3530-ef2c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Bruno Fernandes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8e29/live/9b261830-ef3b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Gregor Townsend"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bef0/live/78741500-ee94-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Neil Harris"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f2c4/live/a9ce7910-ef02-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "&#x27;He&#x27;ll be just like any other owner&#x27; - Mark Attansio on Hugh Jackman&#x27;s potential Norwich City investment"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
+          "alt": "FPL Heisenberg"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b86c/live/11a81070-ef38-11f1-99b6-a35a62fa4264.png",
-          "alt": "Lucy Bronze and Maya Le Tissier on England camp"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a3d1/live/fc073f60-ef33-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Daniel Dubois predicts &#x27;demolition job&#x27; for Joseph Parker fight"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/10cf/live/d75ded00-edb0-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Cristiano Ronaldo"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Journalist holding microphone"
         }
       ],
       "featured": false,
       "slug": "d651d0ecad141"
     },
     {
-      "title": "拉姆塞－皮蒂領銜復活的國際游泳聯盟謹慎避免操縱過度",
+      "title": "Ramsay-Peaty領銜復出的ISL避免操縱過度",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ck1wvzryg015o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-17T17:17:18.000Z",
-      "summary": "亞當・拉姆塞－皮蒂將領銜國際游泳聯盟復出的全明星賽。主辦方承諾，鉴于過去的財政問題，不會「操縱過度」。",
+      "summary": "Adam Ramsay-Peaty將領銜國際游泳聯盟復出表演賽主將名單；主辦方吸取過往財務問題，誓言不會「操縱過度」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -315,50 +315,50 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/30ba/live/f5d2e970-ef6d-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Lamine Yamal was injured in Barcelona&#x27;s 2-1 win over Atletico Madrid"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d37e/live/9eddcd60-ef59-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Why is Hugh Jackman looking to buy a stake in Norwich City?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc25/live/79ad3530-ef2c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Bruno Fernandes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8e29/live/9b261830-ef3b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Gregor Townsend"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bef0/live/78741500-ee94-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Neil Harris"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f2c4/live/a9ce7910-ef02-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "&#x27;He&#x27;ll be just like any other owner&#x27; - Mark Attansio on Hugh Jackman&#x27;s potential Norwich City investment"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
+          "alt": "FPL Heisenberg"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b86c/live/11a81070-ef38-11f1-99b6-a35a62fa4264.png",
-          "alt": "Lucy Bronze and Maya Le Tissier on England camp"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a3d1/live/fc073f60-ef33-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Daniel Dubois predicts &#x27;demolition job&#x27; for Joseph Parker fight"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/10cf/live/d75ded00-edb0-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Cristiano Ronaldo"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Journalist holding microphone"
         }
       ],
       "featured": false,
       "slug": "d05b0114382b1"
     },
     {
-      "title": "南非游泳總會稱史密斯的荷蘭轉籍令人傷心",
+      "title": "南非泳總領袖稱Smith轉投荷蘭令人傷心",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmy86x3y5dd8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-12T11:40:04.000Z",
-      "summary": "塔蒂雅娜・史密斯決定轉籍荷蘭，南非游泳總會會長形容此舉「令人傷心」。",
+      "summary": "南非游泳總會負責人表示，Tatjana Smith轉而代表荷蘭出賽，對南非而言是「令人傷心」的決定。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -367,50 +367,50 @@
           "alt": "Tatjana Smith poses on the podium after winning women’s 100m breaststroke gold at the Paris 2024 Olympic Games"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/30ba/live/f5d2e970-ef6d-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Lamine Yamal was injured in Barcelona&#x27;s 2-1 win over Atletico Madrid"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d37e/live/9eddcd60-ef59-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Why is Hugh Jackman looking to buy a stake in Norwich City?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc25/live/79ad3530-ef2c-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Bruno Fernandes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8e29/live/9b261830-ef3b-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Gregor Townsend"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bef0/live/78741500-ee94-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Neil Harris"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f2c4/live/a9ce7910-ef02-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "&#x27;He&#x27;ll be just like any other owner&#x27; - Mark Attansio on Hugh Jackman&#x27;s potential Norwich City investment"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
+          "alt": "FPL Heisenberg"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b86c/live/11a81070-ef38-11f1-99b6-a35a62fa4264.png",
-          "alt": "Lucy Bronze and Maya Le Tissier on England camp"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a3d1/live/fc073f60-ef33-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Daniel Dubois predicts &#x27;demolition job&#x27; for Joseph Parker fight"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/10cf/live/d75ded00-edb0-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Cristiano Ronaldo"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Journalist holding microphone"
         }
       ],
       "featured": false,
       "slug": "d23accacd989f"
     },
     {
-      "title": "190萬人研究發現注意力缺陷多動症與腸胃問題存在顯著關聯",
+      "title": "研究190萬人：ADHD與腸胃問題關聯顯著",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的資料，發現注意力缺陷多動症患者的消化問題比率顯著較高。便秘機會接近兩倍，腸躁症機率高58%，大便失禁機會則超過四倍。",
+      "summary": "研究人員分析逾190萬人資料，發現ADHD與消化問題風險顯著相關。ADHD患者便秘機率接近兩倍、腸易激綜合症高58%，糞失禁則超過四倍。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -427,10 +427,10 @@
       "slug": "d210a90bf98f9"
     },
     {
-      "title": "在ADHD特徵環境下長大的隱藏健康影響",
+      "title": "Growing up with ADHD traits的潛藏健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，兒童時期的ADHD徵狀可能帶來遠超學業與行為範疇的後果。研究追蹤近1.1萬人至中年，發現10歲時有明顯ADHD特徵者，到了中年前後較可能出現多種生理健康問題及健康相關殘障……",
+      "summary": "一項歷時數十年的大型研究顯示，兒童年代的ADHD特徵可能帶來超越校園及行為範疇的長遠影響。研究追蹤近1.1萬人至中年，發現10歲時有明顯ADHD特徵者，到了中年較可能出現多種健康問題及健康相關殘疾。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -450,7 +450,7 @@
       "title": "研究發現ADHD優勢與較佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示ADHD較明亮的一面：成年人若能認識並運用自己的優勢，往往更得快樂、健康，壓力亦較低。ADHD患者較常把創意、幽默及高度專注視為個人優勢，而運用這些優勢與較佳生活質素及較少心理健康問題有關。",
+      "summary": "新研究揭示ADHD較光明的一面：能夠察覺並運用自身 strengths 的成年人更感到快樂、健康及壓力較小。ADHD患者較容易把創意、幽默和高度專注視為個人優勢；運用這些優勢與較佳生活質素及較少心理健康問題有關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -470,7 +470,7 @@
       "title": "機構警告：多國未能防止兒童遭受暴力",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球約半數兒童，即每年約10億名兒童遭受身體、性或心理暴力，並因而受傷、殘疾甚至死亡，原因是各國未落實既有的保護策略。這是世衛組織、聯合國兒童基金會等機構最新報告的發現……",
+      "summary": "全球約半數兒童，即每年近10億名兒童，因遭受身體、性或心理暴力而受傷、殘疾甚至死亡，原因是各國未落實既有保護策略。報告由世界衛生組織、UNICEF及聯合國相關機構發布。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -519,10 +519,10 @@
       "slug": "dd9e0c110c9dc"
     },
     {
-      "title": "為面對死亡風險的1,100萬名兒童帶來希望",
+      "title": "面對疾病死亡風險的1,100萬名兒童帶來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向，當中整合了減少兒童死亡及長期殘疾的關鍵措施，並旨在每年減少140萬宗青少年死亡。去年兒童及青少年死亡人數增至……",
+      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向，整合減少兒童死亡和長期殘疾的關鍵措施，並旨在減少每年140萬名青少年死亡。去年兒童及青少年死亡人數是……的兩倍。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
