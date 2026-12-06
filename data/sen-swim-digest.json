@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T08:49:21.003Z",
+  "updatedAt": "2026-12-06T08:35:11.346Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "全面掌握：殘疾議題新聞與心理健康",
+      "title": "《Access All》：殘疾議題新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "深入報道當前殘疾政治議題的最新發展",
+      "summary": "近觀當前所有殘疾政治議題",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -23,10 +23,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "「我被告知自己不配領取個人獨立付款」——殘疾倡議者憂慮福利改革辯論",
+      "title": "「我被告知自己不值得領取傷殘津貼」——殘疾倡議者憂慮福利改革辯論",
       "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T14:57:13.000Z",
-      "summary": "Cerys Davage表示，社會大眾對領取個人獨立付款者的態度愈來愈敵視。",
+      "summary": "Cerys Davage表示，社會公眾對領取傷殘津貼人士的態度愈來愈敵視。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -55,30 +55,30 @@
           "alt": "A teenager smiles at the camera, she is driving a boat and is wearing a coat with an illuminous hood."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b48/live/82e5ecd0-f037-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "David Sillito standing in front of a BBC sign"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7ba5/live/0ae07f40-f0f3-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Nidal Hasan"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c846/live/50f4d050-f074-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Greta and Arno sat smiling at each other"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/59d3/live/42dec520-f141-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "An AI-generated image of a room in an apartment being advertised for renting in New York City."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0f18/live/be0afde0-f074-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A reporter holding a microphone with a small gift attached to it"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/36c9/live/e28b38f0-f13d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A person in a black hooded coat battles strong winds"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/83d2/live/b8501660-efed-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The BBC&#x27;s Steve Rosenberg, has short white hair and is wearing a heavy dark coat with a red scarf."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/dc36/live/6d8a1690-f08c-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn"
         }
       ],
       "featured": false,
       "slug": "d8b5ed1dc8420"
     },
     {
-      "title": "數千名人士等候ADHD與自閉症評估，漫长輪候被形容為「一場悲劇」",
+      "title": "數千人等候ADHD及自閉症評估，長輪候被指是「一場悲劇」",
       "url": "https://www.bbc.co.uk/news/articles/ckvg6gyddx5vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T11:23:54.000Z",
-      "summary": "一名全科醫生警告，ADHD及自閉症評估輪候時間漫長，令最需要評估的人士未能及時獲得服務。",
+      "summary": "全科醫生警告，ADHD及自閉症評估輪候過長，令最有需要的人士未能獲得診治。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -103,40 +103,48 @@
           "alt": "Mother Abbie McNeill has long, blonde hair and is wearing a dark green, V-neck jumper and a silver necklace. She is looking at her son Dalton, who is cuddled into her and has short, wavy, blond hair. Dalton is wearing a purple and green knitted jumper and has a dummy in his mouth."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b48/live/82e5ecd0-f037-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "David Sillito standing in front of a BBC sign"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7ba5/live/0ae07f40-f0f3-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Nidal Hasan"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c846/live/50f4d050-f074-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Greta and Arno sat smiling at each other"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/59d3/live/42dec520-f141-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "An AI-generated image of a room in an apartment being advertised for renting in New York City."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0f18/live/be0afde0-f074-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A reporter holding a microphone with a small gift attached to it"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/36c9/live/e28b38f0-f13d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A person in a black hooded coat battles strong winds"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/83d2/live/b8501660-efed-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The BBC&#x27;s Steve Rosenberg, has short white hair and is wearing a heavy dark coat with a red scarf."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/dc36/live/6d8a1690-f08c-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Billionaire Skype co-founder and Anthropic investor Jaan Tallinn"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/28c9/live/85ad5560-efe3-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Benjamin William Day is sat on a chair, staring directly into the camera. He wears a grey t-shirt."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6537/live/4498ffa0-f13e-11f1-99b6-a35a62fa4264.png",
+          "alt": "AI generated image of a woman smiling at a camera"
         }
       ],
       "featured": true,
       "slug": "d7da42c0c6ea2"
     },
     {
-      "title": "為何在英國國民保健服務中如此難以取得ADHD或自閉症診斷？",
+      "title": "為何在英國國民保健服務獲得ADHD或自閉症診斷如此困難？",
       "url": "https://www.bbc.co.uk/news/videos/c3j4rwxr1zgyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T08:44:13.000Z",
-      "summary": "Lynne Balmain表示，等候ADHD評估不僅造成經濟壓力，也影響她的心理健康與身心狀況。",
+      "summary": "Lynne Balmain指出，等候ADHD評估不僅造成經濟壓力，也影響她的心理健康與整體福祉。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/85a2/live/358e2e50-e972-11f1-99b6-a35a62fa4264.jpg",
           "alt": "Splitscreen showing a head and shoulders shot of a blonde woman with glasses in the top half, and a woman wearing black looking through papers on a sofa in the bottom half."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Composite photos of Gary O&#x27;Donoghue and Nidal Hasan"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3c0f/live/0be493b0-f0f1-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "A split screen image. On the left, Carrie Davies. On the right, a construction vehicle seen next to building work in front of sandy mountains."
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4fa8/live/27791600-effc-11f1-99a1-253766e7ad8b.jpg",
@@ -165,14 +173,6 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg",
           "alt": "Left, a boat on the water. Right, Africa correspondent Simi Jolaoso."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2e1a/live/1bd32770-ee0b-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Warren Buffett sitting down speaking into a microphone with his hand raised. He is wearing a suit and glasses"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c877/live/8680cba0-ed6a-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Singer Rihanna holds up her hand near her head as she speaks into a hand-held microphone on a stage."
         }
       ],
       "featured": false,
@@ -182,7 +182,7 @@
       "title": "英國、法國及德國推出全新游泳賽事",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "英國游泳協會聯同法國及德國舉辦三國盃，指现在是時候讓「精英游泳賽事 evolutive」。",
+      "summary": "Aquatics GB聯同法國及德國舉辦新一屆三國盃，並指是時候讓「精英游泳競賽 evol 進」了。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -191,40 +191,40 @@
           "alt": "Adam Peaty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Matheus Cunha and a small image of Jermain Defoe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Joe Hart and a small image of Chris Richards"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4ca1/live/1f9b5d20-f0f7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Leah Williamson talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6717/live/78d07e20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman smiles at a topless Dominic Calvert-Lewin celebrating"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/46b0/live/0ccaaf20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jermain Defoe and Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
-          "alt": "FPL Heisenberg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f5b/live/632c5a10-f0f9-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Lucy Bronze getting her 150 cap for England alongside Jill Scott"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f961/live/3b908a40-f0f8-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Ella Toone talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50ea/live/cfe0ff20-f0d7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "John Egan talking to the BBC about Sergej Jakirovic"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Journalist holding microphone"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/23e2/live/a7c8dcc0-f0bd-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Manchester United fans protesting outside Carrington, with police officers in the foreground."
         }
       ],
       "featured": false,
@@ -234,7 +234,7 @@
       "title": "史丹福科學家發現ADHD與焦慮症背後的三種隱藏腦型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童腦部掃描，揭示ADHD與焦慮症背後三種不符傳統診斷的獨特腦型。這些隱藏生理模式可能在診斷前出現，有助及早檢測及提供更有效個人化治療。",
+      "summary": "史丹福大學科學家利用人工智能分析數千名兒童的腦部掃描，發現ADHD與焦慮症背後有三種不同腦型，並不完全符合傳統診斷。這些隱藏的生物模式可能在診斷前出現，有助及早檢測及提供更有效、個人化的治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -251,10 +251,10 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "摩城轉會激勵Morgan再奪獎牌",
+      "title": "摩曼搬遷激勵Morgan重拾獎牌光輝",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-19T17:32:21.000Z",
-      "summary": "什羅普郡泳手Ollie Morgan表示，轉會曼徹斯特有助他重拾奪獎牌狀態。",
+      "summary": "什羅普郡游泳選手奧利·摩根表示，搬到曼徹斯特有助激勵自己重返奪牌狀態。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -263,50 +263,50 @@
           "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Matheus Cunha and a small image of Jermain Defoe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Joe Hart and a small image of Chris Richards"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4ca1/live/1f9b5d20-f0f7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Leah Williamson talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6717/live/78d07e20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman smiles at a topless Dominic Calvert-Lewin celebrating"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/46b0/live/0ccaaf20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jermain Defoe and Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
-          "alt": "FPL Heisenberg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f5b/live/632c5a10-f0f9-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Lucy Bronze getting her 150 cap for England alongside Jill Scott"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f961/live/3b908a40-f0f8-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Ella Toone talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50ea/live/cfe0ff20-f0d7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "John Egan talking to the BBC about Sergej Jakirovic"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Journalist holding microphone"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/23e2/live/a7c8dcc0-f0bd-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Manchester United fans protesting outside Carrington, with police officers in the foreground."
         }
       ],
       "featured": false,
       "slug": "d651d0ecad141"
     },
     {
-      "title": "Ramsay-Peaty領銜復出的ISL避免操縱過度",
+      "title": "Ramsay-Peaty領銜復活的ISL，避免操勞過度",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ck1wvzryg015o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-17T17:17:18.000Z",
-      "summary": "Adam Ramsay-Peaty將領銜國際游泳聯盟復出表演賽主將名單；主辦方吸取過往財務問題，誓言不會「操縱過度」。",
+      "summary": "亞當·拉姆齊-皮蒂將領銜國際游泳聯盟重啟的全明星賽；主辦方誓言不會在過往財務問題後「操勞過度」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -315,50 +315,50 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Matheus Cunha and a small image of Jermain Defoe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Joe Hart and a small image of Chris Richards"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4ca1/live/1f9b5d20-f0f7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Leah Williamson talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6717/live/78d07e20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman smiles at a topless Dominic Calvert-Lewin celebrating"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/46b0/live/0ccaaf20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jermain Defoe and Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
-          "alt": "FPL Heisenberg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f5b/live/632c5a10-f0f9-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Lucy Bronze getting her 150 cap for England alongside Jill Scott"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f961/live/3b908a40-f0f8-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Ella Toone talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50ea/live/cfe0ff20-f0d7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "John Egan talking to the BBC about Sergej Jakirovic"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Journalist holding microphone"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/23e2/live/a7c8dcc0-f0bd-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Manchester United fans protesting outside Carrington, with police officers in the foreground."
         }
       ],
       "featured": false,
       "slug": "d05b0114382b1"
     },
     {
-      "title": "南非泳總領袖稱Smith轉投荷蘭令人傷心",
+      "title": "南非游泳總會主席：Smith轉投荷蘭令人傷心",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmy86x3y5dd8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-12T11:40:04.000Z",
-      "summary": "南非游泳總會負責人表示，Tatjana Smith轉而代表荷蘭出賽，對南非而言是「令人傷心」的決定。",
+      "summary": "南非游泳總會主席表示，塔佳娜·史密斯決定轉投荷蘭，對南非而言是「令人傷心」的事。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -367,50 +367,50 @@
           "alt": "Tatjana Smith poses on the podium after winning women’s 100m breaststroke gold at the Paris 2024 Olympic Games"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60c6/live/2d2de8d0-f01c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino looks concerned in a black Manchester United training top"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Matheus Cunha and a small image of Jermain Defoe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef88/live/5ef07970-f01a-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Mauricio Pochettino looks at the camera while being interviewed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Joe Hart and a small image of Chris Richards"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/67bb/live/09a656d0-f01d-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "BBC Sport reporter Betty Glover daps Mauricio Pochettino after an interview"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4ca1/live/1f9b5d20-f0f7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Leah Williamson talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fbd4/live/07040710-eff0-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Lauren Hemp speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6717/live/78d07e20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Mark Chapman smiles at a topless Dominic Calvert-Lewin celebrating"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1b94/live/a1d180c0-efef-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Mauricio Pochettino"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/46b0/live/0ccaaf20-f10b-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Jermain Defoe and Mauricio Pochettino"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b4df/live/c6840c20-f018-11f1-b798-c3540079c0bd.jpg",
-          "alt": "FPL Heisenberg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8f5b/live/632c5a10-f0f9-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Lucy Bronze getting her 150 cap for England alongside Jill Scott"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1fa6/live/767f2c10-f003-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Elizabeth Conway with a cutout of Angel Diaz and a Chile flag layered on"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f961/live/3b908a40-f0f8-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Ella Toone talking to the BBC"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2640/live/d51ff070-f00c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Esme Morgan speaking on the Women&#x27;s Football Weekly podcast."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50ea/live/cfe0ff20-f0d7-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "John Egan talking to the BBC about Sergej Jakirovic"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1334/live/ff3ce9b0-f009-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Journalist holding microphone"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/23e2/live/a7c8dcc0-f0bd-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Manchester United fans protesting outside Carrington, with police officers in the foreground."
         }
       ],
       "featured": false,
       "slug": "d23accacd989f"
     },
     {
-      "title": "研究190萬人：ADHD與腸胃問題關聯顯著",
+      "title": "190萬人研究發現ADHD與腸胃問題有顯著關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人資料，發現ADHD與消化問題風險顯著相關。ADHD患者便秘機率接近兩倍、腸易激綜合症高58%，糞失禁則超過四倍。",
+      "summary": "研究人員分析逾190萬人的資料，發現ADHD與消化問題患病率大幅上升有關。ADHD患者的便秘機率接近兩倍，腸躁症機率高58%，遺尿症機率則超過四倍。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -427,10 +427,10 @@
       "slug": "d210a90bf98f9"
     },
     {
-      "title": "Growing up with ADHD traits的潛藏健康影響",
+      "title": "在具有 ADHD 特徵的環境下長大的隱藏健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，兒童年代的ADHD特徵可能帶來超越校園及行為範疇的長遠影響。研究追蹤近1.1萬人至中年，發現10歲時有明顯ADHD特徵者，到了中年較可能出現多種健康問題及健康相關殘疾。",
+      "summary": "一項歷時數十年、涵蓋近 1.1 萬人的研究顯示，兒童時期的 ADHD 徵狀可能帶來超越學業與行為的長遠健康後果。10 歲時有明顯 ADHD 特徵者，日後較可能面對多種生理健康問題及健康相關殘疾。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -447,10 +447,10 @@
       "slug": "dae7f6ecdd7d4"
     },
     {
-      "title": "研究發現ADHD優勢與較佳心理健康有關",
+      "title": "研究發現 ADHD 優點與更佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示ADHD較光明的一面：能夠察覺並運用自身 strengths 的成年人更感到快樂、健康及壓力較小。ADHD患者較容易把創意、幽默和高度專注視為個人優勢；運用這些優勢與較佳生活質素及較少心理健康問題有關。",
+      "summary": "新研究揭示 ADHD 的正面一面：成年人若能認識並運用自己的優點，往往更開心、更健康，压力亦較少。ADHD 人士較常將創意、幽默及高度專注視為個人長處；運用這些優點與較佳生活質素及較少心理健康問題有關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -467,10 +467,10 @@
       "slug": "da31dfb8131ce"
     },
     {
-      "title": "機構警告：多國未能防止兒童遭受暴力",
+      "title": "聯合國機構警告：多國未能防止兒童遭受暴力",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球約半數兒童，即每年近10億名兒童，因遭受身體、性或心理暴力而受傷、殘疾甚至死亡，原因是各國未落實既有保護策略。報告由世界衛生組織、UNICEF及聯合國相關機構發布。",
+      "summary": "世界衛生組織、UNICEF 等機構發表新報告指出，全球約半數兒童，即每年近 10 億人，遭受身體、性或心理暴力，並因此受傷、殘疾甚至死亡，原因是各國未能落實既有的兒童保護策略。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -519,10 +519,10 @@
       "slug": "dd9e0c110c9dc"
     },
     {
-      "title": "面對疾病死亡風險的1,100萬名兒童帶來希望",
+      "title": "為面對疾病致命風險的 1,100 萬名兒童帶來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向，整合減少兒童死亡和長期殘疾的關鍵措施，並旨在減少每年140萬名青少年死亡。去年兒童及青少年死亡人數是……的兩倍。",
+      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略，冀整合措施，減少兒童死亡及長期殘疾，並每年減少 140 萬名青少年死亡。去年兒童及青少年死亡人數較前年增加一倍。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
