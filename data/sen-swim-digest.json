@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-07T09:30:23.039Z",
+  "updatedAt": "2026-12-08T11:41:10.391Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "大學是英國企業體系的基石，但卻被任由自生自滅｜希瑟·斯圖亞特",
+      "title": "大學是英國公營企業體系的根基，卻只能自生自滅｜希瑟·史都華",
       "url": "https://www.theguardian.com/business/2026/dec/06/universities-are-part-of-the-bedrock-of-uk-plc-but-they-are-being-left-to-sink-or-swim",
       "publishedAt": "2026-12-06T11:10:30.000Z",
-      "summary": "移民管制措施加快並擴大，令本已缺乏充足資金、如今還要裁員的重要行業承受更大壓力。去年，當斯肯索普英國鋼鐵公司的中國擁有人威脅退出並關閉其歷史悠久的高爐時，工黨議員被拉到威斯敏斯特於星期六匆忙立法，讓部長得以……",
+      "summary": "移民 crackdown 的速度與規模，令本已資金不足、裁減職位的重要行業承受更大壓力。去年，英國鋼鐵公司斯肯索普廠的中國股東揚言撤資並關閉歷史悠久的高爐，工黨遂在周六召國會議員到威斯敏斯特立法，讓大臣得以迅速採取行動。",
       "sourceName": "《衛報》教育",
       "sourceId": "guardian-education",
       "images": [
@@ -55,10 +55,10 @@
       "slug": "d37ea6c39026e"
     },
     {
-      "title": "全面接觸：殘疾新聞與心理健康",
+      "title": "人人可及：殘疾新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "近距離了解當前所有與殘疾議題相關的政治動態",
+      "summary": "聚焦當前所有殘疾議題及政治動向。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -75,10 +75,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "「有人說我不配領取個人獨立津貼」——殘疾活動家擔心福利改革辯論",
+      "title": "「我被告知自己不配領取個人獨立付款」——殘疾倡議者憂慮福利改革辯論",
       "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T14:57:13.000Z",
-      "summary": "西路絲·達維奇表示，社會大眾對領取個人獨立津貼人士的態度日益敵視。",
+      "summary": "西路斯·達治指，公眾對領取個人獨立付款人士的態度愈來愈敵視。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -107,30 +107,30 @@
           "alt": "A teenager smiles at the camera, she is driving a boat and is wearing a coat with an illuminous hood."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1afb/live/de92ece0-f212-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "A screenshot of Meghan, Duchess of Sussex sitting in a radio studio with headphones on laughing."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/96b2/live/bc56d580-f2f6-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A boy wears glasses and a grey school uniform suit during an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fa17/live/e0e6b3d0-f205-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Emmie reading a book"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f38a/live/e99fdf30-f2e4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "A man and woman sitting outside a partially destroyed building."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9b50/live/0184ba70-f205-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "A person with short hair wearing a purple shirt writes on a chalk board"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/99bf/live/dee7d9e0-f2f2-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A woman in a crowd holds up a picture of Jacky Jie Cai Liang, a Chinese immigrant chef with short black hair wearing a black polo-shirt."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27ff/live/c9fed280-f1ae-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The Manchester City logo on a corner flag."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2f82/live/82ef49c0-f2f7-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A bomb being exploded inside a controlled demolition area"
         }
       ],
       "featured": false,
       "slug": "d8b5ed1dc8420"
     },
     {
-      "title": "漫長等候「是一場悲劇」，數千人輪候ADHD及自閉症評估",
+      "title": "數千人等候 ADHD 與自閉症評估，長輪候時間是一場「悲劇」",
       "url": "https://www.bbc.co.uk/news/articles/ckvg6gyddx5vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T11:23:54.000Z",
-      "summary": "全科醫生警告，ADHD及自閉症評估輪候時間漫長，意味着最有需要的人士未能獲得評估。",
+      "summary": "全科醫生警告，ADHD 及自閉症評估輪候時間過長，令最有需要的人士未能獲得診斷。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -155,34 +155,34 @@
           "alt": "Mother Abbie McNeill has long, blonde hair and is wearing a dark green, V-neck jumper and a silver necklace. She is looking at her son Dalton, who is cuddled into her and has short, wavy, blond hair. Dalton is wearing a purple and green knitted jumper and has a dummy in his mouth."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1afb/live/de92ece0-f212-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "A screenshot of Meghan, Duchess of Sussex sitting in a radio studio with headphones on laughing."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/96b2/live/bc56d580-f2f6-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A boy wears glasses and a grey school uniform suit during an interview"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fa17/live/e0e6b3d0-f205-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Emmie reading a book"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f38a/live/e99fdf30-f2e4-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "A man and woman sitting outside a partially destroyed building."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9b50/live/0184ba70-f205-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "A person with short hair wearing a purple shirt writes on a chalk board"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/99bf/live/dee7d9e0-f2f2-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A woman in a crowd holds up a picture of Jacky Jie Cai Liang, a Chinese immigrant chef with short black hair wearing a black polo-shirt."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27ff/live/c9fed280-f1ae-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The Manchester City logo on a corner flag."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2f82/live/82ef49c0-f2f7-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "A bomb being exploded inside a controlled demolition area"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/259e/live/a5f5e740-f1ca-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "A poster of Gadi Eisenkot with a crowd of people in front, holding Israeli flags"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6e7c/live/7f71b070-f262-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "A large inflatable santa on a wall with graffiti on it"
         }
       ],
       "featured": true,
       "slug": "d7da42c0c6ea2"
     },
     {
-      "title": "為何在英國國民醫療服務制度下取得ADHD或自閉症診斷如此困難？",
+      "title": "為何在英國國民保健服務中取得 ADHD 或自閉症診斷如此困難？",
       "url": "https://www.bbc.co.uk/news/videos/c3j4rwxr1zgyo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T08:44:13.000Z",
-      "summary": "萊恩·鮑爾梅因表示，輪候ADHD評估不僅造成經濟壓力，也影響她的心理健康與身心狀況。",
+      "summary": "萊恩·巴爾梅因指，等待 ADHD 評估不但造成經濟壓力，也影響其心理健康與身心安泰。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -197,6 +197,10 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/febd/live/bc624050-f1bb-11f1-a094-5fdc692f3e33.jpg",
           "alt": "An aerial image of destroyed homes and debris"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/dd60/live/46b34ae0-f240-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Handout image of Ron, Harry and Hermione walking around Hogwarts in their robes"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg",
@@ -221,10 +225,6 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0bb9/live/cf018cc0-eff4-11f1-94e8-f5fc2bd6120d.jpg",
           "alt": "A person runs from a burning building"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fc02/live/60e4f8a0-f029-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "David standing inside the BBC&#x27;s New Broadcasting House"
         }
       ],
       "featured": false,
@@ -234,7 +234,7 @@
       "title": "英國、法國及德國推出全新游泳賽事",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "Aquatics GB聯同法國及德國舉辦全新「三國盃」，並表示現在是時候讓「頂尖游泳賽事 evolve」。",
+      "summary": "Aquatics GB聯同法國及德國舉辦全新「三國盃」，並指是時候讓頂尖游泳賽事 Evolve。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -243,50 +243,50 @@
           "alt": "Adam Peaty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27ff/live/c9fed280-f1ae-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The Manchester City logo on a corner flag."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ca42/live/1edb0180-f2f3-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Declan Rice with contract"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2201/live/29467be0-f1d1-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Declan Rice and Danny Murphy"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed50/live/9d465a80-f238-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Beckham"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2587/live/71fd0df0-f185-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Nesta McGregor"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/140b/live/5e853c70-f2f7-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/12ea/live/0260fb30-f1b9-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Luca Wiiliams-Barnett looks on, with, inset, Spurs fan, Alphonso"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4744/live/3ee71010-f2ec-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Rodri"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2cb/live/9fd90f30-f17b-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Co-host flags"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5a1f/live/069e75c0-f2d5-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Steve Bracknall"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8279/live/539373f0-f10c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Hull City player celebrating a goal"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a36/live/86b6aba0-f2ef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2aeb/live/2d44a640-f0fa-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Ella Toone talking to the BBC"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fa9a/live/939e2c60-f2e7-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Leeds fan Lewis Deighton"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Matheus Cunha and a small image of Jermain Defoe"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7c37/live/21ac8160-f28d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury and Anthony Joshua"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Joe Hart and a small image of Chris Richards"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe4/live/31840b40-f287-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Anthony Joshua"
         }
       ],
       "featured": false,
       "slug": "d8d5cd2c4c792"
     },
     {
-      "title": "史丹福科學家發現ADHD與焦慮症背後的三種隱藏腦型",
+      "title": "史丹福科學家發現ADHD與焦慮症背後三種隱藏腦類型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童的腦部掃描，揭示ADHD及焦慮症背後三種未能完全符合傳統診斷的腦型。這些隱藏生物模式或會在診斷前出現，有助提早發現及提供更有效個人化治療。",
+      "summary": "人工智能分析數千名兒童腦部掃描，揭示ADHD及焦慮症背後三種獨特腦類型，不易套用傳統診斷。這些生物特徵可於診斷前出現，或有助早期檢測及提供更有效個人化治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -303,10 +303,10 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "莫Morgan：轉投曼徹斯特激勵自己再奪獎牌",
+      "title": "莫頓轉會激勵Morgan摘獎",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-19T17:32:21.000Z",
-      "summary": "什羅普郡游泳選手奧利·莫根表示，轉到曼徹斯特游泳激勵他重拾奪牌狀態。",
+      "summary": "什羅普郡泳手奧利·Morgan表示，轉往曼徹斯特有助激勵他重拾摘金狀態。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -315,50 +315,50 @@
           "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27ff/live/c9fed280-f1ae-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The Manchester City logo on a corner flag."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ca42/live/1edb0180-f2f3-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Declan Rice with contract"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2201/live/29467be0-f1d1-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Declan Rice and Danny Murphy"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed50/live/9d465a80-f238-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Beckham"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2587/live/71fd0df0-f185-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Nesta McGregor"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/140b/live/5e853c70-f2f7-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/12ea/live/0260fb30-f1b9-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Luca Wiiliams-Barnett looks on, with, inset, Spurs fan, Alphonso"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4744/live/3ee71010-f2ec-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Rodri"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2cb/live/9fd90f30-f17b-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Co-host flags"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5a1f/live/069e75c0-f2d5-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Steve Bracknall"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8279/live/539373f0-f10c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Hull City player celebrating a goal"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a36/live/86b6aba0-f2ef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2aeb/live/2d44a640-f0fa-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Ella Toone talking to the BBC"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fa9a/live/939e2c60-f2e7-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Leeds fan Lewis Deighton"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Matheus Cunha and a small image of Jermain Defoe"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7c37/live/21ac8160-f28d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury and Anthony Joshua"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Joe Hart and a small image of Chris Richards"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe4/live/31840b40-f287-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Anthony Joshua"
         }
       ],
       "featured": false,
       "slug": "d651d0ecad141"
     },
     {
-      "title": "Ramsay-Peaty領銜，復活的ISL慎防過度擴張",
+      "title": "Ramsay-Peaty領銜，復興國際游泳聯賽謹慎避免操之過急",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ck1wvzryg015o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-17T17:17:18.000Z",
-      "summary": "亞當·Ramsay-Peaty將領銜國際游泳聯盟復出後的全明星賽，主辦方承諾在曾面對財政問題後不會「過度擴張」。",
+      "summary": "亞當·Ramsay-Peaty將領銜國際游泳聯賽重啟的全明星賽；主辦方因過往財政問題，誓言不會「操之過急」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -367,40 +367,40 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27ff/live/c9fed280-f1ae-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The Manchester City logo on a corner flag."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ca42/live/1edb0180-f2f3-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Declan Rice with contract"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2201/live/29467be0-f1d1-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Declan Rice and Danny Murphy"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed50/live/9d465a80-f238-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Beckham"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2587/live/71fd0df0-f185-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Nesta McGregor"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/140b/live/5e853c70-f2f7-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/12ea/live/0260fb30-f1b9-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Luca Wiiliams-Barnett looks on, with, inset, Spurs fan, Alphonso"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4744/live/3ee71010-f2ec-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Rodri"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2cb/live/9fd90f30-f17b-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Co-host flags"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5a1f/live/069e75c0-f2d5-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Steve Bracknall"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8279/live/539373f0-f10c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Hull City player celebrating a goal"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a36/live/86b6aba0-f2ef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2aeb/live/2d44a640-f0fa-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Ella Toone talking to the BBC"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fa9a/live/939e2c60-f2e7-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Leeds fan Lewis Deighton"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Matheus Cunha and a small image of Jermain Defoe"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7c37/live/21ac8160-f28d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury and Anthony Joshua"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Joe Hart and a small image of Chris Richards"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe4/live/31840b40-f287-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Anthony Joshua"
         }
       ],
       "featured": false,
@@ -410,7 +410,7 @@
       "title": "南非游泳總會主席：Smith轉投荷蘭令人傷心",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmy86x3y5dd8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-12T11:40:04.000Z",
-      "summary": "塔佳娜·Smith決定轉投荷蘭，南非游泳總會主席表示對南非而言是件「令人傷心」的事。",
+      "summary": "塔蒂亞娜·Smith決定轉投荷蘭隊，對南非而言令人「傷心」，該國游泳總會主席如此表示。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -419,50 +419,50 @@
           "alt": "Tatjana Smith poses on the podium after winning women’s 100m breaststroke gold at the Paris 2024 Olympic Games"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27ff/live/c9fed280-f1ae-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "The Manchester City logo on a corner flag."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ca42/live/1edb0180-f2f3-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Declan Rice with contract"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2201/live/29467be0-f1d1-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Declan Rice and Danny Murphy"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed50/live/9d465a80-f238-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "David Beckham"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2587/live/71fd0df0-f185-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Nesta McGregor"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/140b/live/5e853c70-f2f7-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/12ea/live/0260fb30-f1b9-11f1-a094-5fdc692f3e33.jpg",
-          "alt": "Luca Wiiliams-Barnett looks on, with, inset, Spurs fan, Alphonso"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4744/live/3ee71010-f2ec-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Rodri"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2cb/live/9fd90f30-f17b-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Co-host flags"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5a1f/live/069e75c0-f2d5-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Steve Bracknall"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8279/live/539373f0-f10c-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Hull City player celebrating a goal"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3a36/live/86b6aba0-f2ef-11f1-99b6-a35a62fa4264.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2aeb/live/2d44a640-f0fa-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Ella Toone talking to the BBC"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fa9a/live/939e2c60-f2e7-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Leeds fan Lewis Deighton"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c132/live/97842140-f107-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Matheus Cunha and a small image of Jermain Defoe"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7c37/live/21ac8160-f28d-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Tyson Fury and Anthony Joshua"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/50c7/live/20dc9510-f10a-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "Joe Hart and a small image of Chris Richards"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe4/live/31840b40-f287-11f1-99a1-253766e7ad8b.jpg",
+          "alt": "Anthony Joshua"
         }
       ],
       "featured": false,
       "slug": "d23accacd989f"
     },
     {
-      "title": "190萬人研究發現 ADHD 與腸胃問題存在顯著關聯",
+      "title": "研究分析190萬人，發現ADHD與腸胃問題有顯著關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的數據，發現 ADHD 與消化問題比率大幅上升相關。ADHD 患者便秘機率接近兩倍、腸躁症機率高58%，糞失禁更超過四倍。",
+      "summary": "研究人員分析逾190萬人的數據，發現ADHD與較高比率的消化問題相關。ADHD患者便秘機率接近兩倍，腸躁症機率高58%，糞失禁則超過四倍。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -479,10 +479,10 @@
       "slug": "d210a90bf98f9"
     },
     {
-      "title": "在具有 ADHD 特徵的環境中成長所帶來的隱藏健康影響",
+      "title": "在成長過程中帶有ADHD特徵的隱藏健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，兒童期 ADHD 徵狀的影響或遠超校園與行為。研究追蹤近1.1萬人至中年，發現10歲時有明顯 ADHD 特徵者，日後較易出現多種健康問題及健康相關殘障。",
+      "summary": "一項歷時數十年的大型研究顯示，兒童時期的ADHD徵兆可能影響健康，後果遠超學校和行為層面。研究追蹤近1.1萬人由童年至中年，發現10歲時有明顯ADHD特徵者較可能出現多重生理健康問題及健康相關殘障。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -499,10 +499,10 @@
       "slug": "dae7f6ecdd7d4"
     },
     {
-      "title": "研究發現 ADHD 的強項與較佳心理健康有關",
+      "title": "研究發現ADHD的優點與較佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示 ADHD 較光明的一面：成年人若能認識並運用自己的強項，會更快樂、更健康，壓力亦較低。ADHD 患者較常將創意、幽默及高度專注視為個人強項，運用這些強項與較佳生活品質及較少心理健康問題相關。",
+      "summary": "新研究揭示ADHD較光明的一面：成年人若能認識並運用自己的優點，會感到更開心、更健康，壓力亦較少。ADHD患者較容易將創意、幽默及高度專注視為個人優點；運用這些優點與較佳生活品質及較少心理健康問題有關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -522,7 +522,7 @@
       "title": "機構警告：各國未能防止兒童遭受暴力",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球一半兒童每年約10億人遭受身體、性或心理暴力，並因各國未落實既定保護策略而受傷、殘疾甚至死亡。這是世衛組織、聯合國兒童基金會等機構今日發布報告所指出的情況。",
+      "summary": "全球一半兒童，即每年約10億名兒童，身體、性或心理暴力，造成受傷、殘疾及死亡；各國未有落實既定保護策略。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -571,10 +571,10 @@
       "slug": "dd9e0c110c9dc"
     },
     {
-      "title": "為面臨疾病死亡威脅的1,100萬名兒童帶來希望",
+      "title": "為面對疾病死亡風險的1,100萬名兒童帶來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向，透過整合關鍵措施，减少兒童死亡及長期殘疾。策略亦旨在減少每年140萬名青少年死亡，並改善兒童及青少年的健康。",
+      "summary": "世界衛生大會有力支持兒童及青少年健康的新策略方向，結合減少兒童死亡和長期殘疾的重要措施，並旨在減少每年140萬名青少年死亡。去年兒童及青少年死亡人數是……",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
