@@ -1,7 +1,7 @@
 /**
  * 全站共用 header／footer／腳本引用（單一來源）
  */
-export const CSS_HREF = 'css/style.css?v=20261210a';
+export const CSS_HREF = 'css/style.css?v=20261210b';
 
 export const SCRIPT_TAGS = `<script src="js/site-ui.js?v=20261022b" defer></script>
     <script src="js/share.js?v=20260302a" defer></script>
@@ -10,6 +10,36 @@ export const SCRIPT_TAGS = `<script src="js/site-ui.js?v=20261022b" defer></scri
 
 export const WA_NAV =
   'https://wa.me/85297083907?text=' + encodeURIComponent('多謝家長的查詢');
+
+const navIcon = (paths) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+
+const NAV_ICONS = {
+  index: navIcon(
+    '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/>'
+  ),
+  about: navIcon(
+    '<circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M2.8 19c.8-3 2.9-4.6 6.2-4.6s5.4 1.6 6.2 4.6"/><path d="M14.2 14.6c2.1.2 3.8 1.3 4.6 3.4"/>'
+  ),
+  services: navIcon(
+    '<path d="M4 7.5h16"/><path d="M4 12h16"/><path d="M4 16.5h10"/><circle cx="18.5" cy="16.5" r="2"/>'
+  ),
+  'why-us': navIcon(
+    '<path d="M12 3.2 14.4 8.8l6 .5-4.6 3.9 1.5 5.8L12 16.4 6.7 19l1.5-5.8L3.6 9.3l6-.5z"/>'
+  ),
+  resources: navIcon(
+    '<path d="M5 4.5h9.5A2.5 2.5 0 0 1 17 7v13H7.5A2.5 2.5 0 0 1 5 17.5z"/><path d="M5 17.5A2.5 2.5 0 0 1 7.5 15H17"/><path d="M8.5 8.5h6"/><path d="M8.5 12h5"/>'
+  ),
+  blog: navIcon(
+    '<path d="M5 19.5 12.5 5l3.2 1.3L8.2 20.8z"/><path d="M11.2 6.2 14.5 7.5"/><path d="M5.5 20.2h5"/>'
+  ),
+  booking: navIcon(
+    '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M8 3.5v3"/><path d="M16 3.5v3"/><path d="M3.5 9.5h17"/><path d="M8.5 13.5h3"/><path d="M13.5 13.5h2"/><path d="M8.5 16.5h7"/>'
+  ),
+  contact: navIcon(
+    '<path d="M5.5 4.5h3.2l1.3 3.2-2 1.3a11.5 11.5 0 0 0 5 5l1.3-2 3.2 1.3v3.2c0 .9-.7 1.7-1.6 1.7A13.5 13.5 0 0 1 3.8 6.1c0-.9.8-1.6 1.7-1.6z"/>'
+  ),
+};
 
 /** @type {{ href: string, label: string, id: string }[]} */
 export const NAV_ITEMS = [
@@ -32,7 +62,8 @@ const ICON_MENU = `<svg xmlns="http://www.w3.org/2000/svg" width="26" height="26
 export function renderHeader({ active = '' } = {}) {
   const links = NAV_ITEMS.map((item) => {
     const cls = item.id === active || item.href === active ? 'nav-link active' : 'nav-link';
-    return `                    <a href="${item.href}" class="${cls}">${item.label}</a>`;
+    const icon = NAV_ICONS[item.id] || '';
+    return `                    <a href="${item.href}" class="${cls}"><span class="nav-link-icon" aria-hidden="true">${icon}</span><span class="nav-link-label">${item.label}</span></a>`;
   }).join('\n');
 
   return `    <header class="header" id="header">
