@@ -540,6 +540,11 @@ async function main() {
   console.error(
     `Digest static pages: wrote ${staticResult.written.length}, removed ${staticResult.removed.length}`
   );
+  const missingSlug = out.items.filter((it) => it?.url && !it.slug);
+  if (missingSlug.length) {
+    console.error(`ERROR: ${missingSlug.length} digest items missing slug after static render`);
+    process.exit(1);
+  }
 
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   fs.writeFileSync(outPath, JSON.stringify(out, null, 2), 'utf8');

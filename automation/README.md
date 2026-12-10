@@ -76,7 +76,7 @@ node apply-seo.mjs            # SEO head、sitemap、llms.txt、search-index
 ```bash
 export MINIMAX_API_KEY="你的金鑰"
 export MINIMAX_API_BASE="https://api.minimaxi.com/v1"
-export MINIMAX_MODEL="MiniMax-M3.1-Flash"   # 可選；預設即 Flash（最省）
+export MINIMAX_MODEL="MiniMax-M4"           # 可選；預設即 M4。省用量可改 MiniMax-M3.1-Flash
 export MINIMAX_REASONING_EFFORT="low"       # 可選；預設 low（最少思考 token）
 # 可選恢復較貴功能：
 # export DIGEST_TRANSLATE_BODY=1            # 詳情頁長文翻譯（預設關）

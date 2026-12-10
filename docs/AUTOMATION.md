@@ -27,8 +27,8 @@
 | Secret | 必填 | 說明 |
 |--------|------|------|
 | `MINIMAX_API_KEY` | 週報與每月審計必填；**摘要若要英→繁亦必填**（同一筆） | [MiniMax 平台](https://platform.minimax.io) 取得之 API Key；Bearer 驗證。 |
-| `MINIMAX_MODEL` | 否 | 預設為 **`MiniMax-M3.1-Flash`**（目前最省 token）。若 Secret 仍設成舊的 `MiniMax-M3`，會覆寫預設；要省用量請刪除該 Secret 或改成 Flash。 |
-| `MINIMAX_REASONING_EFFORT` | 否 | 預設 **`low`**（Flash 最低思考深度，省 reasoning token）。可選 `medium`／`high`／`xhigh`／`max`；**不可**設 `none`（平台會 400）。 |
+| `MINIMAX_MODEL` | 否 | 預設為 **`MiniMax-M4`**（旗艦）。若 Secret 仍設成舊的 `MiniMax-M3`／`MiniMax-M3.1-Flash`，會覆寫預設；要跟進 M4 請刪除該 Secret 或改成 `MiniMax-M4`。要省用量可改設 `MiniMax-M3.1-Flash`。 |
+| `MINIMAX_REASONING_EFFORT` | 否 | 預設 **`low`**（M4／Flash 最低思考深度，省 reasoning token）。可選 `medium`／`high`／`xhigh`／`max`；**不可**設 `none`（平台會 400）。 |
 | `MINIMAX_API_BASE` | 否 | 預設 `https://api.minimax.io`。部分帳戶／地區需改為 **`https://api.minimaxi.com/v1`** 才能通過驗證（否則可能出現 **401 invalid api key**）；設為此值時腳本會正確接上 `chat/completions`。 |
 | `MINIMAX_COURSE_SVG` | 否 | 設為 `1` 才用 MiniMax 畫課程 SVG；**預設關閉**（本機範本圖）。 |
 | `DIGEST_TRANSLATE_BODY` | 否 | 設為 `1` 才強制詳情頁長文翻譯；預設跟隨 `feed-sources.yaml` 的 `digestDetailTranslateMax`（現為 **0＝關閉**）。 |

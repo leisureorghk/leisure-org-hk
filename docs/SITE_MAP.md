@@ -38,7 +38,9 @@
 ## 教練專欄／摘要
 
 - `blog.html`、`blog-article-*.html`、`blog-weekly-*.html`
-- `digest-article.html`、`rss.xml`
+- `digest/{slug}.html` — 產業摘要可索引靜態頁（本批 RSS 短摘要＋原文連結；由每日 digest／`refresh-discovery` 產出）
+- `digest-article.html` — 舊連結相容殼（`noindex`；有 slug 時會轉到靜態頁）
+- `rss.xml`
 
 ## 探索檔
 

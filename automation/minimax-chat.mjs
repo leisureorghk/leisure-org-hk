@@ -1,14 +1,14 @@
 /**
  * MiniMax Chat Completions（與 weekly-article 相同端點）
  *
- * 預設用最省 token 的 Flash + reasoning_effort=low
- *（Flash 無法關閉 thinking；none 會 HTTP 400）
+ * 預設用旗艦 MiniMax-M4 + reasoning_effort=low（省思考 token）
+ *（M4／Flash 無法關閉 thinking；none 會 HTTP 400）
  */
 
-/** 目前平台最省的文字模型（相對 MiniMax-M3） */
-export const DEFAULT_MINIMAX_MODEL = 'MiniMax-M3.1-Flash';
+/** 目前平台旗艦文字模型（相對 M3.1-Flash／M3） */
+export const DEFAULT_MINIMAX_MODEL = 'MiniMax-M4';
 
-/** Flash 可調思考深度：low｜medium｜high｜xhigh｜max；省略時平台預設為 max */
+/** M4／Flash 可調思考深度：low｜medium｜high｜xhigh｜max；省略時平台預設為 max */
 export const DEFAULT_REASONING_EFFORT = 'low';
 
 /** 讀取環境變數或回傳預設模型 */
@@ -18,7 +18,7 @@ export function resolveMinimaxModel(envModel) {
   return m || DEFAULT_MINIMAX_MODEL;
 }
 
-/** 讀取環境變數或回傳預設思考深度（僅 Flash 有效） */
+/** 讀取環境變數或回傳預設思考深度（M4／Flash 有效） */
 export function resolveReasoningEffort(envEffort) {
   const e = String(
     envEffort || process.env.MINIMAX_REASONING_EFFORT || ''
@@ -141,8 +141,8 @@ export async function minimaxChat({
     temperature,
     max_completion_tokens,
   };
-  // Flash：明確設 low，避免平台預設 max 浪費思考 token
-  if (/flash/i.test(resolvedModel) || effort) {
+  // M4／Flash：明確設 low，避免平台預設 max 浪費思考 token
+  if (/M4|flash/i.test(resolvedModel) || effort) {
     body.reasoning_effort = effort;
   }
 

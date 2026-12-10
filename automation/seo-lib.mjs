@@ -304,7 +304,7 @@ export function injectSiteScripts(html) {
     if (/js\/analytics\.js/.test(out)) {
       out = out.replace(
         /(<script[^>]*src="js\/analytics\.js[^"]*"[^>]*><\/script>)/,
-        '    <script src="js/share.js?v=20260821a" defer></script>\n    $1'
+        '    <script src="js/share.js?v=20260302a" defer></script>\n    $1'
       );
     }
   }

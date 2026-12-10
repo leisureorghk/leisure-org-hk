@@ -4,7 +4,7 @@
  *
  * 環境變數：
  *   MINIMAX_API_KEY（必填才會產出週報 HTML）
- *   MINIMAX_MODEL（預設 MiniMax-M3.1-Flash）
+ *   MINIMAX_MODEL（預設 MiniMax-M4）
  *   MINIMAX_REASONING_EFFORT（預設 low；省思考 token）
  *   MINIMAX_API_BASE（預設 https://api.minimax.io；可設 https://api.minimaxi.com/v1）
  */
