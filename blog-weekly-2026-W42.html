@@ -128,7 +128,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="images/icons/app-icon.svg">
-  <link rel="stylesheet" href="css/style.css?v=20261124c">
+  <link rel="stylesheet" href="css/style.css?v=20261210a">
   <style>
     .weekly-ai-shell { max-width: 820px; margin: 0 auto; padding: 2rem 1rem 4rem; }
     .weekly-ai-banner {
@@ -148,10 +148,14 @@
     .weekly-ai-body article li { margin-bottom: 0.35rem; }
     .weekly-ai-refs, .weekly-related, .weekly-faq { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--gray-mist); }
     .weekly-ai-refs h2, .weekly-related h2, .weekly-faq h2 { font-size: 1.1rem; margin-bottom: 0.5rem; }
-    .weekly-share { display:flex; flex-wrap:wrap; gap:0.5rem; margin: 1rem 0 1.5rem; }
+    .weekly-share { display:flex; flex-direction:column; align-items:flex-start; gap:0.4rem; margin:0.75rem 0 1.25rem; }
+    .weekly-share-row { display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; }
+    .weekly-share .btn { min-height:32px; padding:0.28rem 0.7rem; font-size:0.8rem; border-width:1.5px; letter-spacing:0; line-height:1.2; }
+    .weekly-share .btn:hover { transform:translateY(-1px); }
   </style>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
   <div class="loading" id="loading"><div class="loading-spinner"></div></div>
   <div class="nav-backdrop" id="nav-backdrop"></div>
     <header class="header" id="header">
@@ -199,19 +203,23 @@ ADHD學童學游水有助提升專注與身體協調。本中心教練分享SEN�
 https://www.leisure.org.hk/blog-weekly-2026-W42.html
 
 查詢：https://wa.me/85297083907">
-      <button type="button" class="btn btn-outline" data-share-native>分享</button>
-      <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
-      <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
-      <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
-      <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-native>分享</button>
+        <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
+        <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
+        <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      </div>
     </div>
     <div class="weekly-ai-banner">
       <strong>聲明：</strong>本篇依多個公開 RSS 摘要與連結作為靈感參考，由撰寫流程輔助以繁體中文重新組織與改寫，主題<strong>僅限 SEN 學童／青少年與游泳教學實務</strong>，<strong>非原文翻譯或抄襲</strong>。內容可能仍有疏漏，請讀者自行查證原文；發布前建議由機構負責人審閱。
     </div>
     <div class="weekly-ai-body">
-      <article>
+      <article id="main-content">
         <h2>ADHD孩子學游水：從專注短板到水中強項</h2><p>不少家長得知孩子確診ADHD（專注力失調及過度活躍症）後，會擔心他們難以適應群體學習環境，尤其在泳池這類需要服從指令、注意安全紀律的場地。然而，業界多年觀察所見，ADHD孩子並非「學不好游水」，而是需要一套配合其神經特質的教學節奏與鼓勵機制。泳池環境本身具有規律性與重複性，對ADHD孩子的大腦調節，其實存在獨特的正向刺激。</p><h3>ADHD學童在泳池的三大發展潛力</h3><ul><li><strong> Hyperfocus特質可化為學習助力：</strong>研究顯示ADHD人士善用Hyperfocus（高度專注）時，學習效率可高於常人。游泳動作重複性高，正好為孩子提供一個容易進入「專注狀態」的任務環境，教練若懂得把握孩子感興趣的瞬間切入新技巧，往往事半功倍。</li><li><strong>肢體協調與感統訓練：</strong>ADHD孩子常伴隨感統處理困難，游泳時的水壓與水流刺激有助本體感覺發展，長期練習能改善平衡感與肢體協調，令孩子在其他學習場景（如課堂坐姿、集體活動）都有進步。</li><li><strong>情緒調節與壓力釋放：</strong>游泳時的划水節奏與呼吸控制屬於天然的自律神經調節練習。香港不少ADHD學童在確診前已出現情緒波動問題，水中的規律運動能有效降低焦慮水平，是藥物以外的重要輔助。</li></ul><h3>本中心教練的實務觀察：如何設計適合ADHD孩子的泳課</h3><p>在教學現場，我們發現不少ADHD孩子並非「坐不住」，而是「對無聊的事情坐不住」。因此課堂設計的關鍵在於保持節奏感，每個環節控制在五至十分鐘內，並適時切換不同練習形式。以下是我們常用的三個策略：</p><ul><li><strong>視覺提示卡取代純語言指令：</strong>將泳姿步驟以圖卡展示，孩子抬頭即能對照當前任務，減少因遺忘指令而產生的挫敗感。</li><li><strong>正向行為積分制度：</strong>每完成一個指定動作即可累積貼紙，集齊一定數量可兌換小禮物或縮短下次熱身時間。這種即時獎勵機制能有效維持ADHD孩子的參與動機。</li><li><strong>泳伴制度提升社交專注：</strong>安排程度相近的ADHD學童互為泳伴，互相觀察動作並給予掌聲，既增加社交互動亦提升觀察專注度。</li></ul><h3>家長同行：接送以外的陪伴角色</h3><p>家長在ADHD孩子學游泳的過程中，角色並非只在池邊拍手。根據我們的經驗，以下兩點最影響孩子的持續學習意願：</p><p>第一，<strong>避免在課堂中途以言語施壓</strong>。部分家長看到孩子稍有分神便即時提醒，結果反而打斷孩子正在建立的專注節奏。建議家長在課後與教練溝通，由教練在課堂中統一調整策略。</p><p>第二，<strong>重視課後的身體感覺回饋</strong>。ADHD孩子上完泳課後常有明顯的放鬆感，家長若能察覺並給予正面肯定（「游完水感覺幾舒服呀」），有助孩子將游泳與愉快情緒連結，長遠建立自發的運動習慣。</p><h3>給正在考慮讓ADHD孩子學游水的家長</h3><p>每個ADHD孩子的學習曲線不盡相同，家長無需以「短期內學會某一泳式」為唯一目標。本中心建議以六個月為一個觀察週期，着重紀錄孩子在專注時長、服從指令程度及水中情緒穩定性這三方面的變化。當家長看到孩子在泳池內開始能自主完成一套連貫動作，那份成就感往往能延伸到學業與社交層面，這正是游泳這項運動對ADHD學童最珍貴的饋贈。</p>
       </article>
       <section class="weekly-faq" aria-labelledby="weekly-faq-h">
@@ -230,7 +238,7 @@ https://www.leisure.org.hk/blog-weekly-2026-W42.html
       <section class="weekly-related" aria-labelledby="weekly-related-h">
         <h2 id="weekly-related-h">延伸閱讀</h2>
         <ul>
-          <li><a href="blog-weekly-2026-W50.html">SEN學童游泳教學：由適應需要到安全進步</a> — <span style="color:var(--text-muted);font-size:0.9rem">SEN學童參與游泳訓練需要合適的環境、清晰指示與教練支援。家長可由感官調整、分段練習及正面回饋起步，逐步建立水安全意識與游泳信心。</span></li>
+          <li><a href="blog-weekly-2026-W50.html">SEN學童游泳入門：家長如何揀班及準備第一堂</a> — <span style="color:var(--text-muted);font-size:0.9rem">SEN學童游泳可由低刺激、一對一及按步驟適應開始。本文分享自閉症、ADHD及感官敏感學童的泳池準備、課堂安排與家長配合方法，協助孩子建立水中安全感。</span></li>
 <li><a href="blog-weekly-2026-W49.html">SEN學童游水耐挫力訓練：由怕水到建立信心</a> — <span style="color:var(--text-muted);font-size:0.9rem">SEN學童游水並非追求速度，而是學習面對怕水、感官不適與動作困難。從小組練習、分段目標及正向回饋，逐步建立安全感、獨立性與游泳信心。</span></li>
 <li><a href="sen-swim-adhd.html">ADHD 游泳專注力訓練</a> — <span style="color:var(--text-muted);font-size:0.9rem">ADHD 兒童游泳課程：分段指令、即時回饋、水中專注力訓練。香港 SEN 游泳中心。</span></li>
 <li><a href="sen-guide.html">認識特殊需要與 SEN 游泳</a> — <span style="color:var(--text-muted);font-size:0.9rem">認識香港特殊教育需要（SEN）與游泳教學：支援系統、感覺統合、課堂結構、情緒健康，以及自閉症、ADHD、讀寫／動作協調、肢體、感官、智力障礙與唐氏綜合症的水中學…</span></li>
@@ -240,7 +248,7 @@ https://www.leisure.org.hk/blog-weekly-2026-W42.html
       <section class="weekly-ai-refs">
         <h2>參考靈感來源（公開連結）</h2>
         <ul><li><a href="https://www.sciencedaily.com/releases/2025/12/251223084852.htm" target="_blank" rel="noopener noreferrer">Researchers find ADHD strengths linked to better mental health</a>（《科學日報》心理與大腦）</li>
-<li><a href="https://www.bbc.co.uk/news/articles/crn8wyl4n42yo?at_medium=RSS&amp;amp;amp;amp;amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Autism, ADHD and mental health review: What you need to know （BBC 新聞（健康）） The hidden health impact of growing up with ADHD traits</a>（《科學日報》心理與大腦）</li></ul>
+<li><a href="https://www.bbc.co.uk/news/articles/crn8wyl4n42yo?at_medium=RSS&amp;amp;amp;amp;amp;amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Autism, ADHD and mental health review: What you need to know （BBC 新聞（健康）） The hidden health impact of growing up with ADHD traits</a>（《科學日報》心理與大腦）</li></ul>
       </section>
     </div>
     <p style="margin-top:2rem;"><a href="blog.html" class="btn btn-primary">返回教練專欄</a></p>
@@ -252,10 +260,6 @@ https://www.leisure.org.hk/blog-weekly-2026-W42.html
             </div>
         </div>
     </footer>
-    <script src="js/site-ui.js?v=20261022b" defer></script>
-    <script src="js/share.js?v=20260302a" defer></script>
-    <script src="js/analytics.js?v=20260525a" defer></script>
-    <script src="js/security.js"></script>
     <script>
         const mobileMenuBtn=document.getElementById('mobile-menu-btn'),nav=document.getElementById('nav'),navBackdrop=document.getElementById('nav-backdrop'),navCloseBtn=document.getElementById('nav-close-btn');
         function openNav(){nav.classList.add('active');navBackdrop.classList.add('active');document.body.style.overflow='hidden';}
@@ -264,5 +268,9 @@ https://www.leisure.org.hk/blog-weekly-2026-W42.html
         navCloseBtn&&navCloseBtn.addEventListener('click',closeNav);
         navBackdrop&&navBackdrop.addEventListener('click',closeNav);
     </script>
+    <script src="js/site-ui.js?v=20261022b" defer></script>
+    <script src="js/share.js?v=20260302a" defer></script>
+    <script src="js/analytics.js?v=20260525a" defer></script>
+    <script src="js/security.js"></script>
 </body>
 </html>

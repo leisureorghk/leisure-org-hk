@@ -3021,6 +3021,54 @@ p { margin-bottom: var(--spacing-sm); }
     min-height: 48px;
 }
 
+/* ========== 文章／摘要分享列（緊湊對齊）========== */
+.weekly-share {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+    margin: 0.75rem 0 1.25rem;
+}
+
+.weekly-share-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.weekly-share .btn {
+    min-height: 32px;
+    padding: 0.28rem 0.7rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-width: 1.5px;
+    letter-spacing: 0;
+    line-height: 1.2;
+}
+
+.weekly-share .btn:hover {
+    transform: translateY(-1px);
+}
+
+.digest-static-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.35rem;
+}
+
+.digest-static-actions .btn {
+    min-height: 40px;
+    padding: 0.45rem 1.1rem;
+    font-size: 0.9rem;
+}
+
+.digest-static-actions .btn:hover {
+    transform: translateY(-1px);
+}
+
 /* ========== 首頁精選：產業摘要（最多 3 則）========== */
 .home-digest-section {
     border-top: 1px solid var(--gray-mist);

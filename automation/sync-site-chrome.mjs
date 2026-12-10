@@ -56,9 +56,22 @@ function replaceFooter(html, file) {
   const variant = FULL_FOOTER_FILES.has(file) ? 'full' : 'compact';
   const next = renderFooter({ variant }).trimStart();
   // 只替換 footer 元素本身；其後的 script／JSON-LD 保留
+  // 若 JSON-LD 誤嵌在 footer 內，抽出後接回 footer 後方，避免被蓋掉
   const re = /<footer\s+class="footer">[\s\S]*?<\/footer>/i;
   if (re.test(html)) {
-    return html.replace(re, next);
+    return html.replace(re, (block) => {
+      const kept = [];
+      block.replace(
+        /(?:<!--[\s\S]*?-->\s*)?<script\s+type=["']application\/ld\+json["']>[\s\S]*?<\/script>\s*/gi,
+        (m) => {
+          kept.push(m.trim());
+          return '';
+        }
+      );
+      // 用乾淨 footer 範本；抽出的 JSON-LD 緊接其後
+      if (!kept.length) return next;
+      return `${next}\n\n        ${kept.join('\n\n        ')}\n`;
+    });
   }
   // 週報等頁原本無 footer：插在共用腳本或 </body> 之前
   if (/js\/site-ui\.js/i.test(html)) {

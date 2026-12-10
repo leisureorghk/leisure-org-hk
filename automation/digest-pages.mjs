@@ -188,7 +188,13 @@ ${JSON.stringify(articleJsonLd, null, 2)}
     .digest-static-body p { margin-bottom: 1rem; line-height: 2; }
     .digest-related { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--gray-mist); }
     .digest-related h2 { font-size: 1.1rem; margin-bottom: 0.5rem; }
-    .weekly-share { display:flex; flex-wrap:wrap; gap:0.5rem; margin: 1rem 0 1.5rem; }
+    .weekly-share { display:flex; flex-direction:column; align-items:flex-start; gap:0.4rem; margin:0.75rem 0 1.25rem; }
+    .weekly-share-row { display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; }
+    .weekly-share .btn { min-height:32px; padding:0.28rem 0.7rem; font-size:0.8rem; border-width:1.5px; letter-spacing:0; line-height:1.2; }
+    .weekly-share .btn:hover { transform:translateY(-1px); }
+    .digest-static-actions { display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem; margin-top:0.35rem; }
+    .digest-static-actions .btn { min-height:40px; padding:0.45rem 1.1rem; font-size:0.9rem; }
+    .digest-static-actions .btn:hover { transform:translateY(-1px); }
   </style>
 </head>
 <body>
@@ -209,21 +215,25 @@ ${header}
          data-share-url="${esc(pageUrl)}"
          data-share-whatsapp-text="${esc(social.whatsappPost)}"
          data-share-linkedin-text="${esc(social.linkedinPost)}">
-      <button type="button" class="btn btn-outline" data-share-native>分享</button>
-      <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
-      <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
-      <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
-      <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-native>分享</button>
+        <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
+        <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
+        <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      </div>
     </div>
     <div class="digest-static-banner">
       <strong>聲明：</strong>本頁僅整理公開 RSS 之標題與短摘要，並連結至原文；<strong>非原文翻譯或轉載全文</strong>。版權與立場歸原發布者，請以「閱讀原文」核對。
     </div>
     <article class="digest-static-body">
       <p>${esc(summary)}</p>
-      <p><a class="btn btn-primary" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">閱讀原文</a>
-      <a class="btn btn-outline" href="../blog.html" style="margin-left:0.5rem">返回教練專欄</a></p>
+      <p class="digest-static-actions"><a class="btn btn-primary" href="${esc(item.url)}" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      <a class="btn btn-outline" href="../blog.html">返回教練專欄</a></p>
     </article>
     ${relatedBlock}
   </main>

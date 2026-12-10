@@ -100,7 +100,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="../images/icons/app-icon.svg">
-  <link rel="stylesheet" href="../css/style.css?v=20261124c">
+  <link rel="stylesheet" href="../css/style.css?v=20261210a">
   <style>
     .digest-static-shell { max-width: 820px; margin: 0 auto; padding: 2rem 1rem 4rem; }
     .digest-static-banner {
@@ -117,7 +117,13 @@
     .digest-static-body p { margin-bottom: 1rem; line-height: 2; }
     .digest-related { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--gray-mist); }
     .digest-related h2 { font-size: 1.1rem; margin-bottom: 0.5rem; }
-    .weekly-share { display:flex; flex-wrap:wrap; gap:0.5rem; margin: 1rem 0 1.5rem; }
+    .weekly-share { display:flex; flex-direction:column; align-items:flex-start; gap:0.4rem; margin:0.75rem 0 1.25rem; }
+    .weekly-share-row { display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; }
+    .weekly-share .btn { min-height:32px; padding:0.28rem 0.7rem; font-size:0.8rem; border-width:1.5px; letter-spacing:0; line-height:1.2; }
+    .weekly-share .btn:hover { transform:translateY(-1px); }
+    .digest-static-actions { display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem; margin-top:0.35rem; }
+    .digest-static-actions .btn { min-height:40px; padding:0.45rem 1.1rem; font-size:0.9rem; }
+    .digest-static-actions .btn:hover { transform:translateY(-1px); }
   </style>
 </head>
 <body>
@@ -169,26 +175,30 @@ https://www.leisure.org.hk/digest/dd9e0c110c9dc.html"
 https://www.leisure.org.hk/digest/dd9e0c110c9dc.html
 
 查詢：https://wa.me/85297083907">
-      <button type="button" class="btn btn-outline" data-share-native>分享</button>
-      <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
-      <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
-      <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
-      <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-native>分享</button>
+        <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
+        <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
+        <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      </div>
     </div>
     <div class="digest-static-banner">
       <strong>聲明：</strong>本頁僅整理公開 RSS 之標題與短摘要，並連結至原文；<strong>非原文翻譯或轉載全文</strong>。版權與立場歸原發布者，請以「閱讀原文」核對。
     </div>
     <article class="digest-static-body">
       <p>全球約一半兒童，即每年約10億名兒童，受到身體、性或心理暴力影響，因而受傷、殘疾甚至死亡。報告指出，各國未能落實既定的兒童保護策略。</p>
-      <p><a class="btn btn-primary" href="https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn" target="_blank" rel="noopener noreferrer">閱讀原文</a>
-      <a class="btn btn-outline" href="../blog.html" style="margin-left:0.5rem">返回教練專欄</a></p>
+      <p class="digest-static-actions"><a class="btn btn-primary" href="https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn" target="_blank" rel="noopener noreferrer">閱讀原文</a>
+      <a class="btn btn-outline" href="../blog.html">返回教練專欄</a></p>
     </article>
     <section class="digest-related" aria-labelledby="digest-related-h">
         <h2 id="digest-related-h">延伸閱讀</h2>
         <ul>
-          <li><a href="../blog-weekly-2026-W50.html">SEN學童游泳教學：由適應需要到安全進步</a></li>
+          <li><a href="../blog-weekly-2026-W50.html">SEN學童游泳入門：家長如何揀班及準備第一堂</a></li>
 <li><a href="../sen-swim-autism.html">自閉症游泳課程</a></li>
 <li><a href="../sen-swim-adhd.html">ADHD 游泳專注力訓練</a></li>
         </ul>

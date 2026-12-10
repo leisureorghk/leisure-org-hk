@@ -348,7 +348,10 @@ ${faqJsonLd}
     .weekly-ai-body article li { margin-bottom: 0.35rem; }
     .weekly-ai-refs, .weekly-related, .weekly-faq { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--gray-mist); }
     .weekly-ai-refs h2, .weekly-related h2, .weekly-faq h2 { font-size: 1.1rem; margin-bottom: 0.5rem; }
-    .weekly-share { display:flex; flex-wrap:wrap; gap:0.5rem; margin: 1rem 0 1.5rem; }
+    .weekly-share { display:flex; flex-direction:column; align-items:flex-start; gap:0.4rem; margin:0.75rem 0 1.25rem; }
+    .weekly-share-row { display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; }
+    .weekly-share .btn { min-height:32px; padding:0.28rem 0.7rem; font-size:0.8rem; border-width:1.5px; letter-spacing:0; line-height:1.2; }
+    .weekly-share .btn:hover { transform:translateY(-1px); }
   </style>
 </head>
 <body>
@@ -364,13 +367,17 @@ ${renderHeader({ active: 'blog' })}
          data-share-url="${esc(pageUrl)}"
          data-share-whatsapp-text="${esc(waPost)}"
          data-share-linkedin-text="${esc(liPost)}">
-      <button type="button" class="btn btn-outline" data-share-native>分享</button>
-      <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
-      <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
-      <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
-      <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
-      <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-native>分享</button>
+        <button type="button" class="btn btn-outline" data-share-copy>複製連結</button>
+        <a class="btn btn-outline" data-share-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-outline" data-share-linkedin target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-outline" data-share-facebook target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <div class="weekly-share-row">
+        <button type="button" class="btn btn-outline" data-share-copy-whatsapp>複製 WhatsApp 短文</button>
+        <button type="button" class="btn btn-outline" data-share-copy-linkedin>複製 LinkedIn 短文</button>
+      </div>
     </div>
     <div class="weekly-ai-banner">
       <strong>聲明：</strong>本篇依多個公開 RSS 摘要與連結作為靈感參考，由撰寫流程輔助以繁體中文重新組織與改寫，主題<strong>僅限 SEN 學童／青少年與游泳教學實務</strong>，<strong>非原文翻譯或抄襲</strong>。內容可能仍有疏漏，請讀者自行查證原文；發布前建議由機構負責人審閱。
