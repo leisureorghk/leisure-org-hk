@@ -12,8 +12,14 @@ import path from 'path';
 import { spawnSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { minimaxChat, resolveMinimaxModel } from './minimax-chat.mjs';
-import { loadSeoConfig, absUrl, pickRelatedLandingPages } from './seo-lib.mjs';
-import { CSS_HREF } from './site-chrome.mjs';
+import {
+  loadSeoConfig,
+  absUrl,
+  pickRelatedLandingPages,
+  renderSeoHead,
+  renderHeadJsonLd,
+} from './seo-lib.mjs';
+import { CSS_HREF, SCRIPT_TAGS, renderHeader, renderFooter, renderNavInlineScript } from './site-chrome.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -335,9 +341,30 @@ function applyLocalSeoFromInsights({ title, description, keywords }) {
 }
 
 function buildMonthlyPage({ ym, title, description, keywords, bodyHtml, related, weekly }) {
-  const site = loadSeoConfig(root).site;
+  const config = loadSeoConfig(root);
+  const site = config.site;
   const slug = `monthly-insights-${ym}.html`;
+  const pagePath = `/${slug}`;
   const kw = Array.isArray(keywords) ? keywords.join(', ') : String(keywords || 'SEN游泳, 家長資源');
+  const publishedAt = new Date().toISOString();
+  const seoPage = {
+    path: pagePath,
+    title: `${title} | 新天地`,
+    description,
+    keywords: kw,
+    ogType: 'article',
+    image: '/images/og/og-weekly.png',
+    imageAlt: '新天地家長月報',
+    breadcrumb: [
+      { name: '家長資源', path: '/resources.html' },
+      { name: title.slice(0, 40), path: pagePath },
+    ],
+    schemas: ['breadcrumb', 'article'],
+    datePublished: publishedAt,
+    dateModified: publishedAt,
+  };
+  const seoHead = renderSeoHead(site, seoPage);
+  const seoJsonLd = renderHeadJsonLd(site, seoPage, {});
   const relatedHtml = (related || [])
     .map((r) => {
       const href = String(r.path || r.href || '').replace(/^\//, '');
@@ -354,30 +381,18 @@ function buildMonthlyPage({ ym, title, description, keywords, bodyHtml, related,
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="${esc(description)}">
     <meta name="keywords" content="${esc(kw)}">
-    <title>${esc(title)} | 新天地</title>
-    <link rel="canonical" href="${esc(absUrl(site, '/' + slug))}">
+    <title>${esc(seoPage.title)}</title>
+${seoHead}
+${seoJsonLd}
     <link rel="icon" type="image/svg+xml" href="images/icons/app-icon.svg">
     <link rel="stylesheet" href="${CSS_HREF}">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
     <div class="loading" id="loading"><div class="loading-spinner"></div></div>
-    <header class="header" id="header">
-        <div class="header-inner">
-            <a href="index.html" class="logo">
-                <div class="logo-icon"><img src="images/icons/logo-header.svg" alt="新天地"></div>
-                <div class="logo-text">新天地<span>SEN學生游泳及多功能發展</span></div>
-            </a>
-            <nav class="nav" id="nav">
-                <div class="nav-drawer-links">
-                    <a href="index.html" class="nav-link">首頁</a>
-                    <a href="resources.html" class="nav-link">家長資源</a>
-                    <a href="blog.html" class="nav-link">教練專欄</a>
-                    <a href="booking.html" class="nav-link">預約課程</a>
-                </div>
-            </nav>
-        </div>
-    </header>
-    <section class="page-header"><div class="container"><h1>${esc(title)}</h1><p>把本月週報與公開資訊，整理成家長可讀的重點</p></div></section>
+    <div class="nav-backdrop" id="nav-backdrop"></div>
+${renderHeader({ active: 'resources' })}
+    <section class="page-header" id="main-content"><div class="container"><h1>${esc(title)}</h1><p>把本月週報與公開資訊，整理成家長可讀的重點</p></div></section>
     <section class="section"><div class="container article-body">
     <p class="digest-intro" style="margin:0 0 1.25rem;padding:0.85rem 1rem;background:rgba(30,87,153,0.06);border-radius:10px;font-size:0.9rem;line-height:1.7"><strong>溫馨提示：</strong>本頁為教育整理，<strong>並非醫療診斷</strong>。個別安排請 WhatsApp 與教練商討。第三方摘要請以原文為準。</p>
     ${bodyHtml}
@@ -388,9 +403,9 @@ function buildMonthlyPage({ ym, title, description, keywords, bodyHtml, related,
       <a href="booking.html" class="btn btn-primary">預約試堂</a>
     </div>
     </div></section>
-    <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; ${new Date().getFullYear()} 新天地 · <a href="sitemap.xml">網站地圖</a></p></div></div></footer>
-    <script src="js/site-ui.js?v=20260827b" defer></script>
-    <script src="js/analytics.js?v=20260525a" defer></script>
+${renderFooter({ variant: 'compact' })}
+    ${SCRIPT_TAGS}
+    ${renderNavInlineScript()}
 </body>
 </html>`;
 }

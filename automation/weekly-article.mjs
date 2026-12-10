@@ -194,8 +194,8 @@ function buildStandalonePage({
     description,
     keywords: kwStr,
     ogType: 'article',
-    image: '/images/learn/hero-blog.webp',
-    imageAlt: site?.nameFull || '新天地教練專欄',
+    image: '/images/og/og-weekly.png',
+    imageAlt: '新天地教練專欄週報',
     breadcrumb: [
       { name: '教練專欄', path: '/blog.html' },
       { name: title.slice(0, 40), path: pagePath },
@@ -210,12 +210,19 @@ function buildStandalonePage({
     ? renderHeadJsonLd(site, seoPage, { faq: pageFaqs })
     : '';
 
-  const refBlock = refs
+  const refList = Array.isArray(refs) ? refs.filter((r) => r?.url) : [];
+  const refBlock = refList
     .map(
       (r) =>
         `<li><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>（${esc(r.sourceName)}）</li>`
     )
     .join('\n');
+  const refsSection = refList.length
+    ? `<section class="weekly-ai-refs">
+        <h2>參考靈感來源（公開連結）</h2>
+        <ul>${refBlock}</ul>
+      </section>`
+    : '';
 
   const relatedBlock =
     related?.length > 0
@@ -270,10 +277,14 @@ function buildStandalonePage({
       inLanguage: 'zh-Hant-HK',
       datePublished: publishedAt,
       dateModified: publishedAt,
-      author: { '@type': 'Organization', name: site.nameFull },
+      author: {
+        '@type': 'Person',
+        name: '曹教練',
+        worksFor: { '@id': `${site.baseUrl.replace(/\/$/, '')}/#organization` },
+      },
       publisher: { '@id': `${site.baseUrl.replace(/\/$/, '')}/#organization` },
       isPartOf: { '@id': `${site.baseUrl.replace(/\/$/, '')}/#website` },
-      image: absUrl(site, '/images/learn/hero-blog.webp'),
+      image: absUrl(site, '/images/og/og-weekly.png'),
     },
     null,
     2
@@ -355,11 +366,12 @@ ${faqJsonLd}
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
   <div class="loading" id="loading"><div class="loading-spinner"></div></div>
   <div class="nav-backdrop" id="nav-backdrop"></div>
 ${renderHeader({ active: 'blog' })}
-  <main class="weekly-ai-shell container">
-    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.5rem;">${esc(slug)}</p>
+  <main class="weekly-ai-shell container" id="main-content">
+    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.5rem;">教練專欄 · 每週專題</p>
     <h1 style="font-size:clamp(1.35rem,4vw,1.85rem);color:var(--text-dark);margin-bottom:1rem;line-height:1.3;">${esc(title)}</h1>
     <div class="weekly-share" data-share-root
          data-share-title="${esc(title)}"
@@ -388,10 +400,7 @@ ${renderHeader({ active: 'blog' })}
       </article>
       ${faqBlock}
       ${relatedBlock}
-      <section class="weekly-ai-refs">
-        <h2>參考靈感來源（公開連結）</h2>
-        <ul>${refBlock}</ul>
-      </section>
+      ${refsSection}
     </div>
     <p style="margin-top:2rem;"><a href="blog.html" class="btn btn-primary">返回教練專欄</a></p>
   </main>

@@ -43,14 +43,13 @@ git push -u origin main
 
 ---
 
-## 四、啟用 GitHub Actions 寫入權限（digest／週報會開 PR）
+## 四、啟用 GitHub Actions 寫入權限（digest／週報直接 push `main`）
 
 1. 進入倉庫 **Settings** → **Actions** → **General**。  
 2. 找到 **Workflow permissions**，改選 **Read and write permissions**。  
-3. 勾選 **Allow GitHub Actions to create and approve pull requests**（若介面有）。  
-4. 儲存。
+3. 儲存。
 
-否則 `daily-digest`／`weekly-article` 無法建立 PR。
+否則 `daily-digest`／`weekly-article`／`monthly-content-audit` 無法把內容直接推上 `main` 並觸發 Pages 部署。
 
 ---
 

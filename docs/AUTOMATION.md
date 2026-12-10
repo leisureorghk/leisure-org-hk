@@ -10,9 +10,9 @@
 
 ## 你要設定的其實只有這幾步（對照做即可）
 
-1. **（若還沒做）** 依 `GITHUB_SETUP.md` 開好倉庫，並在 **Settings → Actions → General** 把 **Workflow permissions** 設成可寫入、允許建立 PR，否則下面的排程無法幫你開 Pull Request。
+1. **（若還沒做）** 依 `GITHUB_SETUP.md` 開好倉庫，並在 **Settings → Actions → General** 把 **Workflow permissions** 設成 **Read and write permissions**，否則排程無法直接 push `main`。
 2. **（可選，但建議）** 打開瀏覽器 → 你的倉庫 → **Settings** → 左欄 **Secrets and variables** → **Actions** → **New repository secret**。
-3. **若只要「每日產業摘要」且標題／摘要維持 RSS 原文語言**：**不必**新增任何 Secret；排程仍會跑，會開 PR 更新 `data/sen-swim-digest.json`（合併後網站才會看到新摘要）。
+3. **若只要「每日產業摘要」且標題／摘要維持 RSS 原文語言**：**不必**新增任何 Secret；排程仍會跑，成功後**直接 push `main`** 更新 `data/sen-swim-digest.json` 並部署 Pages。
 4. **若要「每週專題文章」、每月內容審計／SEN 課程升級，或「摘要英→繁」**：新增一筆 Secret，**Name** 填 `MINIMAX_API_KEY`，**Secret** 貼上你在 MiniMax 平台複製的金鑰；存檔即可。`daily-digest`、`weekly-article` 與 `monthly-content-audit`（含課程升級）會共用此金鑰。其餘 `MINIMAX_MODEL`、`MINIMAX_API_BASE` **可不填**（用預設即可）。**若本機或 Actions 出現 `401 invalid api key`，金鑰已確認無誤時**，請再新增 Secret **`MINIMAX_API_BASE`**，值設為 **`https://api.minimaxi.com/v1`**（與本機 PowerShell `$env:MINIMAX_API_BASE` 相同效果）。
 5. 到倉庫 **Actions** 分頁，可手動點 **Run workflow** 測試 **Daily digest**、**Weekly featured article** 或 **Monthly content audit**（後者會一併跑 SEN 教師課程升級）。這三個排程成功後會 **直接更新 `main` 並部署 Pages**。
 

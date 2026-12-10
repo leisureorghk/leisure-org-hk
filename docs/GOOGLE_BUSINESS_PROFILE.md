@@ -17,9 +17,22 @@
 - 服務範圍：香港（九龍、新界、港島）
 - 官網結構化資料已含 `geo` 與 `hasMap`（見 `data/seo-config.json`）；有**確定主要泳池地址**時請更新該檔並執行 `npm run seo`
 
+## 標誌與封面（建議上傳）
+
+倉庫已備好商家圖（本機路徑，部署後亦可從官網下載）：
+
+| 用途 | 檔案 | 建議 |
+|------|------|------|
+| 商家標誌（正方形） | [`images/gbp/gbp-logo.png`](../images/gbp/gbp-logo.png) | Google 商家檔案 → 資料 → 標誌 |
+| 封面照片（橫向） | [`images/gbp/gbp-cover.png`](../images/gbp/gbp-cover.png) | Google 商家檔案 → 資料 → 封面 |
+
+步驟：開啟 [Google Business Profile](https://business.google.com/) → 選「新天地」→ **編輯資料**／媒體 → 上傳上表檔案。標誌宜清晰、無過多文字；封面可用課堂實拍替換（須家長授權）。
+
+社群／連結預覽圖（官網 OG，非 GBP 必填）：`images/og/og-home.png`、`og-weekly.png`、`og-digest.png`。
+
 ## 內容營運（引流）
 
-- 每週發佈 1 則貼文：連結最新 `blog-weekly-*.html` 或教練專欄
+- 每週發佈 1 則貼文：連結最新 `blog-weekly-*.html` 或教練專欄；可貼文附圖可用 `images/og/og-weekly.png` 或課堂實拍
 - 自動化產出建議文案：合併週報後可直接複製 [`data/weekly-social-copy.txt`](data/weekly-social-copy.txt)（標題＋一句＋網址）貼到商家檔案／WhatsApp Status
 - 上傳課堂／中心照片（需家長授權）
 - 鼓勵滿意家長在 Google 留下**真實**評價（勿捏造評分）

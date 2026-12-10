@@ -5,7 +5,7 @@
     "nameFull": "新天地 SEN學生游泳及多功能發展中心",
     "locale": "zh_Hant_HK",
     "language": "zh-Hant-HK",
-    "defaultImage": "/images/learn/hero-home.webp",
+    "defaultImage": "/images/og/og-home.png",
     "telephone": "+85297083907",
     "email": "info@leisure.org.hk",
     "areaServed": "香港",
@@ -37,8 +37,8 @@
         "faq",
         "localBusiness"
       ],
-      "image": "/images/learn/hero-home.webp",
-      "imageAlt": "新天地 SEN 游泳共融插畫"
+      "image": "/images/og/og-home.png",
+      "imageAlt": "新天地 SEN 學生游泳及多功能發展"
     },
     {
       "file": "about.html",
@@ -103,8 +103,8 @@
         "breadcrumb",
         "localBusiness"
       ],
-      "image": "/images/learn/hero-contact.webp",
-      "imageAlt": "為何選擇新天地關懷諮詢插畫"
+      "image": "/images/og/og-home.png",
+      "imageAlt": "新天地 SEN 游泳服務優勢"
     },
     {
       "file": "resources.html",
@@ -147,8 +147,8 @@
         "breadcrumb",
         "localBusiness"
       ],
-      "image": "/images/learn/hero-blog.webp",
-      "imageAlt": "教練專欄教學筆記插畫"
+      "image": "/images/og/og-weekly.png",
+      "imageAlt": "新天地教練專欄"
     },
     {
       "file": "coach-share.html",
@@ -592,6 +592,63 @@
       "schemas": [
         "breadcrumb"
       ]
+    },
+    {
+      "file": "monthly-insights-2026-11.html",
+      "path": "/monthly-insights-2026-11.html",
+      "title": "2026年11月SEN游泳月報：評估、分段與轉環境 | 新天地",
+      "description": "十一月教練專欄集中講安全評估、分階段進階、健康需要，以及轉換泳池或教練時如何保持溝通工具與流程穩定。",
+      "keywords": "SEN游泳, 家長資源, 游泳評估, 轉環境, 泳池溝通",
+      "ogType": "article",
+      "priority": 0.6,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "家長資源", "path": "/resources.html" },
+        { "name": "2026年11月家長月報", "path": "/monthly-insights-2026-11.html" }
+      ],
+      "schemas": ["breadcrumb", "article"],
+      "image": "/images/og/og-weekly.png",
+      "imageAlt": "新天地家長月報",
+      "datePublished": "2026-12-02T02:58:27.644Z",
+      "dateModified": "2026-12-02T02:58:27.644Z"
+    },
+    {
+      "file": "monthly-insights-2026-10.html",
+      "path": "/monthly-insights-2026-10.html",
+      "title": "2026年10月SEN游泳月報：建立信心與安全 | 新天地",
+      "description": "本月聚焦SEN學童的游泳信心、專注力、感官調節與安全溝通，並整理四篇教練專欄文章，幫助家長按孩子步伐準備學習。",
+      "keywords": "SEN游泳, 家長資源, ADHD游泳, 自閉症游泳, 水中安全",
+      "ogType": "article",
+      "priority": 0.55,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "家長資源", "path": "/resources.html" },
+        { "name": "2026年10月家長月報", "path": "/monthly-insights-2026-10.html" }
+      ],
+      "schemas": ["breadcrumb", "article"],
+      "image": "/images/og/og-weekly.png",
+      "imageAlt": "新天地家長月報",
+      "datePublished": "2026-10-28T09:05:58.796Z",
+      "dateModified": "2026-10-28T09:05:58.796Z"
+    },
+    {
+      "file": "monthly-insights-2026-09.html",
+      "path": "/monthly-insights-2026-09.html",
+      "title": "2026-09 家長月報：SEN 游泳重點 | 新天地",
+      "description": "整理 2026-09 教練專欄與 SEN／游泳公開資訊，幫助香港家長掌握水中學習重點。",
+      "keywords": "SEN游泳, 家長資源, 特殊需要游泳",
+      "ogType": "article",
+      "priority": 0.5,
+      "changefreq": "monthly",
+      "breadcrumb": [
+        { "name": "家長資源", "path": "/resources.html" },
+        { "name": "2026-09 家長月報", "path": "/monthly-insights-2026-09.html" }
+      ],
+      "schemas": ["breadcrumb", "article"],
+      "image": "/images/og/og-weekly.png",
+      "imageAlt": "新天地家長月報",
+      "datePublished": "2026-09-28T09:06:34.435Z",
+      "dateModified": "2026-09-28T09:06:34.435Z"
     }
   ],
   "faq": [

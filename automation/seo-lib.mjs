@@ -3,6 +3,7 @@
  */
 import fs from 'fs';
 import path from 'path';
+import { relevanceScore } from './sen-swim-relevance.mjs';
 
 export function loadSeoConfig(root) {
   const p = path.join(root, 'data', 'seo-config.json');
@@ -73,11 +74,14 @@ export function renderSeoHead(site, page) {
     <meta property="og:description" content="${escAttr(desc)}">
     <meta property="og:url" content="${escAttr(url)}">
     <meta property="og:image" content="${escAttr(img)}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="675">
     <meta property="og:image:alt" content="${escAttr(imgAlt)}">
 ${articleMeta}    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${escAttr(title)}">
     <meta name="twitter:description" content="${escAttr(desc)}">
     <meta name="twitter:image" content="${escAttr(img)}">
+    <meta name="twitter:image:alt" content="${escAttr(imgAlt)}">
 ${site.googleSiteVerification ? `    <meta name="google-site-verification" content="${escAttr(site.googleSiteVerification)}">\n` : ''}${site.bingSiteVerification ? `    <meta name="msvalidate.01" content="${escAttr(site.bingSiteVerification)}">\n` : ''}    <!-- /seo-head -->`;
 }
 
@@ -549,6 +553,7 @@ export function writeRssFeed(root, config) {
         link: absUrl(site, `/${e.slug}`),
         description: e.description || `${e.title || '每週專題'} — 新天地教練專欄`,
         pubDate: e.publishedAt || new Date().toISOString(),
+        score: 100,
       });
     }
   }
@@ -559,11 +564,13 @@ export function writeRssFeed(root, config) {
       const digest = JSON.parse(fs.readFileSync(digestPath, 'utf8'));
       for (const it of digest.items || []) {
         if (!it?.url || !it?.slug) continue;
+        const blob = `${it.title || ''} ${it.summary || ''}`;
         items.push({
           title: it.title || '產業摘要',
           link: absUrl(site, `/digest/${it.slug}.html`),
           description: it.summary || 'SEN／游泳相關公開資訊摘要',
           pubDate: it.publishedAt || digest.updatedAt || new Date().toISOString(),
+          score: relevanceScore(blob),
         });
       }
     } catch {
@@ -571,7 +578,11 @@ export function writeRssFeed(root, config) {
     }
   }
 
-  items.sort((a, b) => Date.parse(b.pubDate) - Date.parse(a.pubDate));
+  items.sort((a, b) => {
+    const scoreDiff = (b.score || 0) - (a.score || 0);
+    if (scoreDiff !== 0) return scoreDiff;
+    return Date.parse(b.pubDate) - Date.parse(a.pubDate);
+  });
 
   const escXml = (s) =>
     String(s || '')
@@ -671,7 +682,14 @@ export function writeLlmsTxt(root, config) {
   if (fs.existsSync(digestPath)) {
     try {
       const digest = JSON.parse(fs.readFileSync(digestPath, 'utf8'));
-      const rows = (digest.items || []).filter((it) => it?.slug).slice(0, 8);
+      const rows = (digest.items || [])
+        .filter((it) => it?.slug)
+        .map((it) => ({
+          ...it,
+          _score: relevanceScore(`${it.title || ''} ${it.summary || ''}`),
+        }))
+        .sort((a, b) => b._score - a._score || Date.parse(b.publishedAt || 0) - Date.parse(a.publishedAt || 0))
+        .slice(0, 8);
       if (rows.length) {
         for (const it of rows) {
           lines.push(`- [${it.title || '摘要'}](${absUrl(site, `/digest/${it.slug}.html`)})`);

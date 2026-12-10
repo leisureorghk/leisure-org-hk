@@ -90,8 +90,8 @@ export function buildDigestPageHtml(item, site, related = []) {
     description,
     keywords: kwStr,
     ogType: 'article',
-    image: '/images/learn/hero-blog.webp',
-    imageAlt: site.nameFull,
+    image: '/images/og/og-digest.png',
+    imageAlt: '新天地產業資訊摘要',
     breadcrumb: [
       { name: '教練專欄', path: '/blog.html' },
       { name: title.slice(0, 40), path: pagePath },
@@ -117,7 +117,7 @@ export function buildDigestPageHtml(item, site, related = []) {
     author: { '@type': 'Organization', name: site.nameFull },
     publisher: { '@id': `${site.baseUrl.replace(/\/$/, '')}/#organization` },
     isPartOf: { '@id': `${site.baseUrl.replace(/\/$/, '')}/#website` },
-    image: absUrl(site, '/images/learn/hero-blog.webp'),
+    image: absUrl(site, '/images/og/og-digest.png'),
     isBasedOn: item.url,
     citation: item.url,
   };
@@ -198,6 +198,7 @@ ${JSON.stringify(articleJsonLd, null, 2)}
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
   <div class="loading" id="loading"><div class="loading-spinner"></div></div>
   <div class="nav-backdrop" id="nav-backdrop"></div>
 ${header}
