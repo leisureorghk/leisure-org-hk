@@ -914,6 +914,14 @@ p { margin-bottom: var(--spacing-sm); }
     display: none;
 }
 
+.hero-video-stack {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    background: var(--ocean-deep) url('../images/media/hero-home-poster.jpg') center / cover no-repeat;
+}
+
 .hero-media,
 .hero-video {
     position: absolute;
@@ -922,6 +930,17 @@ p { margin-bottom: var(--spacing-sm); }
     height: 100%;
     object-fit: cover;
     z-index: 0;
+}
+
+.hero-video-stack .hero-video {
+    opacity: 0;
+    transition: opacity 1.4s ease;
+    pointer-events: none;
+}
+
+.hero-video-stack .hero-video.is-active {
+    opacity: 1;
+    z-index: 1;
 }
 
 .hero-overlay {
@@ -4453,7 +4472,8 @@ p { margin-bottom: var(--spacing-sm); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .hero-video {
+    .hero-video,
+    .hero-video-stack .hero-video {
         display: none !important;
     }
 }
