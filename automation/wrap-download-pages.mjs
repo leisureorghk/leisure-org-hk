@@ -56,8 +56,7 @@ for (const file of FILES) {
     html = html.replace(
       /<body[^>]*>/i,
       `<body>
-  <div class="loading" id="loading"><div class="loading-spinner"></div></div>
-  <div class="nav-backdrop" id="nav-backdrop"></div>
+<div class="nav-backdrop" id="nav-backdrop"></div>
 ${renderHeader({ active: 'resources' })}
 ${navStrip}`
     );

@@ -199,8 +199,7 @@ ${JSON.stringify(articleJsonLd, null, 2)}
 </head>
 <body>
   <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
-  <div class="loading" id="loading"><div class="loading-spinner"></div></div>
-  <div class="nav-backdrop" id="nav-backdrop"></div>
+<div class="nav-backdrop" id="nav-backdrop"></div>
 ${header}
   <main class="digest-static-shell container" id="main-content">
     <p class="digest-static-meta">產業資訊摘要 · ${esc(item.sourceName || item.sourceId || '來源')}</p>

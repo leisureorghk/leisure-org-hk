@@ -367,8 +367,7 @@ ${faqJsonLd}
 </head>
 <body>
   <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
-  <div class="loading" id="loading"><div class="loading-spinner"></div></div>
-  <div class="nav-backdrop" id="nav-backdrop"></div>
+<div class="nav-backdrop" id="nav-backdrop"></div>
 ${renderHeader({ active: 'blog' })}
   <main class="weekly-ai-shell container" id="main-content">
     <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.5rem;">教練專欄 · 每週專題</p>

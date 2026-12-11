@@ -57,10 +57,7 @@ ${extra}
 </div>`;
 
 /** 學習配圖：頂圖 16:9 */
-const learnHero = (file, alt, caption) => `<div class="learn-hero"><figure>
-<img src="images/learn/${file}" alt="${alt}" width="960" height="540" loading="lazy" decoding="async">
-<figcaption>${caption}</figcaption>
-</figure></div>`;
+const learnHero = (file, alt, caption) => ``;
 
 /** 學習配圖：中段示意 */
 const learnFigure = (file, alt, caption) => `<figure class="learn-figure">
@@ -200,8 +197,7 @@ function shell({ title, description, keywords, bodyHtml, file, gated = false }) 
     <link rel="stylesheet" href="${CSS_HREF}">
 </head>
 <body>
-    <div class="loading" id="loading"><div class="loading-spinner"></div></div>
-    <div class="nav-backdrop" id="nav-backdrop"></div>
+<div class="nav-backdrop" id="nav-backdrop"></div>
 ${renderHeader({ active: activeFromFile(file) })}
 ${coachBar}
     ${bodyHtml}
@@ -220,7 +216,7 @@ const landings = [
     description:
       '認識香港特殊教育需要（SEN）與游泳教學：支援系統、感覺統合、課堂結構、情緒健康，以及自閉症、ADHD、讀寫／動作協調、肢體、感官、智力障礙與唐氏綜合症的水中學習方向。',
     keywords: 'SEN游泳, 特殊需要游泳, 香港SEN, 特殊教育需要, 新天地',
-    body: `<section class="page-header"><div class="container"><h1>認識特殊需要與 SEN 游泳</h1><p>從認識孩子的需要開始，再到水中安全學習</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>認識特殊需要與 SEN 游泳</h1><p>從認識孩子的需要開始，再到水中安全學習</p></div></section>
 ${learnHero('hero-sen-guide.webp', '共融插畫：香港泳池邊，教練歡迎多樣特殊需要兒童學游泳', 'SEN 游泳總覽：以尊嚴與共融方式認識不同需要')}
 <section class="section"><div class="container reading-flow">
 <p>每一位孩子的學習節奏都不同。新天地以游泳及多功能發展為核心，陪伴自閉症、ADHD、讀寫／動作協調困難、肢體／感官障礙、智力障礙、唐氏綜合症等家庭，用可預期的流程與個別化安排，讓孩子在水中建立安全感與自信。我們相信特殊需要不是「污名」，而是需要被理解與適切支援的個別差異。</p>
@@ -248,7 +244,7 @@ ${CTA('<p style="margin-top:1rem"><a href="services.html">查看服務項目</a>
     description:
       '認識特殊教育需要（SEN）的基本概念，以及香港教育、社福相關支援如何與 SEN 游泳課程互相配合。',
     keywords: '特殊教育需要, SEN支援, 香港SEN, 特殊需要兒童, 融合教育',
-    body: `<section class="page-header"><div class="container"><h1>認識特殊需要及香港支援系統</h1><p>家長入門：概念層面的認識，方便與學校、服務及游泳課溝通</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>認識特殊需要及香港支援系統</h1><p>家長入門：概念層面的認識，方便與學校、服務及游泳課溝通</p></div></section>
 ${learnHero('hero-sen-support.webp', '共融插畫：家庭、學校與游泳教練組成的支援網絡', '香港支援系統：教育、社福與水中學習如何銜接')}
 <section class="section"><div class="container reading-flow">
 <h2>什麼是特殊教育需要（SEN）？</h2>
@@ -300,7 +296,7 @@ ${CTA()}
     description:
       '認識帕運游泳分級、香港傷殘／智障人士體育協會及普及游泳培訓脈絡，了解特殊需要游泳如何從復康走向競技與共融。',
     keywords: '帕運游泳, 殘疾人游泳, 智障人士游泳, HKSAPD, HKSAPID, 特殊需要游泳香港',
-    body: `<section class="page-header"><div class="container"><h1>國際及香港特殊需要人士游泳運動發展</h1><p>從帕運精神到本地普及游泳：家長可認識的發展脈絡</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>國際及香港特殊需要人士游泳運動發展</h1><p>從帕運精神到本地普及游泳：家長可認識的發展脈絡</p></div></section>
 ${learnHero('hero-sen-development.webp', '共融插畫：孩子從池邊到踢水的游泳發展進程', '特殊需要游泳：從普及習泳到競技路徑的認識')}
 <section class="section"><div class="container reading-flow">
 <h2>為什麼特別談「游泳」？</h2>
@@ -350,7 +346,7 @@ ${CTA()}
     description:
       '肢體、視覺、聽力障礙兒童的游泳教學重點：泳池安全、溝通調整與個別化水中學習，香港 SEN 游泳中心。',
     keywords: '肢體障礙游泳, 視障游泳, 聽障游泳, 感官障礙游泳, SEN游泳香港',
-    body: `<section class="page-header"><div class="container"><h1>肢體、視覺、聽力障礙與游泳</h1><p>安全第一，溝通清楚，讓身體條件不同的孩子也能享受水中學習</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>肢體、視覺、聽力障礙與游泳</h1><p>安全第一，溝通清楚，讓身體條件不同的孩子也能享受水中學習</p></div></section>
 ${learnHero('hero-sen-physical.webp', '共融插畫：輪椅輔具與泳池安全轉移、視覺引導', '肢體・視覺・聽力：尊嚴與安全並重的水中學習')}
 <section class="section"><div class="container reading-flow">
 <h2>共同原則</h2>
@@ -417,7 +413,7 @@ ${CTA()}
     description:
       '智力障礙（智障）及多重障礙學童的游泳教學：分步指令、重複練習、安全意識與耐心節奏，香港 SEN 游泳。',
     keywords: '智力障礙游泳, 智障游泳, 多重障礙游泳, SEN游泳, 特殊需要游泳教學',
-    body: `<section class="page-header"><div class="container"><h1>智力障礙及多重障礙與游泳</h1><p>把大目標拆成小步驟，用重複與安全感建立水中能力</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>智力障礙及多重障礙與游泳</h1><p>把大目標拆成小步驟，用重複與安全感建立水中能力</p></div></section>
 ${learnHero('hero-sen-intellectual.webp', '共融插畫：教練以圖像提示協助智力障礙孩子學游泳', '智力及多重障礙：分步、重複與具體安全規則')}
 <section class="section"><div class="container reading-flow">
 <h2>教學核心：清楚、重複、可預期</h2>
@@ -459,7 +455,7 @@ ${CTA()}
     description:
       '唐氏綜合症兒童游泳教學：肌張力、健康注意事項與循序漸進的水中學習，香港 SEN 游泳中心個別化安排。',
     keywords: '唐氏綜合症游泳, 唐氏游泳, Down syndrome 游泳, SEN游泳香港',
-    body: `<section class="page-header"><div class="container"><h1>唐氏綜合症與游泳</h1><p>尊重身體節奏，在水中建立力量、協調與快樂</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>唐氏綜合症與游泳</h1><p>尊重身體節奏，在水中建立力量、協調與快樂</p></div></section>
 ${learnHero('hero-sen-down.webp', '共融插畫：唐氏綜合症孩子在泳池快樂學游泳', '唐氏綜合症游泳：尊重身體節奏，循序建立水中自信')}
 <section class="section"><div class="container reading-flow">
 <h2>為什麼許多家庭選擇游泳？</h2>
@@ -506,7 +502,7 @@ ${CTA()}
     description:
       '香港自閉症兒童專項游泳教學：視覺提示、感官調節、小步進階。三十年 SEN 經驗，一對一或小組，WhatsApp 查詢合適班別。',
     keywords: '自閉症游泳, 自閉症游泳課程, 香港SEN游泳, 視覺提示, 感官友善游泳',
-    body: `<section class="page-header"><div class="container"><h1>自閉症游泳課程（香港）</h1><p>專為自閉症譜系孩子設計的水中學習環境</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>自閉症游泳課程（香港）</h1><p>專為自閉症譜系孩子設計的水中學習環境</p></div></section>
 ${learnHero('hero-sen-autism.webp', '共融插畫：自閉症友善泳池與視覺提示學習環境', '自閉症游泳：視覺提示、感官調節與固定流程')}
 <section class="section"><div class="container reading-flow">
 <h2>為何選擇水中學習？</h2>
@@ -555,7 +551,7 @@ ${CTA()}
     description:
       'ADHD 兒童游泳課程：分段指令、即時回饋、水中專注力訓練。香港 SEN 游泳中心，由專業教練一對一或小組授課。',
     keywords: 'ADHD游泳, ADHD專注力訓練, SEN游泳香港, 特殊需要游泳',
-    body: `<section class="page-header"><div class="container"><h1>ADHD 孩子學游泳</h1><p>用水中結構化活動建立專注與自我調節</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>ADHD 孩子學游泳</h1><p>用水中結構化活動建立專注與自我調節</p></div></section>
 ${learnHero('hero-sen-adhd.webp', '共融插畫：ADHD 孩子以短單元方式練習踢水', 'ADHD 游泳：短單元、即時回饋與水中專注力')}
 <section class="section"><div class="container reading-flow">
 <p>注意力不足／過度活躍症（ADHD）常見表現包括活動量高、衝動、以及專注維持困難——孩子並非「不聽話」，而是需要更清晰的指令與即時回饋。臨床上可分為複合型、專注不足為主、或過度活躍／衝動為主等不同組合，同一標籤下表現仍可以很不同。我們把課堂拆成短單元，配合視覺提示與正向強化，讓孩子練習「開始—專注—完成」。</p>
@@ -586,7 +582,7 @@ ${CTA()}
     description:
       '讀寫障礙（Dyslexia）與發展性動作協調障礙（DCD）兒童的游泳教學：示範為主、分步練習、多感官提示，香港 SEN 游泳。',
     keywords: '讀寫障礙游泳, 動作協調障礙, DCD游泳, 特殊學習困難, SEN游泳香港',
-    body: `<section class="page-header"><div class="container"><h1>讀寫障礙與動作協調障礙游泳</h1><p>減少文字負擔，把動作拆清楚，讓孩子在水中累積成功經驗</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>讀寫障礙與動作協調障礙游泳</h1><p>減少文字負擔，把動作拆清楚，讓孩子在水中累積成功經驗</p></div></section>
 ${learnHero('hero-sen-guide.webp', '共融插畫：教練以示範與圖示協助特殊學習需要孩子', '特殊學習困難：示範、分步與多感官學習')}
 <section class="section"><div class="container reading-flow">
 <h2>什麼是特殊學習困難（概念）？</h2>
@@ -629,7 +625,7 @@ ${CTA()}
     description:
       'SEN 兒童習泳的生理、心理、家庭與社交價值：浮力、靜水壓、感覺統合、專注力、情緒與自信。家長教育參考，非醫療診斷。',
     keywords: 'SEN游泳好處, 特殊需要習泳價值, 水中感覺統合, 自閉症游泳好處, ADHD游泳',
-    body: `<section class="page-header"><div class="container"><h1>特殊需要兒童習泳的價值</h1><p>從感覺統合、動作發展到情緒與社交：水中活動如何成為全方位支援</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>特殊需要兒童習泳的價值</h1><p>從感覺統合、動作發展到情緒與社交：水中活動如何成為全方位支援</p></div></section>
 ${learnHero('hero-sen-guide.webp', '共融插畫：SEN 孩子在水中建立自信與安全感', '習泳價值：身體被承托、感覺被整理、努力被看見')}
 <section class="section"><div class="container reading-flow">
 <p>游泳不是要把 SEN 孩子變成競技泳手，而是給他們一個身體被承托、感覺被整理、努力被看見的空間。水的浮力、阻力與均勻壓力，往往正好對準許多特殊需要孩子的共同挑戰。</p>
@@ -688,7 +684,7 @@ ${CTA()}
     description:
       '特殊需要游泳課的正向行為策略：可預測結構、具體讚賞、ABC 行為分析、先調節再教學。家長與教練共通語言。',
     keywords: '正向行為管理, SEN游泳行為, ABC行為分析, 視覺流程, 特殊需要課堂管理',
-    body: `<section class="page-header"><div class="container"><h1>正向行為與 SEN 游泳課堂</h1><p>行為是訊息：先理解原因，再調整環境與教學</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>正向行為與 SEN 游泳課堂</h1><p>行為是訊息：先理解原因，再調整環境與教學</p></div></section>
 ${learnHero('hero-sen-adhd.webp', '共融插畫：教練以清晰結構與正向回饋引導孩子', '正向行為：清晰、簡潔、一致、可預測')}
 <section class="section"><div class="container reading-flow">
 <p>正向行為管理<strong>不是</strong>單純「控制孩子」或「懲罰不當行為」，而是用清晰課堂結構、正面溝通、環境安排與一致回饋，提高孩子成功參與的機會。核心問題不是「怎樣令他聽話」，而是「他為甚麼這樣做？我可以怎樣調整，令合適行為更容易出現？」</p>
@@ -734,7 +730,7 @@ ${CTA()}
     description:
       'SEN 游泳安全：課前健康溝通、更衣室注意、泳池環境、教學過程觀察與課後交接。家長教育參考。',
     keywords: 'SEN游泳安全, 特殊需要泳池安全, 兒童游泳安全, 更衣室安全, 香港SEN游泳',
-    body: `<section class="page-header"><div class="container"><h1>特殊需要游泳安全家長指引</h1><p>由更衣室到交回家長：把安全做成可預期的流程</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>特殊需要游泳安全家長指引</h1><p>由更衣室到交回家長：把安全做成可預期的流程</p></div></section>
 ${learnHero('hero-sen-physical.webp', '共融插畫：泳池安全引導與家長交接', '安全先行：互信、清楚溝通、全程交接')}
 <section class="section"><div class="container reading-flow">
 <p>水中學習的第一步永遠是安全。以下整理課前、更衣室、泳池與課後重點，方便家長與教練對齊——個別安排仍以孩子實際情況與場地設施為準。</p>
@@ -800,7 +796,7 @@ ${CTA()}
     description:
       '低口語、語言障礙與自閉症孩子的泳池溝通：短指令、視覺圖卡、PECS／AAC，沿用孩子慣用的溝通方式。香港 SEN 游泳。',
     keywords: 'PECS游泳, AAC溝通, 圖卡溝通, SEN游泳溝通, 低口語游泳, 匡智溝通易',
-    body: `<section class="page-header"><div class="container"><h1>泳池裡怎樣溝通？</h1><p>語言不只是說話：手勢、圖卡、表情與孩子慣用的 AAC，都可以成為課堂語言</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>泳池裡怎樣溝通？</h1><p>語言不只是說話：手勢、圖卡、表情與孩子慣用的 AAC，都可以成為課堂語言</p></div></section>
 ${learnHero('hero-sen-autism.webp', '共融插畫：教練以圖卡與手勢協助孩子理解課堂', '溝通先行：找到孩子聽得懂、表達得出的平台')}
 <section class="section"><div class="container reading-flow">
 <p>有些孩子怕說話、句子短；有些滔滔不絕但組織弱；有些口語不錯，卻難輪流、難對題。這都可能是<strong>語言或社交溝通需要</strong>，不是「不聽話」。說話只是其中一種媒介；動作、表情、實物、圖像與文字符號都可以傳遞訊息。孩子往往只穩固其中一兩種，課堂會主動補上其他媒介（例如手勢＋圖卡＋示範）。</p>
@@ -859,7 +855,7 @@ ${CTA()}
     description:
       '感覺統合與游泳：前庭、本體、觸覺，過敏與尋求刺激在水中的家長向調整方向。非醫療診斷，香港 SEN 游泳。',
     keywords: '感覺統合游泳, 水中感統, 感官過敏, 本體覺, 前庭覺, SEN游泳香港',
-    body: `<section class="page-header"><div class="container"><h1>感覺統合與游泳</h1><p>水溫、水壓與節奏，可以成為整理感官的友善環境</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>感覺統合與游泳</h1><p>水溫、水壓與節奏，可以成為整理感官的友善環境</p></div></section>
 ${learnHero('hero-sen-guide.webp', '共融插畫：孩子在水中感受浮力與穩定壓力', '感覺統合：先觀察過敏或尋求，再調環境')}
 <section class="section"><div class="container reading-flow">
 <p>感覺統合說的是大腦怎樣整理來自身體與環境的訊息。游泳課常同時啟動三組重要感覺：<strong>前庭覺</strong>（平衡與頭部位置：上落水、漂浮）、<strong>本體覺</strong>（關節與肌肉位置：踢水、推牆、抓浮板），以及<strong>觸覺</strong>（水溫、水流、均勻水壓包裹全身）。這不是把游泳當成治療處方，而是解釋為甚麼有些孩子怕花灑、有些卻不停尋求翻滾或撞池邊。</p>
@@ -897,7 +893,7 @@ ${CTA()}
     description:
       '焦慮、情緒波動、用藥影響與怕水記憶：游泳課如何配合醫療與家長溝通。非診斷、非心理治療，香港 SEN 游泳。',
     keywords: 'SEN游泳情緒, 焦慮怕水, 心理健康游泳, 用藥副作用, 香港SEN',
-    body: `<section class="page-header"><div class="container"><h1>情緒與心理健康（家長須知）</h1><p>游泳課可以提供節奏與安全感，但不能取代醫療或輔導</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>情緒與心理健康（家長須知）</h1><p>游泳課可以提供節奏與安全感，但不能取代醫療或輔導</p></div></section>
 ${learnHero('hero-sen-adhd.webp', '共融插畫：平靜的泳池節奏幫助孩子調節情緒', '先安全與尊重，情緒事件不公開處理')}
 <section class="section"><div class="container reading-flow">
 <p>部分家庭同時面對焦慮、情緒低落、強迫行為、創傷記憶或情緒起伏。這些<strong>不是</strong>「行為問題」的另一個名稱，也不會因為學會踢水就消失。教練的角色是觀察、記錄、調課堂強度，並與家長／已提供的醫護資料對齊——<strong>不診斷、不停藥、不公開討論孩子的狀況</strong>。</p>
@@ -942,7 +938,7 @@ ${CTA()}
     description:
       'SEN 游泳課的五階段流程、視覺結構、心理安全（淺、可站、有牆），以及評估是為調課不是排名。香港家長教育。',
     keywords: 'SEN游泳課堂, 視覺時間表, TEACCH, 游泳評估, 結構化教學, 香港SEN',
-    body: `<section class="page-header"><div class="container"><h1>課堂怎樣上</h1><p>看得見的流程、可站得住的水深、用來調課而不是用來排名的評估</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>課堂怎樣上</h1><p>看得見的流程、可站得住的水深、用來調課而不是用來排名的評估</p></div></section>
 ${learnHero('hero-booking.webp', '共融插畫：結構化游泳課的熱身到遊戲流程', '五階段：熱身 → 主題 → 遊戲 → 緩和 → 帶回家')}
 <section class="section"><div class="container reading-flow">
 <p>特殊需要游泳課不是「先講一輪理論再游全程」。我們把一節課拆成可預期的小段，讓孩子知道現在做甚麼、接下來做甚麼、何時完結。教學策略會具名使用視覺時間表、分步示範等做法（家長或會聽到 TEACCH、STEP 等名稱），重點是<strong>空間、任務、器材與人手</strong>都按當日孩子調整。</p>
@@ -992,7 +988,7 @@ ${CTA()}
     description:
       'SEN 孩子第一次游泳課：更衣、見教練、五階段流程與課後交接。家長可預期的節奏，香港新天地。',
     keywords: '第一次游泳課, SEN試堂, 特殊需要游泳流程, 家長準備, 香港SEN游泳',
-    body: `<section class="page-header"><div class="container"><h1>第一次 SEN 泳課會發生什麼</h1><p>把未知變成可預期：從更衣到離場的家長版流程</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>第一次 SEN 泳課會發生什麼</h1><p>把未知變成可預期：從更衣到離場的家長版流程</p></div></section>
 ${learnHero('hero-booking.webp', '共融插畫：家庭第一次到泳池見教練', '第一次課：安全、節奏與正面感受優先')}
 <section class="section"><div class="container reading-flow">
 <p>很多家長最擔心的不是「會不會游」，而是「孩子會不會崩潰、我該站哪裡、教練會不會明白他」。以下是一般 SEN 試堂／首課的可預期節奏——個別孩子會更快或更慢，一切以當日狀態為準。</p>
@@ -1043,7 +1039,7 @@ ${CTA()}
     description:
       '服務香港九龍、新界及港島家庭。SEN 游泳、感統與專注力課程，上課地點與班別請 WhatsApp 9708 3907 查詢。',
     keywords: '香港SEN游泳, 九龍游泳, 新界游泳, 港島游泳, 特殊需要兒童游泳',
-    body: `<section class="page-header"><div class="container"><h1>服務香港各區家庭</h1><p>九龍 · 新界 · 港島 — 歡迎查詢合適上課地點</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>服務香港各區家庭</h1><p>九龍 · 新界 · 港島 — 歡迎查詢合適上課地點</p></div></section>
 ${learnHero('hero-booking.webp', '共融插畫：家庭查詢各區 SEN 游泳課程', '各區家庭歡迎查詢合適上課地點與班別')}
 <section class="section"><div class="container reading-flow">
 <p>新天地專注 SEN 學童游泳及多功能發展，家長可透過 WhatsApp 查詢就近班別與時間。我們會按孩子需要建議個別或小組課程。</p>
@@ -1062,7 +1058,7 @@ const articles = [
     title: '水中感統訓練為何對 SEN 孩子特別有效 | 新天地',
     description: '曹教練解釋水中感統訓練如何幫助 SEN 孩子調節感官、建立專注與情緒穩定。',
     keywords: '感統訓練, SEN游泳, 水中感統',
-    body: `<section class="page-header"><div class="container"><h1>為什麼水中感統訓練對 SEN 孩子特別有效？</h1><p>2026年6月 · 曹教練</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>為什麼水中感統訓練對 SEN 孩子特別有效？</h1><p>2026年6月 · 曹教練</p></div></section>
 <section class="section"><div class="container article-body">
 <p>水同時提供浮力、阻力和溫和壓力，對感覺統合困難的孩子來說，這是一個非常友善的訓練環境。當孩子在水中活動時，身體可得到穩定而連續的本體覺輸入，能幫助調節過高或過低的感官反應。</p>
 <p>另外，水中動作節奏清晰，容易建立「預測感」，能減少焦慮。很多孩子在陸地上難以維持專注，但在水中反而更願意跟從指令。</p>
@@ -1082,7 +1078,7 @@ ${DISCLAIMER}
     title: '教了三十年游泳，我學會的一件事：等待 | 新天地',
     description: '三十年 SEN 游泳教學心得：等待孩子準備好，比催促進步更重要。',
     keywords: 'SEN游泳教學, 游泳教練心得',
-    body: `<section class="page-header"><div class="container"><h1>教了三十年游泳，我學會的一件事：等待</h1><p>2026年2月 · 曹教練</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>教了三十年游泳，我學會的一件事：等待</h1><p>2026年2月 · 曹教練</p></div></section>
 <section class="section"><div class="container article-body">
 <p>年輕的時候，我總是急著看到學生進步。現在我明白了：有些孩子需要的不只是教學，他們需要的是有人願意在他們旁邊坐著，等到他們準備好的那一刻。</p>
 <p>在 SEN 游泳課裡，「等」不是偷懶，而是讓孩子保留對水的正面感受——這才是能學一輩子的禮物。</p>
@@ -1093,7 +1089,7 @@ ${DISCLAIMER}
     title: 'ADHD 孩子學游泳的 5 個實用技巧 | 新天地',
     description: '五個實用技巧協助 ADHD 孩子在游泳課建立專注、遵守流程與水中安全。',
     keywords: 'ADHD游泳, 專注力訓練, SEN游泳',
-    body: `<section class="page-header"><div class="container"><h1>ADHD 孩子學游泳的 5 個實用技巧</h1><p>2025年10月 · 曹教練</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>ADHD 孩子學游泳的 5 個實用技巧</h1><p>2025年10月 · 曹教練</p></div></section>
 <section class="section"><div class="container article-body">
 <p>ADHD 孩子並非不聽話，而是需要更清晰的界線與即時回饋。課堂上我們會保持視線與伸手可及範圍、少長篇講解，並用短而密的練習維持動力。</p>
 <ol>
@@ -1112,7 +1108,7 @@ ${DISCLAIMER}
     description:
       '從特殊需要游泳教練培訓與家長分享錄音整理：行為是訊息、游泳非根治、漸進入水、安全交接、具體讚賞。',
     keywords: 'SEN游泳家長須知, 正向行為, 游泳安全, 自閉症游泳, 教練培訓',
-    body: `<section class="page-header"><div class="container"><h1>教練培訓錄音整理：家長最該知道的五件事</h1><p>2026年9月 · 新天地教練</p></div></section>
+    body: `<section class="page-header" style="background-image:url('images/media/hero-resources.jpg')"><div class="container"><h1>教練培訓錄音整理：家長最該知道的五件事</h1><p>2026年9月 · 新天地教練</p></div></section>
 <section class="section"><div class="container article-body">
 <p>我們把近期教練培訓與經驗分享錄音，消化成家長聽得懂的五個重點——不公開錄音原文，只留下對家校合作真正有用的共識。</p>
 ${DISCLAIMER}

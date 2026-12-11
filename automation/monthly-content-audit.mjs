@@ -389,10 +389,9 @@ ${seoJsonLd}
 </head>
 <body>
     <a class="skip-link" href="#main-content">略過導覽，前往正文</a>
-    <div class="loading" id="loading"><div class="loading-spinner"></div></div>
-    <div class="nav-backdrop" id="nav-backdrop"></div>
+<div class="nav-backdrop" id="nav-backdrop"></div>
 ${renderHeader({ active: 'resources' })}
-    <section class="page-header" id="main-content"><div class="container"><h1>${esc(title)}</h1><p>把本月週報與公開資訊，整理成家長可讀的重點</p></div></section>
+    <section class="page-header" id="main-content" style="background-image:url('images/media/hero-blog.jpg')"><div class="container"><h1>${esc(title)}</h1><p>把本月週報與公開資訊，整理成家長可讀的重點</p></div></section>
     <section class="section"><div class="container article-body">
     <p class="digest-intro" style="margin:0 0 1.25rem;padding:0.85rem 1rem;background:rgba(30,87,153,0.06);border-radius:10px;font-size:0.9rem;line-height:1.7"><strong>溫馨提示：</strong>本頁為教育整理，<strong>並非醫療診斷</strong>。個別安排請 WhatsApp 與教練商討。第三方摘要請以原文為準。</p>
     ${bodyHtml}

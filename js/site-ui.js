@@ -1,31 +1,40 @@
 /**
- * 全站 UI：縮短 loading 遮罩（同 session 僅首次顯示）、共用導覽關閉
+ * 全站 UI：導覽、搜尋、reveal、hero 影片（Softable v3）
  */
 (function () {
-  var LOADING_KEY = 'leisure_loading_seen';
-
   function hideLoading() {
     var loading = document.getElementById('loading');
-    if (loading) loading.classList.add('hidden');
+    if (loading) {
+      loading.classList.add('hidden');
+      loading.style.display = 'none';
+    }
   }
 
   function initLoading() {
-    try {
-      if (sessionStorage.getItem(LOADING_KEY)) {
-        hideLoading();
-        return;
+    hideLoading();
+  }
+
+  function initHeroVideo() {
+    var video = document.querySelector('.hero-video');
+    if (!video) return;
+    var reduce =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) {
+      video.removeAttribute('autoplay');
+      try {
+        video.pause();
+      } catch (e) {
+        /* ignore */
       }
-      sessionStorage.setItem(LOADING_KEY, '1');
-    } catch (e) {
-      /* private mode */
+      video.style.display = 'none';
+      return;
     }
-    window.addEventListener('DOMContentLoaded', function () {
-      setTimeout(hideLoading, 150);
-    });
-    window.addEventListener('load', function () {
-      setTimeout(hideLoading, 280);
-    });
-    setTimeout(hideLoading, 2500);
+    var play = video.play();
+    if (play && typeof play.catch === 'function') {
+      play.catch(function () {
+        /* autoplay blocked — poster remains */
+      });
+    }
   }
 
   function initHeaderSearch() {
@@ -58,7 +67,6 @@
     var links = document.querySelectorAll('.nav-drawer-links');
     if (!links.length) return;
     links.forEach(function (nav) {
-      // 已有手寫或先前注入的連結時不要再加（避免「教練分享區」重複）
       if (
         nav.querySelector('[data-coach-share]') ||
         nav.querySelector('a[href="coach-share.html"]') ||
@@ -70,7 +78,7 @@
       a.href = 'coach-share.html';
       a.className = 'nav-link';
       a.setAttribute('data-coach-share', '1');
-      a.textContent = '教練分享區';
+      a.innerHTML = '<span class="nav-link-label">教練分享區</span>';
       var blog = nav.querySelector('a[href="blog.html"]');
       if (blog && blog.parentNode === nav) {
         if (blog.nextSibling) nav.insertBefore(a, blog.nextSibling);
@@ -87,7 +95,6 @@
     });
   }
 
-  /** 手機抽屜選單（委託事件，後注入的連結也可關閉抽屜） */
   function initMobileNav() {
     var mobileMenuBtn = document.getElementById('mobile-menu-btn');
     var nav = document.getElementById('nav');
@@ -127,7 +134,6 @@
     });
   }
 
-  /** 捲動顯現：全站 .reveal 卡片 */
   function initReveal() {
     var els = document.querySelectorAll('.reveal');
     if (!els.length) return;
@@ -151,7 +157,7 @@
           }
         });
       },
-      { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
+      { rootMargin: '0px 0px -6% 0px', threshold: 0.1 }
     );
     els.forEach(function (el) {
       io.observe(el);
@@ -164,6 +170,7 @@
     injectCoachShareNav();
     initMobileNav();
     initReveal();
+    initHeroVideo();
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', onReady);
