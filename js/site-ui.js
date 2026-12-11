@@ -238,6 +238,119 @@
     });
   }
 
+  /** Softable home: delayed copy, scroll fade, rotating line, ambient sound (opt-in). */
+  function initHeroEnhance() {
+    var hero = document.querySelector('[data-hero-enhance]');
+    if (!hero) return;
+
+    var copy = hero.querySelector('[data-hero-copy]');
+    var rotator = hero.querySelector('[data-hero-rotator]');
+    var soundBtn = document.getElementById('hero-sound-btn');
+    var ambient = document.getElementById('hero-ambient');
+    var reduce =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    var lines = [
+      '從怕水，到敢下水',
+      '慢慢來，我們陪著你。',
+      '安全感，比泳姿更早。',
+    ];
+    var lineIdx = 0;
+    var rotateTimer = null;
+
+    function showCopy() {
+      if (copy) copy.classList.add('is-in');
+    }
+
+    if (reduce) {
+      showCopy();
+    } else {
+      window.setTimeout(showCopy, 520);
+    }
+
+    function onScrollLeave() {
+      var y = window.scrollY || document.documentElement.scrollTop || 0;
+      var h = Math.max(hero.offsetHeight || 1, 1);
+      var leaving = y > h * 0.18;
+      hero.classList.toggle('is-leaving', leaving && !reduce);
+      if (ambient && !ambient.paused && leaving) {
+        try {
+          ambient.pause();
+        } catch (e) {
+          /* ignore */
+        }
+        if (soundBtn) {
+          soundBtn.setAttribute('aria-pressed', 'false');
+          var lab = soundBtn.querySelector('.hero-sound-label');
+          if (lab) lab.textContent = '環境音 · 關';
+          soundBtn.title = '開啟環境音（預設關閉）';
+        }
+      }
+    }
+
+    window.addEventListener('scroll', onScrollLeave, { passive: true });
+    onScrollLeave();
+
+    function swapLine() {
+      if (!rotator || reduce || lines.length < 2) return;
+      rotator.classList.add('is-swap');
+      window.setTimeout(function () {
+        lineIdx = (lineIdx + 1) % lines.length;
+        rotator.textContent = lines[lineIdx];
+        rotator.classList.remove('is-swap');
+      }, 420);
+    }
+
+    if (!reduce && rotator) {
+      rotateTimer = window.setInterval(swapLine, 7200);
+      document.addEventListener(
+        'visibilitychange',
+        function () {
+          if (document.hidden) {
+            if (rotateTimer) {
+              clearInterval(rotateTimer);
+              rotateTimer = null;
+            }
+          } else if (!rotateTimer) {
+            rotateTimer = window.setInterval(swapLine, 7200);
+          }
+        },
+        false
+      );
+    }
+
+    if (soundBtn && ambient && !reduce) {
+      ambient.volume = 0.28;
+      soundBtn.addEventListener('click', function () {
+        var on = soundBtn.getAttribute('aria-pressed') === 'true';
+        if (on) {
+          try {
+            ambient.pause();
+          } catch (e) {
+            /* ignore */
+          }
+          soundBtn.setAttribute('aria-pressed', 'false');
+          var labOff = soundBtn.querySelector('.hero-sound-label');
+          if (labOff) labOff.textContent = '環境音 · 關';
+          soundBtn.title = '開啟環境音（預設關閉）';
+          return;
+        }
+        var play = ambient.play();
+        if (play && typeof play.catch === 'function') {
+          play.catch(function () {
+            /* user gesture / autoplay policy */
+          });
+        }
+        soundBtn.setAttribute('aria-pressed', 'true');
+        var labOn = soundBtn.querySelector('.hero-sound-label');
+        if (labOn) labOn.textContent = '環境音 · 開';
+        soundBtn.title = '關閉環境音';
+      });
+    } else if (soundBtn) {
+      soundBtn.hidden = true;
+    }
+  }
+
   initLoading();
   function onReady() {
     initHeaderSearch();
@@ -245,6 +358,7 @@
     initMobileNav();
     initReveal();
     initHeroVideo();
+    initHeroEnhance();
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', onReady);
