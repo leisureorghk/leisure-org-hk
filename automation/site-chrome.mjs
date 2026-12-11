@@ -1,9 +1,9 @@
 /**
  * 全站共用 header／footer／腳本引用（單一來源）
  */
-export const CSS_HREF = 'css/style.css?v=20261211c';
+export const CSS_HREF = 'css/style.css?v=20261211d';
 
-export const SCRIPT_TAGS = `<script src="js/site-ui.js?v=20261211c" defer></script>
+export const SCRIPT_TAGS = `<script src="js/site-ui.js?v=20261211d" defer></script>
     <script src="js/share.js?v=20260302a" defer></script>
     <script src="js/analytics.js?v=20260525a" defer></script>
     <script src="js/security.js"></script>`;
@@ -12,32 +12,30 @@ export const WA_NAV =
   'https://wa.me/85297083907?text=' + encodeURIComponent('多謝家長的查詢');
 
 const navIcon = (paths) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
 
 const NAV_ICONS = {
   index: navIcon(
-    '<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 20v-6h5v6"/>'
+    '<path d="M4 10.5 12 4l8 6.5"/><path d="M6 9.8V19.5h12V9.8"/><path d="M10 19.5v-5h4v5"/>'
   ),
-  about: navIcon(
-    '<circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M2.8 19c.8-3 2.9-4.6 6.2-4.6s5.4 1.6 6.2 4.6"/><path d="M14.2 14.6c2.1.2 3.8 1.3 4.6 3.4"/>'
-  ),
+  about: navIcon('<circle cx="12" cy="8" r="3.2"/><path d="M5 19c1-3.2 3.5-5 7-5s6 1.8 7 5"/>'),
   services: navIcon(
-    '<path d="M4 7.5h16"/><path d="M4 12h16"/><path d="M4 16.5h10"/><circle cx="18.5" cy="16.5" r="2"/>'
+    '<rect x="4" y="4.5" width="7" height="7" rx="1.5"/><rect x="13" y="4.5" width="7" height="7" rx="1.5"/><rect x="4" y="13.5" width="7" height="7" rx="1.5"/><rect x="13" y="13.5" width="7" height="7" rx="1.5"/>'
   ),
   'why-us': navIcon(
-    '<path d="M12 3.2 14.4 8.8l6 .5-4.6 3.9 1.5 5.8L12 16.4 6.7 19l1.5-5.8L3.6 9.3l6-.5z"/>'
+    '<path d="M12 3.5 14.2 8.8l5.8.5-4.4 3.7 1.4 5.5L12 15.9 6.9 18.5l1.4-5.5L4 9.3l5.8-.5z"/>'
   ),
   resources: navIcon(
-    '<path d="M5 4.5h9.5A2.5 2.5 0 0 1 17 7v13H7.5A2.5 2.5 0 0 1 5 17.5z"/><path d="M5 17.5A2.5 2.5 0 0 1 7.5 15H17"/><path d="M8.5 8.5h6"/><path d="M8.5 12h5"/>'
+    '<path d="M5 5h9.2A2.3 2.3 0 0 1 16.5 7.3V20H7.3A2.3 2.3 0 0 1 5 17.7z"/><path d="M5 17.7A2.3 2.3 0 0 1 7.3 15.4H16.5"/><path d="M8.5 9h5.5"/><path d="M8.5 12h4"/>'
   ),
   blog: navIcon(
-    '<path d="M5 19.5 12.5 5l3.2 1.3L8.2 20.8z"/><path d="M11.2 6.2 14.5 7.5"/><path d="M5.5 20.2h5"/>'
+    '<path d="M6 18.5 13.2 5.2l3 1.2L9 19.7z"/><path d="M12 6.5 15 7.7"/><path d="M6.2 19.2h5"/>'
   ),
   booking: navIcon(
-    '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M8 3.5v3"/><path d="M16 3.5v3"/><path d="M3.5 9.5h17"/><path d="M8.5 13.5h3"/><path d="M13.5 13.5h2"/><path d="M8.5 16.5h7"/>'
+    '<rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M8 3.8v3.2"/><path d="M16 3.8v3.2"/><path d="M4 10h16"/><path d="M8.5 13.5h3"/><path d="M13.5 13.5h2"/><path d="M8.5 16.5h7"/>'
   ),
   contact: navIcon(
-    '<path d="M5.5 4.5h3.2l1.3 3.2-2 1.3a11.5 11.5 0 0 0 5 5l1.3-2 3.2 1.3v3.2c0 .9-.7 1.7-1.6 1.7A13.5 13.5 0 0 1 3.8 6.1c0-.9.8-1.6 1.7-1.6z"/>'
+    '<path d="M6 5h2.8l1.2 3-1.9 1.2a11 11 0 0 0 4.7 4.7l1.2-1.9 3 1.2V18c0 .8-.7 1.5-1.5 1.5A12.8 12.8 0 0 1 4.5 6.5C4.5 5.7 5.2 5 6 5z"/>'
   ),
 };
 

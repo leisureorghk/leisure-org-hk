@@ -133,6 +133,13 @@
   function injectCoachShareNav() {
     var links = document.querySelectorAll('.nav-drawer-links');
     if (!links.length) return;
+    var icon =
+      '<span class="nav-link-icon" aria-hidden="true">' +
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' +
+      '<circle cx="8.5" cy="9" r="2.6"/><circle cx="15.5" cy="9" r="2.6"/>' +
+      '<path d="M4.2 18c.7-2.6 2.6-4 4.3-4s3.6 1.4 4.3 4"/>' +
+      '<path d="M11.2 14.2c.9-.4 2-.6 3.3-.6 1.9 0 3.6 1.1 4.3 3.4"/>' +
+      '</svg></span>';
     links.forEach(function (nav) {
       if (
         nav.querySelector('[data-coach-share]') ||
@@ -145,7 +152,7 @@
       a.href = 'coach-share.html';
       a.className = 'nav-link';
       a.setAttribute('data-coach-share', '1');
-      a.innerHTML = '<span class="nav-link-label">教練分享區</span>';
+      a.innerHTML = icon + '<span class="nav-link-label">教練分享區</span>';
       var blog = nav.querySelector('a[href="blog.html"]');
       if (blog && blog.parentNode === nav) {
         if (blog.nextSibling) nav.insertBefore(a, blog.nextSibling);

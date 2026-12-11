@@ -3971,14 +3971,28 @@ p { margin-bottom: var(--spacing-sm); }
     }
 
     .nav.active .nav-link-icon {
-        width: 1.15rem;
-        height: 1.15rem;
+        width: 2rem;
+        height: 2rem;
+        border-radius: 999px;
+        background: rgba(27, 108, 168, 0.08);
+        color: var(--ocean-blue);
+        opacity: 1;
+    }
+
+    .nav.active .nav-link-icon svg {
+        width: 1.05rem;
+        height: 1.05rem;
     }
 
     .nav.active .nav-link:hover,
     .nav.active .nav-link:active {
         background: rgba(30, 87, 153, 0.06);
         color: var(--ocean-blue);
+    }
+
+    .nav.active .nav-link:hover .nav-link-icon,
+    .nav.active .nav-link.active .nav-link-icon {
+        background: rgba(27, 108, 168, 0.14);
     }
 
     .nav.active .nav-link::after {
