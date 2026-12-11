@@ -1247,7 +1247,7 @@ p { margin-bottom: var(--spacing-sm); }
 .section-after-hero .category-tile.stagger-3 { transition-delay: 0.24s; }
 .section-after-hero .category-tile.stagger-4 { transition-delay: 0.32s; }
 
-/* Home: transparent header over immersive hero */
+/* Home: transparent header over immersive hero — light nav for contrast */
 .page-home .header:not(.scrolled) {
     background: transparent;
     border-bottom-color: transparent;
@@ -1263,6 +1263,35 @@ p { margin-bottom: var(--spacing-sm); }
 
 .page-home .header:not(.scrolled) .mobile-menu-btn svg {
     stroke: var(--white);
+}
+
+.page-home .header:not(.scrolled) .nav-link {
+    color: rgba(255, 255, 255, 0.92);
+    text-shadow: 0 1px 8px rgba(0, 0, 0, 0.35);
+}
+
+.page-home .header:not(.scrolled) .nav-link-icon {
+    opacity: 0.95;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.page-home .header:not(.scrolled) .nav-link-icon svg {
+    stroke: currentColor;
+}
+
+.page-home .header:not(.scrolled) .nav-link:hover,
+.page-home .header:not(.scrolled) .nav-link.active {
+    color: #fff;
+}
+
+.page-home .header:not(.scrolled) .nav-link::after {
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.page-home .header:not(.scrolled) .site-search input[type="search"] {
+    background: rgba(255, 255, 255, 0.94);
+    border-color: rgba(255, 255, 255, 0.55);
+    color: var(--text-dark);
 }
 
 @media (prefers-reduced-motion: reduce) {
