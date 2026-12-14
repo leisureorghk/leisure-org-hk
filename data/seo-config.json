@@ -9,7 +9,7 @@
     "telephone": "+85297083907",
     "email": "info@leisure.org.hk",
     "areaServed": "香港",
-    "contentLastmod": "2026-12-10",
+    "contentLastmod": "2026-12-14",
     "googleSiteVerification": "6eT8B5wew1o97FH2hJRpmKznvw9qpp_qnII0puP40Ks",
     "streetAddress": "香港（詳細上課泳池地址請 WhatsApp 或致電查詢）",
     "addressLocality": "香港",
@@ -603,10 +603,19 @@
       "priority": 0.6,
       "changefreq": "monthly",
       "breadcrumb": [
-        { "name": "家長資源", "path": "/resources.html" },
-        { "name": "2026年11月家長月報", "path": "/monthly-insights-2026-11.html" }
+        {
+          "name": "家長資源",
+          "path": "/resources.html"
+        },
+        {
+          "name": "2026年11月家長月報",
+          "path": "/monthly-insights-2026-11.html"
+        }
       ],
-      "schemas": ["breadcrumb", "article"],
+      "schemas": [
+        "breadcrumb",
+        "article"
+      ],
       "image": "/images/og/og-weekly.png",
       "imageAlt": "新天地家長月報",
       "datePublished": "2026-12-02T02:58:27.644Z",
@@ -622,10 +631,19 @@
       "priority": 0.55,
       "changefreq": "monthly",
       "breadcrumb": [
-        { "name": "家長資源", "path": "/resources.html" },
-        { "name": "2026年10月家長月報", "path": "/monthly-insights-2026-10.html" }
+        {
+          "name": "家長資源",
+          "path": "/resources.html"
+        },
+        {
+          "name": "2026年10月家長月報",
+          "path": "/monthly-insights-2026-10.html"
+        }
       ],
-      "schemas": ["breadcrumb", "article"],
+      "schemas": [
+        "breadcrumb",
+        "article"
+      ],
       "image": "/images/og/og-weekly.png",
       "imageAlt": "新天地家長月報",
       "datePublished": "2026-10-28T09:05:58.796Z",
@@ -641,10 +659,19 @@
       "priority": 0.5,
       "changefreq": "monthly",
       "breadcrumb": [
-        { "name": "家長資源", "path": "/resources.html" },
-        { "name": "2026-09 家長月報", "path": "/monthly-insights-2026-09.html" }
+        {
+          "name": "家長資源",
+          "path": "/resources.html"
+        },
+        {
+          "name": "2026-09 家長月報",
+          "path": "/monthly-insights-2026-09.html"
+        }
       ],
-      "schemas": ["breadcrumb", "article"],
+      "schemas": [
+        "breadcrumb",
+        "article"
+      ],
       "image": "/images/og/og-weekly.png",
       "imageAlt": "新天地家長月報",
       "datePublished": "2026-09-28T09:06:34.435Z",

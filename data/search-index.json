@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-14T15:18:37.832Z",
-  "count": 73,
+  "builtAt": "2026-12-14T18:33:56.673Z",
+  "count": 74,
   "items": [
     {
       "type": "page",
@@ -209,6 +209,15 @@
       "title": "2026-09 家長月報：SEN 游泳重點",
       "description": "整理 2026-09 教練專欄與 SEN／游泳公開資訊，幫助香港家長掌握水中學習重點。",
       "keywords": "SEN游泳, 家長資源, 特殊需要游泳"
+    },
+    {
+      "type": "weekly",
+      "path": "blog-weekly-2026-W51.html",
+      "url": "https://www.leisure.org.hk/blog-weekly-2026-W51.html",
+      "title": "SEN學童游泳由怕水到建立自信：家長課前準備指南",
+      "description": "SEN學童學游泳時，家長可從課前預告、感官調適、視覺流程及安全安排入手，減少陌生感與焦慮。本文分享香港泳池情境下的實用準備方法，協助孩子按步適應。",
+      "keywords": "SEN游水, 自閉症游泳, ADHD游泳, SEN游泳教練, 特殊教育需要學童游泳, SEN游泳, 香港特殊教育游泳, 特殊需要兒童游泳",
+      "publishedAt": "2026-12-14T18:33:56.604Z"
     },
     {
       "type": "weekly",
