@@ -1,12 +1,64 @@
 {
-  "updatedAt": "2026-12-17T06:54:46.251Z",
+  "updatedAt": "2026-12-18T06:18:10.128Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "無障礙全接觸：殘障新聞與心理健康",
+      "title": "教育管理局稱，特殊教育需要改革「無計劃」削減課堂助理",
+      "url": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-18T00:00:08.000Z",
+      "summary": "教育管理局表示，近年用於特殊教育需要支援的開支大幅增加。",
+      "sourceName": "BBC 新聞（障礙）",
+      "sourceId": "bbc-disability",
+      "images": [
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/23c1/live/28c3ac10-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+          "alt": "An empty classroom with desks and chairs"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/749/cpsprodpb/a03a/live/ad99d6b0-3fef-11f1-b7e9-5d346a313b73.jpg",
+          "alt": "A man with short grey hair and a grey beard, wearing a white shirt and grey suit. He is also wearing glasses."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/987e/live/655902b0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+          "alt": "Karen is wearing a yellow jumper and wears glasses. Emily is wearing a Christmas jumper decorated with snowflakes."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/629/cpsprodpb/0161/live/888f7290-51dd-11f0-9da6-4daf31817265.jpg",
+          "alt": "A woman sitting on a train with her young son. The woman has brown hair and is smiling. She has a cream coloured top and a black coat. The boy is wearing a navy coat and a blue, black and red hat."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/2048/cpsprodpb/9ea7/live/f0b28bd0-3ff0-11f1-b7e9-5d346a313b73.jpg",
+          "alt": "A classroom with four red cups on a table, each filled with colouring pencils."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5284/live/47c01fc0-fa7f-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Donald Trump sitting behind his desk in the Oval Office with a red Trump-style cap sitting in the foreground with the word &#x27;Veto&#x27; written on it"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0cfb/live/92794de0-fa5a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "An aerial view of terraced homes"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1785/live/3bb29d30-fa38-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "A man sitting upright on the floor wearing a white and blue gardening glove reaching towards the camera."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4935/live/5b241dd0-fa4f-11f1-857b-116d6e26972c.jpg",
+          "alt": "Two young women sit on a bus looking at a phone."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/da09/live/9f230880-fa35-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A mother donkey with her two babys."
+        }
+      ],
+      "featured": false,
+      "slug": "d2deceb8a9cb2"
+    },
+    {
+      "title": "全民關注：殘疾新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "並深入探討當前各項殘障權益與政策議題",
+      "summary": "深入探討當前所有與殘疾有關的政策議題。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -23,10 +75,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "「有人說我不配領取PIP」——殘障社運人士憂慮福利改革爭論",
+      "title": "「有人說我不配領取PIP」——殘疾社運人士憂慮福利改革爭論",
       "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T14:57:13.000Z",
-      "summary": "Cerys Davage表示，公眾對領取個人獨立補助金（PIP）人士的敵意日益加深。",
+      "summary": "塞里斯·達維奇表示，公眾對領取個人獨立津貼（PIP）人士的敵意日益加深。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -55,30 +107,30 @@
           "alt": "A teenager smiles at the camera, she is driving a boat and is wearing a coat with an illuminous hood."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/12e1/live/17051ee0-f9e3-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A man in a coat and jumper, with a pained look on his face, carrying presents."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5284/live/47c01fc0-fa7f-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Donald Trump sitting behind his desk in the Oval Office with a red Trump-style cap sitting in the foreground with the word &#x27;Veto&#x27; written on it"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9fed/live/3da46e40-f98c-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Robert Downey Jr. holds up a silver Doctor Doom mask with &#x27;Doomsday is here&#x27; written on it."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0cfb/live/92794de0-fa5a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "An aerial view of terraced homes"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a390/live/6c3ede80-f977-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "A woman with a short bob haircut and a nose piercing speaks to the camera."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1785/live/3bb29d30-fa38-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "A man sitting upright on the floor wearing a white and blue gardening glove reaching towards the camera."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7aa4/live/649b4c20-f938-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Referee gestures wearing glasses whilst brandising a red card"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4935/live/5b241dd0-fa4f-11f1-857b-116d6e26972c.jpg",
+          "alt": "Two young women sit on a bus looking at a phone."
         }
       ],
       "featured": false,
       "slug": "d8b5ed1dc8420"
     },
     {
-      "title": "數千人等候ADHD及自閉症評估，漫長輪候時間「是一場悲劇」",
+      "title": "數千人輪候ADHD及自閉症評估，漫長等待「是一場悲劇」",
       "url": "https://www.bbc.co.uk/news/articles/ckvg6gyddx5vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T11:23:54.000Z",
-      "summary": "一名全科醫生警告，ADHD及自閉症評估輪候時間過長，令最有需要的人遲遲未能獲得診治。",
+      "summary": "一名全科醫生警告，ADHD及自閉症評估輪候時間過長，最有需要的人反而未能獲得診治。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -103,86 +155,34 @@
           "alt": "Mother Abbie McNeill has long, blonde hair and is wearing a dark green, V-neck jumper and a silver necklace. She is looking at her son Dalton, who is cuddled into her and has short, wavy, blond hair. Dalton is wearing a purple and green knitted jumper and has a dummy in his mouth."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9fed/live/3da46e40-f98c-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Robert Downey Jr. holds up a silver Doctor Doom mask with &#x27;Doomsday is here&#x27; written on it."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5284/live/47c01fc0-fa7f-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Donald Trump sitting behind his desk in the Oval Office with a red Trump-style cap sitting in the foreground with the word &#x27;Veto&#x27; written on it"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a390/live/6c3ede80-f977-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "A woman with a short bob haircut and a nose piercing speaks to the camera."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0cfb/live/92794de0-fa5a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "An aerial view of terraced homes"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7aa4/live/649b4c20-f938-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Referee gestures wearing glasses whilst brandising a red card"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1785/live/3bb29d30-fa38-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "A man sitting upright on the floor wearing a white and blue gardening glove reaching towards the camera."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0e41/live/8ede0e20-f93b-11f1-a177-cdd300155b36.png",
-          "alt": "A christmas event with Santa sat on a chair and some present sacks beside him."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4935/live/5b241dd0-fa4f-11f1-857b-116d6e26972c.jpg",
+          "alt": "Two young women sit on a bus looking at a phone."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/077e/live/4949a070-f983-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Two members of an army, in army clothing, walk down a wet street."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/da09/live/9f230880-fa35-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A mother donkey with her two babys."
         }
       ],
       "featured": true,
       "slug": "d7da42c0c6ea2"
     },
     {
-      "title": "為何透過NHS確診ADHD或自閉症如此困難？",
-      "url": "https://www.bbc.co.uk/news/videos/c3j4rwxr1zgyo?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-26T08:44:13.000Z",
-      "summary": "Lynne Balmain表示，等待ADHD評估不僅造成經濟壓力，也影響她的心理健康與整體福祉。",
-      "sourceName": "BBC 新聞（障礙）",
-      "sourceId": "bbc-disability",
-      "images": [
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/85a2/live/358e2e50-e972-11f1-99b6-a35a62fa4264.jpg",
-          "alt": "Splitscreen showing a head and shoulders shot of a blonde woman with glasses in the top half, and a woman wearing black looking through papers on a sofa in the bottom half."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5997/live/f23d6310-f8e3-11f1-8195-9b194497d3ab.png",
-          "alt": "A still from a New York subway train CCTV camera which shows Liang Jie Cai facing the camera with a green circle added to the image around his face and two suspects in front of him with the back of their heads facing the camera."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4112/live/7958fb70-f984-11f1-8ec8-a5714a53bc30.jpg",
-          "alt": "Harry Potter actors Alastair Stout, Dominic McLaughlin and Arabella Stanton at the Harry Potter and the Philosopher&#x27;s Stone premiere. They are posing together for press cameras"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2cb2/live/509b88a0-f97b-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Young man with short hair and a beard and headphones round his neck looking off camera and speaking to someone who is facing away from the camera to the right"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/06ae/live/6a7a1db0-f96f-11f1-a177-cdd300155b36.jpg",
-          "alt": "Split-screen shows reporter Aisha Sembhi in newsroom on the left, and Doomsday cast posing for photo on the right"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7f0c/live/58497fe0-f939-11f1-8195-9b194497d3ab.jpg",
-          "alt": "Left, the front of the BBC&#x27;s National Broadcasting House. Right, Noor Nanji outside it."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4189/live/2d84ed40-f942-11f1-a177-cdd300155b36.jpg",
-          "alt": "Correspondent Azadeh Moshiri reporting from West Bengal, crowd behind her"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a46e/live/04846050-f920-11f1-a177-cdd300155b36.jpg",
-          "alt": "Split image: (LEFT) Jake Kwon in a newsroom speaking to camera, (RIGHT) a smart phone showing white text on a black screen."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aefe/live/e87293d0-f8b8-11f1-a177-cdd300155b36.jpg",
-          "alt": "A composite image of Dan Johnson and Ukrainian prisoners wrapped in Ukrainian flags"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2350/live/0666f9b0-f875-11f1-a177-cdd300155b36.jpg",
-          "alt": "Split image: (L) Azadeh Moshiri, (R) rescuers wearing hard hats and breathing apparatus."
-        }
-      ],
-      "featured": false,
-      "slug": "d98cd1b703f00"
-    },
-    {
       "title": "英國、法國及德國推出全新游泳賽事",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "英國泳總與法國及德國合辦全新三國盃賽事，並稱是時候讓「精英游泳賽事作出革新」。",
+      "summary": "英國水上運動聯會與法國及德國合辦全新三國盃，表示是時候讓「精英游泳賽事作出革新」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -191,50 +191,50 @@
           "alt": "Adam Peaty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/165a/live/6166dd00-f9a4-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Newcastle United fan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2583/live/b1837340-fa47-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3e7e/live/6fe59c30-f973-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Stephan Shemilt"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f263/live/5cd500f0-fa35-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Scott McTominay was sent off for Napoli during their Coppa Italia defeat to Fiorentina"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4209/live/47e08310-f94d-11f1-a177-cdd300155b36.jpg",
-          "alt": "Elfyn Evans"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5c10/live/65638070-fa30-11f1-857b-116d6e26972c.jpg",
+          "alt": "Xabi Alonso"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ac1/live/b8682350-f992-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "St James&#x27; Park at night"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/721a/live/ec75b1f0-fa2b-11f1-857b-116d6e26972c.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cee0/live/90105550-f977-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Erling Haaland holds Champions League trophy above his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b43/live/9c97ccf0-fa39-11f1-857b-116d6e26972c.jpg",
+          "alt": "Matthias Jaissle"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/82cf/live/43b14990-f953-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Conor Haughey"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/58f4/live/0506f490-fa22-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "What&#x27;s gone wrong at Rotherham?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0798/live/f8604b40-f956-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Aerial shot of St James&#x27; Park Newcastle"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b6f/live/e158c8c0-fa17-11f1-857b-116d6e26972c.jpg",
+          "alt": "Adam Gawlas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/436b/live/10e72970-f954-11f1-a177-cdd300155b36.jpg",
-          "alt": "Newcastle United owners plan to build a new stadium"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9d/live/dc90ef30-fa11-11f1-857b-116d6e26972c.jpg",
+          "alt": "Salman Naseer"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4d5d/live/b99a58d0-f931-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/332e/live/26b2c2b0-fa16-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Sam Harris"
         }
       ],
       "featured": false,
       "slug": "d8d5cd2c4c792"
     },
     {
-      "title": "史丹福科學家發現ADHD及焦慮背後三種隱藏腦型",
+      "title": "史丹福科學家發現 ADHD 與焦慮症背後的三種隱藏腦部類型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童的腦部掃描，發現三種構成ADHD及焦慮基礎的獨特腦型，未必符合傳統診斷。這些潛藏的生物模式可在確診前出現，或有助提早偵測並提供更有效的個人化治療。",
+      "summary": "人工智能分析數千名兒童的腦部掃描後，發現 ADHD 與焦慮症背後存在三種截然不同的腦部類型，未必符合傳統診斷。這些隱藏的生物模式可在確診前出現，有望協助及早察覺並提供更有效的個人化治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -251,7 +251,7 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "摩根：遷往曼徹斯特激發獎牌佳績",
+      "title": "摩根：遷往曼徹斯特激勵他再度贏得獎牌",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-19T17:32:21.000Z",
       "summary": "什羅普郡泳手奧利·摩根表示，遷往曼徹斯特有助激勵他重拾贏取獎牌的狀態。",
@@ -263,50 +263,50 @@
           "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/165a/live/6166dd00-f9a4-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Newcastle United fan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2583/live/b1837340-fa47-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3e7e/live/6fe59c30-f973-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Stephan Shemilt"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f263/live/5cd500f0-fa35-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Scott McTominay was sent off for Napoli during their Coppa Italia defeat to Fiorentina"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4209/live/47e08310-f94d-11f1-a177-cdd300155b36.jpg",
-          "alt": "Elfyn Evans"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5c10/live/65638070-fa30-11f1-857b-116d6e26972c.jpg",
+          "alt": "Xabi Alonso"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ac1/live/b8682350-f992-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "St James&#x27; Park at night"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/721a/live/ec75b1f0-fa2b-11f1-857b-116d6e26972c.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cee0/live/90105550-f977-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Erling Haaland holds Champions League trophy above his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b43/live/9c97ccf0-fa39-11f1-857b-116d6e26972c.jpg",
+          "alt": "Matthias Jaissle"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/82cf/live/43b14990-f953-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Conor Haughey"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/58f4/live/0506f490-fa22-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "What&#x27;s gone wrong at Rotherham?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0798/live/f8604b40-f956-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Aerial shot of St James&#x27; Park Newcastle"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b6f/live/e158c8c0-fa17-11f1-857b-116d6e26972c.jpg",
+          "alt": "Adam Gawlas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/436b/live/10e72970-f954-11f1-a177-cdd300155b36.jpg",
-          "alt": "Newcastle United owners plan to build a new stadium"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9d/live/dc90ef30-fa11-11f1-857b-116d6e26972c.jpg",
+          "alt": "Salman Naseer"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4d5d/live/b99a58d0-f931-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/332e/live/26b2c2b0-fa16-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Sam Harris"
         }
       ],
       "featured": false,
       "slug": "d651d0ecad141"
     },
     {
-      "title": "拉姆齊-皮蒂領銜ISL復辦，賽會警惕過度擴張",
+      "title": "拉姆齊—皮蒂領銜復辦的 ISL 賽事，主辦方警惕勿過度擴張",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ck1wvzryg015o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-17T17:17:18.000Z",
-      "summary": "亞當·拉姆齊-皮蒂將領銜國際游泳聯賽復辦後的全明星賽。主辦方汲取過往財務問題的教訓，承諾不再「過度擴張」。",
+      "summary": "亞當·拉姆齊—皮蒂將領銜國際游泳聯盟復辦的全明星賽。主辦方承諾汲取過往財務問題的教訓，不會「過度擴張」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -315,50 +315,50 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/165a/live/6166dd00-f9a4-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Newcastle United fan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2583/live/b1837340-fa47-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3e7e/live/6fe59c30-f973-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Stephan Shemilt"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f263/live/5cd500f0-fa35-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Scott McTominay was sent off for Napoli during their Coppa Italia defeat to Fiorentina"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4209/live/47e08310-f94d-11f1-a177-cdd300155b36.jpg",
-          "alt": "Elfyn Evans"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5c10/live/65638070-fa30-11f1-857b-116d6e26972c.jpg",
+          "alt": "Xabi Alonso"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ac1/live/b8682350-f992-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "St James&#x27; Park at night"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/721a/live/ec75b1f0-fa2b-11f1-857b-116d6e26972c.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cee0/live/90105550-f977-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Erling Haaland holds Champions League trophy above his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b43/live/9c97ccf0-fa39-11f1-857b-116d6e26972c.jpg",
+          "alt": "Matthias Jaissle"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/82cf/live/43b14990-f953-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Conor Haughey"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/58f4/live/0506f490-fa22-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "What&#x27;s gone wrong at Rotherham?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0798/live/f8604b40-f956-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Aerial shot of St James&#x27; Park Newcastle"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b6f/live/e158c8c0-fa17-11f1-857b-116d6e26972c.jpg",
+          "alt": "Adam Gawlas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/436b/live/10e72970-f954-11f1-a177-cdd300155b36.jpg",
-          "alt": "Newcastle United owners plan to build a new stadium"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9d/live/dc90ef30-fa11-11f1-857b-116d6e26972c.jpg",
+          "alt": "Salman Naseer"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4d5d/live/b99a58d0-f931-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/332e/live/26b2c2b0-fa16-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Sam Harris"
         }
       ],
       "featured": false,
       "slug": "d05b0114382b1"
     },
     {
-      "title": "南非泳壇主管：史密斯轉投荷蘭令人惋惜",
+      "title": "南非泳協主管：史密斯轉投荷蘭令人難過",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmy86x3y5dd8o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-12T11:40:04.000Z",
-      "summary": "南非游泳聯會主席表示，塔蒂亞娜·史密斯決定改為代表荷蘭出賽，對南非而言令人惋惜。",
+      "summary": "南非游泳聯合會主管表示，塔季揚娜·史密斯決定改為代表荷蘭出賽，對南非而言令人「難過」。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -367,50 +367,50 @@
           "alt": "Tatjana Smith poses on the podium after winning women’s 100m breaststroke gold at the Paris 2024 Olympic Games"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/165a/live/6166dd00-f9a4-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Newcastle United fan"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2583/live/b1837340-fa47-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3e7e/live/6fe59c30-f973-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Stephan Shemilt"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f263/live/5cd500f0-fa35-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Scott McTominay was sent off for Napoli during their Coppa Italia defeat to Fiorentina"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4209/live/47e08310-f94d-11f1-a177-cdd300155b36.jpg",
-          "alt": "Elfyn Evans"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5c10/live/65638070-fa30-11f1-857b-116d6e26972c.jpg",
+          "alt": "Xabi Alonso"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9ac1/live/b8682350-f992-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "St James&#x27; Park at night"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/721a/live/ec75b1f0-fa2b-11f1-857b-116d6e26972c.jpg",
+          "alt": "Asa Tribe"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cee0/live/90105550-f977-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Erling Haaland holds Champions League trophy above his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b43/live/9c97ccf0-fa39-11f1-857b-116d6e26972c.jpg",
+          "alt": "Matthias Jaissle"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/82cf/live/43b14990-f953-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Conor Haughey"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/58f4/live/0506f490-fa22-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "What&#x27;s gone wrong at Rotherham?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0798/live/f8604b40-f956-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Aerial shot of St James&#x27; Park Newcastle"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0b6f/live/e158c8c0-fa17-11f1-857b-116d6e26972c.jpg",
+          "alt": "Adam Gawlas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/436b/live/10e72970-f954-11f1-a177-cdd300155b36.jpg",
-          "alt": "Newcastle United owners plan to build a new stadium"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9d/live/dc90ef30-fa11-11f1-857b-116d6e26972c.jpg",
+          "alt": "Salman Naseer"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4d5d/live/b99a58d0-f931-11f1-a11e-7d1d67700488.jpg",
-          "alt": "Enzo Maresca"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/332e/live/26b2c2b0-fa16-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Sam Harris"
         }
       ],
       "featured": false,
       "slug": "d23accacd989f"
     },
     {
-      "title": "190萬人研究發現ADHD與腸道問題有驚人關聯",
+      "title": "190 萬人研究發現 ADHD 與腸道問題存在驚人關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題比率顯著較高有關。ADHD患者便秘的機率接近兩倍，患腸易激綜合症的機率高58%，遺糞症機率則超過四倍。",
+      "summary": "研究人員分析逾190萬人的數據後發現，ADHD 與消化問題比例顯著較高有關。ADHD 患者出現便秘的機率接近兩倍，患腸易激綜合症機率高58%，遺糞症機率則高出四倍以上。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -427,10 +427,10 @@
       "slug": "d210a90bf98f9"
     },
     {
-      "title": "ADHD 特徵對成長過程中健康的潛在影響",
+      "title": "童年有 ADHD 特徵的隱藏健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，童年出現 ADHD 跡象的影響可能遠超學業和行為。研究人員追蹤近 11,000 人由童年至中年，發現 10 歲時 ADHD 特徵明顯者，到了中年更可能出現多種身體健康問題及與健康相關的殘障。",
+      "summary": "一項歷時數十年的大型研究顯示，兒童期出現 ADHD 徵狀的影響可能遠超學業與行為問題。研究追蹤近1.1萬人由童年至中年，發現10歲時 ADHD 特徵明顯者，較可能在中年出現多種身體健康問題及健康相關殘障。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -450,7 +450,7 @@
       "title": "研究發現 ADHD 的優勢與更佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示 ADHD 較光明的一面：懂得認識並發揮自身優勢的成年人更快樂、健康，壓力也較少。ADHD 患者更傾向把創意、幽默和高度專注視為個人優勢。整體而言，運用這些優勢與更佳生活質素及較少心理健康問題有關。",
+      "summary": "研究揭示 ADHD 較光明的一面：能夠認識並運用自身優勢的成年人更快樂、健康，壓力也較少。ADHD 患者更常把創意、幽默感和高度專注視為個人優勢。整體而言，運用這些優勢與更高的生活質素及較少心理健康問題有關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -467,10 +467,10 @@
       "slug": "da31dfb8131ce"
     },
     {
-      "title": "多個機構警告：各國未能預防針對兒童的暴力",
+      "title": "各國未能防止兒童遭受暴力，機構警告",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球一半兒童，即每年約 10 億名兒童，遭受身體、性或心理暴力，並因此受傷、致殘甚至死亡，原因是有關國家未能落實既定保護策略。這是世衛組織、聯合國兒童基金會及聯合國機構今日發表的新報告所述。",
+      "summary": "世界衛生組織（WHO）、UNICEF及聯合國今日發布報告指出，全球每年約有10億名兒童，即每兩名兒童中就有一人，遭受身體、性或心理暴力，導致受傷、殘疾甚至死亡；原因是各國未能落實既定的兒童保護策略。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -519,10 +519,10 @@
       "slug": "dd9e0c110c9dc"
     },
     {
-      "title": "為面臨疾病死亡風險的 1,100 萬名兒童帶來希望",
+      "title": "為1100萬名面臨疾病死亡威脅的兒童帶來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會有力支持兒童及青少年健康的新策略方向。策略匯集減少兒童死亡和長期殘障的關鍵措施，亦旨在降低每年 140 萬名青少年死亡的人數。去年，兒童及青少年的死亡人數是……的兩倍。",
+      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向。該策略整合了減少兒童死亡及長期殘疾的關鍵要素，並旨在減少每年140萬名青少年死亡。去年，兒童及青少年死亡人數是……的兩倍。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
