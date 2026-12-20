@@ -1,12 +1,64 @@
 {
-  "updatedAt": "2026-12-19T05:56:47.681Z",
+  "updatedAt": "2026-12-20T05:55:56.440Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "游泳教練性侵案未被納入大型保障審查",
+      "title": "游泳如何設法在奧運以外吸引目光",
+      "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-19T06:26:40.000Z",
+      "summary": "BBC體育探討兩項賽事如何協助游泳運動走出奧運這座「高山」。",
+      "sourceName": "BBC 運動（游泳）",
+      "sourceId": "bbc-swimming",
+      "images": [
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/3033/live/f1b2ce50-f93b-11f1-a6e4-e9bb739c70df.jpg",
+          "alt": "An underwater shot of four male swimmers, including England&#x27;s James Guy, racing at the Commonwealth Games in 2026"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/1008/cpsprodpb/5a77/live/91aa2a90-e8e1-11f1-a3b9-79c60ec9ab33.jpg",
+          "alt": "Adam Peaty"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/beb5/live/2f9cb0b0-d1e5-11f1-8e07-c79267b33d55.jpg",
+          "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/777e/live/c76ca6f0-fc17-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Erling Haaland celebrates as, inset, Dion Dublin, Joe Hart and Mark Chapman laugh in the MOTD studio"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1f23/live/ae375390-fc0a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Dominic Calvert-Lewin celebrates scoring for Leeds United against Fulham"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f66a/live/c609b5b0-fad1-11f1-857b-116d6e26972c.jpg",
+          "alt": "Arsenal fan MK, Man Utd fan Beth Tucker"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4be6/live/f1e33080-fbd5-11f1-857b-116d6e26972c.jpg",
+          "alt": "Jason Mohammad and Marc Webber laughing"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5fd1/live/bc0556d0-fbcd-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Ellen White smiles at an inset of a Christmas meal with pigs in blankets"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1642/live/96ef2b00-fbcd-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Emilio Gay on Joe Root"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8408/live/a28ce010-fa38-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "James Hill"
+        }
+      ],
+      "featured": true,
+      "slug": "dfeecda4ae484"
+    },
+    {
+      "title": "游泳教練性罪行個案未獲大型保障審查涵蓋",
       "url": "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T06:14:58.000Z",
-      "summary": "英格蘭游泳協會擴大審查範圍，因漏報案件包括一名與兩名未成年少女發生性關係的教練。",
+      "summary": "英格蘭游泳協會擴大審查範圍，因為漏掉的個案包括一名曾與兩名少女發生性關係的教練。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -39,26 +91,26 @@
           "alt": "Woman at the edge of a swimming pool - stock photo"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9d1d/live/99b9dc70-fb0c-11f1-857b-116d6e26972c.jpg",
-          "alt": "King Charles wearing a blue suit and tie sat on a red chair."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/db37/live/ab5f81a0-fbed-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Naga Munchetty on the Breakfast sofa with a Christmas tree behind her"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f615/live/96fd0230-fb13-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A black laptop screen with rows of green writing. A person is typing on the keypad."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/53a3/live/0dcfb010-fba0-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Alex Millington-Cotes in a striped shirt and patterned fleece"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed1a/live/e11dbae0-fb30-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Sir Ranulph Fiennes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60e9/live/644ef880-fbb7-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A courtroom sketch of Luigi Mangione with hands clasped and head down"
         }
       ],
-      "featured": true,
+      "featured": false,
       "slug": "d29b3a45d9819"
     },
     {
-      "title": "「特殊教育需要支援應按兒童需要，而非預算決定」",
+      "title": "「特殊教育需要支援應按兒童需要而非預算決定」",
       "url": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T00:00:08.000Z",
-      "summary": "教育管理局表示，近年用於特殊教育需要支援的開支大幅增加。",
+      "summary": "教育當局表示，近年用於特殊教育需要支援的款項大幅增加。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -83,34 +135,34 @@
           "alt": "A classroom with four red cups on a table, each filled with colouring pencils."
         },
         {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/db37/live/ab5f81a0-fbed-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Naga Munchetty on the Breakfast sofa with a Christmas tree behind her"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/53a3/live/0dcfb010-fba0-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Alex Millington-Cotes in a striped shirt and patterned fleece"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60e9/live/644ef880-fbb7-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A courtroom sketch of Luigi Mangione with hands clasped and head down"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d9b8/live/01648180-fb77-11f1-857b-116d6e26972c.jpg",
+          "alt": "A woman in the street, wearing a black coat and grey scarf, smiling. She has black hair. A person off camera is holding a mic to her mouth"
+        },
+        {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9d1d/live/99b9dc70-fb0c-11f1-857b-116d6e26972c.jpg",
           "alt": "King Charles wearing a blue suit and tie sat on a red chair."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f615/live/96fd0230-fb13-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A black laptop screen with rows of green writing. A person is typing on the keypad."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed1a/live/e11dbae0-fb30-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Sir Ranulph Fiennes"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed1f/live/5a4961b0-fab1-11f1-857b-116d6e26972c.jpg",
-          "alt": "A car revving its engine and generating a lot of exhaust smoke. Its brake lights are visible through the fumes."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6121/live/0e53a2d0-fb00-11f1-857b-116d6e26972c.jpg",
-          "alt": "Paul Rudd wearing a navy suit and pink shirt."
         }
       ],
       "featured": false,
       "slug": "d2deceb8a9cb2"
     },
     {
-      "title": "全民參與：殘疾新聞與心理健康",
+      "title": "Access All：殘疾新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "深入探討當前所有與殘疾相關的政治議題。",
+      "summary": "並深入探討當前所有與殘疾有關的政治議題。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -127,10 +179,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "「有人說我不配領取個人獨立津貼」——殘疾權益人士憂慮福利改革爭議",
+      "title": "「有人說我不配領取PIP」——殘疾倡議者擔憂福利改革辯論",
       "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-29T14:57:13.000Z",
-      "summary": "Cerys Davage表示，公眾對領取個人獨立津貼人士的態度愈來愈敵視。",
+      "summary": "Cerys Davage表示，公眾對領取個人獨立津貼（PIP）人士的態度日趨敵視。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -159,30 +211,30 @@
           "alt": "A teenager smiles at the camera, she is driving a boat and is wearing a coat with an illuminous hood."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9d1d/live/99b9dc70-fb0c-11f1-857b-116d6e26972c.jpg",
-          "alt": "King Charles wearing a blue suit and tie sat on a red chair."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/db37/live/ab5f81a0-fbed-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Naga Munchetty on the Breakfast sofa with a Christmas tree behind her"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f615/live/96fd0230-fb13-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A black laptop screen with rows of green writing. A person is typing on the keypad."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/53a3/live/0dcfb010-fba0-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Alex Millington-Cotes in a striped shirt and patterned fleece"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed1a/live/e11dbae0-fb30-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Sir Ranulph Fiennes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60e9/live/644ef880-fbb7-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A courtroom sketch of Luigi Mangione with hands clasped and head down"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed1f/live/5a4961b0-fab1-11f1-857b-116d6e26972c.jpg",
-          "alt": "A car revving its engine and generating a lot of exhaust smoke. Its brake lights are visible through the fumes."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d9b8/live/01648180-fb77-11f1-857b-116d6e26972c.jpg",
+          "alt": "A woman in the street, wearing a black coat and grey scarf, smiling. She has black hair. A person off camera is holding a mic to her mouth"
         }
       ],
       "featured": false,
       "slug": "d8b5ed1dc8420"
     },
     {
-      "title": "數千人輪候注意力不足及自閉症評估，漫長等待「是一場悲劇」",
+      "title": "長時間輪候「是一場悲劇」　數千人尋求ADHD及自閉症評估",
       "url": "https://www.bbc.co.uk/news/articles/ckvg6gyddx5vo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-26T11:23:54.000Z",
-      "summary": "一名全科醫生警告，注意力不足及自閉症評估輪候時間過長，最有需要的人反而未能獲得診治。",
+      "summary": "一名全科醫生警告，ADHD及自閉症評估輪候時間過長，意味最需要協助的人反而未能獲得診治。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -207,34 +259,34 @@
           "alt": "Mother Abbie McNeill has long, blonde hair and is wearing a dark green, V-neck jumper and a silver necklace. She is looking at her son Dalton, who is cuddled into her and has short, wavy, blond hair. Dalton is wearing a purple and green knitted jumper and has a dummy in his mouth."
         },
         {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/db37/live/ab5f81a0-fbed-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Naga Munchetty on the Breakfast sofa with a Christmas tree behind her"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/53a3/live/0dcfb010-fba0-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Alex Millington-Cotes in a striped shirt and patterned fleece"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/60e9/live/644ef880-fbb7-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A courtroom sketch of Luigi Mangione with hands clasped and head down"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d9b8/live/01648180-fb77-11f1-857b-116d6e26972c.jpg",
+          "alt": "A woman in the street, wearing a black coat and grey scarf, smiling. She has black hair. A person off camera is holding a mic to her mouth"
+        },
+        {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9d1d/live/99b9dc70-fb0c-11f1-857b-116d6e26972c.jpg",
           "alt": "King Charles wearing a blue suit and tie sat on a red chair."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f615/live/96fd0230-fb13-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A black laptop screen with rows of green writing. A person is typing on the keypad."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed1a/live/e11dbae0-fb30-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Sir Ranulph Fiennes"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ed1f/live/5a4961b0-fab1-11f1-857b-116d6e26972c.jpg",
-          "alt": "A car revving its engine and generating a lot of exhaust smoke. Its brake lights are visible through the fumes."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6121/live/0e53a2d0-fb00-11f1-857b-116d6e26972c.jpg",
-          "alt": "Paul Rudd wearing a navy suit and pink shirt."
         }
       ],
       "featured": false,
       "slug": "d7da42c0c6ea2"
     },
     {
-      "title": "英國、法國及德國推出全新游泳賽事",
+      "title": "英國、法國和德國推出全新游泳賽事",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "英國泳協與法國及德國合辦全新「三國盃」，並表示是時候讓「精英游泳賽事作出革新」。",
+      "summary": "英國泳聯與法國及德國合辦新的三國盃賽事，表示精英游泳競賽是時候「變革」了。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -243,50 +295,50 @@
           "alt": "Adam Peaty"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/54c5/live/35e551c0-fb07-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Sonny Baker on becoming most expensive England player in IPL history"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/777e/live/c76ca6f0-fc17-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Erling Haaland celebrates as, inset, Dion Dublin, Joe Hart and Mark Chapman laugh in the MOTD studio"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/15a1/live/8fec8b70-fafd-11f1-857b-116d6e26972c.jpg",
-          "alt": "Thomas Frank with notes"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/40a2/live/d03c3880-fadd-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Pochettino"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7842/live/846c0a30-fb04-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Asa Tribe"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/df0f/live/c285dfc0-fac9-11f1-857b-116d6e26972c.jpg",
-          "alt": "Tenerife pay tribute to Jesus De Miguel after cup win"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2469/live/e4451fc0-fac6-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "LeBron James"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1f23/live/ae375390-fc0a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Dominic Calvert-Lewin celebrates scoring for Leeds United against Fulham"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f66a/live/c609b5b0-fad1-11f1-857b-116d6e26972c.jpg",
           "alt": "Arsenal fan MK, Man Utd fan Beth Tucker"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef50/live/ecedd1c0-f973-11f1-857b-116d6e26972c.jpg",
-          "alt": "Liverpool&#x27;s Ronald Araujo looking pensive and, inset, being sent off for Barcelona"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4be6/live/f1e33080-fbd5-11f1-857b-116d6e26972c.jpg",
+          "alt": "Jason Mohammad and Marc Webber laughing"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d5a2/live/8a749460-fafa-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Rangers manager Derek McInnes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5fd1/live/bc0556d0-fbcd-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Ellen White smiles at an inset of a Christmas meal with pigs in blankets"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1642/live/96ef2b00-fbcd-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Emilio Gay on Joe Root"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8408/live/a28ce010-fa38-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "James Hill"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3af4/live/398f8100-fa36-11f1-857b-116d6e26972c.jpg",
+          "alt": "Ronald Araujo smiling as he see&#x27;s a banner from a young fan"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/28d3/live/5b7ace40-fadc-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Mental health awareness cards being handed out at Tottenham Hotspur"
         }
       ],
       "featured": false,
       "slug": "d8d5cd2c4c792"
     },
     {
-      "title": "史丹福科學家發現ADHD及焦慮症背後的三種隱藏腦型",
+      "title": "史丹福科學家發現ADHD與焦慮背後的3種隱藏腦型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童的腦部掃描，發現ADHD及焦慮症背後有三種截然不同的腦型，未必符合傳統診斷。這些隱藏的生物模式可在確診前出現，有望協助及早發現並提供更有效的個人化治療。",
+      "summary": "AI分析數千名兒童的腦部掃描後，發現ADHD及焦慮背後有三種截然不同的腦型，未必完全符合傳統診斷。這些隱藏的生物模式可在確診前出現，有望及早偵測並提供更有效的個人化治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -303,10 +355,10 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "轉投曼徹斯特激發摩根重拾獎牌狀態",
+      "title": "搬往曼徹斯特激勵摩根再奪獎牌",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-19T17:32:21.000Z",
-      "summary": "什羅普郡泳手奧利·摩根表示，轉到曼徹斯特訓練有助激勵他重拾贏取獎牌的狀態。",
+      "summary": "什羅普郡泳手奧利·摩根表示，搬往曼徹斯特有助激勵他重拾贏取獎牌的狀態。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -315,102 +367,50 @@
           "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/54c5/live/35e551c0-fb07-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Sonny Baker on becoming most expensive England player in IPL history"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/777e/live/c76ca6f0-fc17-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Erling Haaland celebrates as, inset, Dion Dublin, Joe Hart and Mark Chapman laugh in the MOTD studio"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/15a1/live/8fec8b70-fafd-11f1-857b-116d6e26972c.jpg",
-          "alt": "Thomas Frank with notes"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/40a2/live/d03c3880-fadd-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Pochettino"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7842/live/846c0a30-fb04-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Asa Tribe"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/df0f/live/c285dfc0-fac9-11f1-857b-116d6e26972c.jpg",
-          "alt": "Tenerife pay tribute to Jesus De Miguel after cup win"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2469/live/e4451fc0-fac6-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "LeBron James"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1f23/live/ae375390-fc0a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Dominic Calvert-Lewin celebrates scoring for Leeds United against Fulham"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f66a/live/c609b5b0-fad1-11f1-857b-116d6e26972c.jpg",
           "alt": "Arsenal fan MK, Man Utd fan Beth Tucker"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef50/live/ecedd1c0-f973-11f1-857b-116d6e26972c.jpg",
-          "alt": "Liverpool&#x27;s Ronald Araujo looking pensive and, inset, being sent off for Barcelona"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4be6/live/f1e33080-fbd5-11f1-857b-116d6e26972c.jpg",
+          "alt": "Jason Mohammad and Marc Webber laughing"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d5a2/live/8a749460-fafa-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Rangers manager Derek McInnes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5fd1/live/bc0556d0-fbcd-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Ellen White smiles at an inset of a Christmas meal with pigs in blankets"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1642/live/96ef2b00-fbcd-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Emilio Gay on Joe Root"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8408/live/a28ce010-fa38-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "James Hill"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3af4/live/398f8100-fa36-11f1-857b-116d6e26972c.jpg",
+          "alt": "Ronald Araujo smiling as he see&#x27;s a banner from a young fan"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/28d3/live/5b7ace40-fadc-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Mental health awareness cards being handed out at Tottenham Hotspur"
         }
       ],
       "featured": false,
       "slug": "d651d0ecad141"
     },
     {
-      "title": "拉姆齊－皮蒂領銜復辦ISL全明星賽",
-      "url": "https://www.bbc.co.uk/sport/swimming/articles/ck1wvzryg015o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-17T17:17:18.000Z",
-      "summary": "亞當·拉姆齊－皮蒂將領銜國際游泳聯盟復辦的全明星賽。主辦方承諾汲取過往財務問題的教訓，不會「過度擴張」。",
-      "sourceName": "BBC 運動（游泳）",
-      "sourceId": "bbc-swimming",
-      "images": [
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/beb5/live/2f9cb0b0-d1e5-11f1-8e07-c79267b33d55.jpg",
-          "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/54c5/live/35e551c0-fb07-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Sonny Baker on becoming most expensive England player in IPL history"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/15a1/live/8fec8b70-fafd-11f1-857b-116d6e26972c.jpg",
-          "alt": "Thomas Frank with notes"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/40a2/live/d03c3880-fadd-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Pochettino"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7842/live/846c0a30-fb04-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Asa Tribe"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/df0f/live/c285dfc0-fac9-11f1-857b-116d6e26972c.jpg",
-          "alt": "Tenerife pay tribute to Jesus De Miguel after cup win"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2469/live/e4451fc0-fac6-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "LeBron James"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f66a/live/c609b5b0-fad1-11f1-857b-116d6e26972c.jpg",
-          "alt": "Arsenal fan MK, Man Utd fan Beth Tucker"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ef50/live/ecedd1c0-f973-11f1-857b-116d6e26972c.jpg",
-          "alt": "Liverpool&#x27;s Ronald Araujo looking pensive and, inset, being sent off for Barcelona"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d5a2/live/8a749460-fafa-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Rangers manager Derek McInnes"
-        }
-      ],
-      "featured": false,
-      "slug": "d05b0114382b1"
-    },
-    {
-      "title": "190萬人研究揭示ADHD與腸道問題的顯著關聯",
+      "title": "研究190萬人發現ADHD與腸道問題有驚人關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題明顯較高有關。ADHD患者出現便秘的機會率接近兩倍，患腸易激綜合症的機會率高58%，出現遺糞症的機會率則超過四倍。",
+      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題大幅增加有關。ADHD患者出現便秘的機會率接近兩倍，患腸易激綜合症的機會率高58%，出現遺糞症的機會率更超過四倍。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -430,7 +430,7 @@
       "title": "ADHD 特徵成長過程中潛藏的健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，童年出現 ADHD 跡象的影響可能遠超學業和行為。研究人員追蹤近 1.1 萬人由童年至中年，發現 10 歲時 ADHD 特徵明顯者，到了中年更可能出現多种身體健康問題及與健康相關的殘障。",
+      "summary": "一項歷時數十年的大型研究顯示，童年出現 ADHD 跡象的影響可能遠超學業及行為範疇。研究追蹤近 1.1 萬人由童年至中年，發現 10 歲時 ADHD 特徵明顯者，較可能出現多種身體健康問題及健康相關殘疾。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -450,7 +450,7 @@
       "title": "研究發現 ADHD 的優勢與較佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示 ADHD 較光明的一面：能辨識並發揮自身優勢的成年人，感覺更快樂、健康，壓力也較少。ADHD 患者更常把創意、幽默和高度專注視為個人優勢。整體而言，運用這些優勢與較佳生活質素及較少心理健康問題有關。",
+      "summary": "新研究揭示 ADHD 較光明的一面：懂得辨識並運用自身優勢的成年人更快樂、健康，壓力也較少。ADHD 患者較常把創造力、幽默感和高度專注視為個人優勢，而運用這些優勢與更佳生活質素及較少心理健康問題有關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -467,10 +467,10 @@
       "slug": "da31dfb8131ce"
     },
     {
-      "title": "多個機構警告：各國未能預防針對兒童的暴力",
+      "title": "各國未能預防針對兒童的暴力，多個機構警告",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球每年約有 10 億名兒童，即一半兒童，遭受身體、性或心理暴力，導致受傷、殘障甚至死亡，原因包括各國未能落實既定保護策略。世界衛生組織、聯合國兒童基金會等聯合國機構今日發表的新報告指出。",
+      "summary": "全球一半兒童，即每年約 10 億名兒童，遭受身體、性或心理暴力，因而受傷、殘疾甚至死亡，原因包括各國未能落實既定保護策略。世界衛生組織、聯合國兒童基金會及聯合國相關機構今日發表的新報告指出。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -519,10 +519,10 @@
       "slug": "dd9e0c110c9dc"
     },
     {
-      "title": "為 1100 萬名面臨疾病死亡的兒童帶來希望",
+      "title": "為 1,100 萬名面對致命疾病的兒童帶來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會已大力支持兒童及青少年健康的新策略方向。該策略匯聚減少兒童死亡和長期殘障的關鍵措施，亦旨在降低每年 140 萬名青少年的死亡人數。去年，兒童及青少年死亡人數是……的兩倍。",
+      "summary": "世界衛生大會正式支持兒童及青少年健康的新策略方向，匯集減少兒童死亡和長期殘疾的關鍵措施，並旨在降低每年 140 萬名青少年死亡人數。去年，兒童及青少年死亡人數是相關數字的兩倍。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
