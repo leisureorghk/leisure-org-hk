@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-21T06:56:38.900Z",
-  "count": 74,
+  "builtAt": "2026-12-21T10:06:30.703Z",
+  "count": 75,
   "items": [
     {
       "type": "page",
@@ -209,6 +209,15 @@
       "title": "2026-09 家長月報：SEN 游泳重點",
       "description": "整理 2026-09 教練專欄與 SEN／游泳公開資訊，幫助香港家長掌握水中學習重點。",
       "keywords": "SEN游泳, 家長資源, 特殊需要游泳"
+    },
+    {
+      "type": "weekly",
+      "path": "blog-weekly-2026-W52.html",
+      "url": "https://www.leisure.org.hk/blog-weekly-2026-W52.html",
+      "title": "SEN學童游泳課堂安全：家長選教練與泳池的6項檢查",
+      "description": "SEN學童游泳課堂需要清晰的安全制度與個別化支援。本文整理家長選擇游泳教練、泳池及課堂時可留意的六項重點，涵蓋身體接觸、溝通、轉堂及緊急應變。",
+      "keywords": "SEN游水, 自閉症游泳, ADHD游泳課, SEN游泳教練, 兒童游泳安全, 香港SEN游泳, SEN游泳, 香港特殊教育游泳",
+      "publishedAt": "2026-12-21T10:06:30.632Z"
     },
     {
       "type": "weekly",
