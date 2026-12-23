@@ -1,9 +1,165 @@
 {
-  "updatedAt": "2026-12-22T07:20:20.971Z",
+  "updatedAt": "2026-12-23T06:55:01.009Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "游泳項目如何吸引奧運以外的關注",
+      "title": "為何女性成年後才發現自己患有ADHD？",
+      "url": "https://www.bbc.co.uk/news/videos/cmrrrl188n74o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T11:35:30.000Z",
+      "summary": "克洛伊·勞倫斯在20歲出頭時確診ADHD，但直至後來確診自閉症，她才終於能理解自己一直以來的行為。",
+      "sourceName": "BBC 新聞（障礙）",
+      "sourceId": "bbc-disability",
+      "images": [
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/52da/live/40e613f0-fd2a-11f1-857b-116d6e26972c.jpg",
+          "alt": "Blonde woman wth black top looking at camera"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
+          "alt": "Upper part of the Starship being caught."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Split screen image. On the left, Paul Adams. On the right, an aerial view of a Ukraine missile hitting a Russian military target."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/833b/live/77b25790-fd7a-11f1-bba7-8df62552dfa9.jpg",
+          "alt": "A doctor wearing yellow PPE and green latex gloves. A nurse in green is helping her put it on."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/476c/live/bb987400-fd69-11f1-857b-116d6e26972c.jpg",
+          "alt": "Andrew Mountbatten-Windsor, a man with short grey hair in a dark suit"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/92af/live/f0b88850-fd37-11f1-bbf3-2f61110603a9.jpg",
+          "alt": "Singer Frankie Valli on the Hollywood Walk of Fame posing for pictures from paparazzi. He is wearing a blue t-shirt underneath a black blazer and sunglasses and has his arms outstretched while facing the camera"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A drone on the ground at night with a package attached to its underside"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Split-screen showing correspondent Hugo Bachega on the streets on the left, and supporters holding flags on the right"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9d44/live/6839c040-fc04-11f1-857b-116d6e26972c.jpg",
+          "alt": "Split-screen showing BBC correspondent Wyre Davies on the ground on the left, and protesters holding Israeli flag close to bonfire on the right."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/061b/live/624ef290-fae2-11f1-857b-116d6e26972c.jpg",
+          "alt": "Left, Helena Wilkinson. Right, the King and Andy Burnham talk."
+        }
+      ],
+      "featured": true,
+      "slug": "d229a31a7dd1c"
+    },
+    {
+      "title": "「我以前很懼怕聖誕節」——運動員面對節日挑戰的經歷",
+      "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-22T06:31:41.000Z",
+      "summary": "前英國代表隊泳手安珀·基根向BBC體育表示，聖誕期間對運動員而言可能十分艱難，她此前亦曾受飲食失調困擾。",
+      "sourceName": "BBC 運動（游泳）",
+      "sourceId": "bbc-swimming",
+      "images": [
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/4a42/live/f0b5cfd0-f7be-11f1-9602-df1e2a6c7f07.jpg",
+          "alt": "Amber Keegan, wearing a yellow swim cap and goggles, competes in the Open Water Women&#x27;s 5km Final on day three of the Fukuoka 2023 World Aquatics Championships"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/53d6/live/1e37d1a0-f95f-11f1-9ec6-e95abe20823b.jpg",
+          "alt": "Amber Keegan sat on a stage wearing a microphone. She is wearing a black dress with a pearl necklace around her neck."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/35c9/live/f7eb6fc0-fe40-11f1-857b-116d6e26972c.jpg",
+          "alt": "Which striker will Manchester United target in January?"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f8c/live/d006bda0-fe1f-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Jude Bellingham"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27e4/live/3017e870-fe09-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jude Bellingham"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/16dd/live/5fc66fe0-fe38-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Harvey Barnes has clocked a speed over 36km/h"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/151a/live/fe0380c0-fe2a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Commentator John Murray wearing a Mexican wrestling mask"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/de8f/live/c6d0db60-fdf4-11f1-857b-116d6e26972c.jpg",
+          "alt": "Lionel Messi celebrates goal with Carlos Tevez"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d687/live/ef3f4740-faf1-11f1-857b-116d6e26972c.jpg",
+          "alt": "James Hill (inset) and Marcus Tavernier"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/405c/live/c7c46a80-fdf1-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jake Fraser-McGurk"
+        }
+      ],
+      "featured": false,
+      "slug": "df9485b39a05f"
+    },
+    {
+      "title": "少年漢密爾頓在都柏林刷新愛爾蘭紀錄",
+      "url": "https://www.bbc.co.uk/sport/swimming/articles/cm9qqgx74711o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-20T21:30:29.000Z",
+      "summary": "北愛爾蘭少年馬修·漢密爾頓在愛爾蘭冬季錦標賽贏得男子及公開組100米蝶泳冠軍，並打破全國紀錄。",
+      "sourceName": "BBC 運動（游泳）",
+      "sourceId": "bbc-swimming",
+      "images": [
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/6047/live/23262670-fcbc-11f1-95bb-413e7878ef9a.jpg",
+          "alt": "Matthew Hamilton"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/35c9/live/f7eb6fc0-fe40-11f1-857b-116d6e26972c.jpg",
+          "alt": "Which striker will Manchester United target in January?"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f8c/live/d006bda0-fe1f-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Jude Bellingham"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27e4/live/3017e870-fe09-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jude Bellingham"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/16dd/live/5fc66fe0-fe38-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Harvey Barnes has clocked a speed over 36km/h"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/151a/live/fe0380c0-fe2a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Commentator John Murray wearing a Mexican wrestling mask"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/de8f/live/c6d0db60-fdf4-11f1-857b-116d6e26972c.jpg",
+          "alt": "Lionel Messi celebrates goal with Carlos Tevez"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d687/live/ef3f4740-faf1-11f1-857b-116d6e26972c.jpg",
+          "alt": "James Hill (inset) and Marcus Tavernier"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/405c/live/c7c46a80-fdf1-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jake Fraser-McGurk"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pvklrt.jpg",
+          "alt": "Chelsea fan Savage Dan"
+        }
+      ],
+      "featured": false,
+      "slug": "d4f6d821fc221"
+    },
+    {
+      "title": "游泳運動如何在奧運以外吸引目光",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T06:26:40.000Z",
       "summary": "BBC體育探討兩項賽事如何協助游泳運動走出奧運這座「高山」。",
@@ -23,91 +179,39 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/471e/live/b4dc7980-fd8d-11f1-857b-116d6e26972c.jpg",
-          "alt": "Archie Self"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/35c9/live/f7eb6fc0-fe40-11f1-857b-116d6e26972c.jpg",
+          "alt": "Which striker will Manchester United target in January?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a7ad/live/2bf0b8f0-fd85-11f1-857b-116d6e26972c.jpg",
-          "alt": "Theo Walcott &amp; Gabriel Martinelli"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f8c/live/d006bda0-fe1f-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Jude Bellingham"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/70b7/live/2da3f360-fd26-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Mikel Arteta"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27e4/live/3017e870-fe09-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jude Bellingham"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4904/live/daddda30-fd41-11f1-857b-116d6e26972c.jpg",
-          "alt": "Player lying on football pitch"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/16dd/live/5fc66fe0-fe38-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Harvey Barnes has clocked a speed over 36km/h"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d03f/live/5336f280-fd35-11f1-857b-116d6e26972c.jpg",
-          "alt": "Pochettino"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/151a/live/fe0380c0-fe2a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Commentator John Murray wearing a Mexican wrestling mask"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4e88/live/549cbfe0-fd3c-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Jake Paul"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/de8f/live/c6d0db60-fdf4-11f1-857b-116d6e26972c.jpg",
+          "alt": "Lionel Messi celebrates goal with Carlos Tevez"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1895/live/ef00fc00-fd31-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Beau Greaves celebrates"
-        }
-      ],
-      "featured": true,
-      "slug": "dfeecda4ae484"
-    },
-    {
-      "title": "游泳教練性侵案未納入重大保障審查",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-12-18T06:14:58.000Z",
-      "summary": "英格蘭游泳總會擴大審查範圍，因有案件被遺漏，包括一名教練與兩名未成年少女發生性關係的案件。",
-      "sourceName": "BBC 運動（游泳）",
-      "sourceId": "bbc-swimming",
-      "images": [
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1408/cpsprodpb/2c37/live/b090d4d0-f3c3-11f1-aa6d-cfaee771ca81.png",
-          "alt": "An anonymous female swimmer is in a pool wearing a costume and a white swimming hat and googles, with one arm outstretched, part way through the front crawl. She is in a single lane. There is one person right at the back of the image in the water but they are largely obscured."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1800/cpsprodpb/27b7/live/e92718b0-f966-11f1-a11e-7d1d67700488.png",
-          "alt": "A woman with her back to the camera, at a kitchen sink, looking out of the window"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/0e0e/live/91a1a180-f968-11f1-aa4a-73337801dd7a.jpg",
-          "alt": "A woman in a pool with a black swimming cap on, she is smiling and clapping her hands"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1680/cpsprodpb/fac2/live/01070120-f967-11f1-8195-9b194497d3ab.png",
-          "alt": "A woman with long blonde hair sits looking directly at the camera, she is wearing a black dress with gold buttons."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1056/cpsprodpb/cccc/live/5b7b12d0-9605-11ef-9d0c-9b4bc915e092.jpg",
-          "alt": "A woman in a white swimming hat and multicoloured costume, underwater in a pool. She is alone, on her back and her feet are touching the side - she is about to push off with her arms outstretched above her head"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dbbb/live/6c5a02c0-347d-11f0-8947-7d6241f9fce9.jpg",
-          "alt": "Headshot of Rūta Meilutytė at her medal ceremony in 2012. She has long,straight hair and is wearing a white, zipped tracksuit top. She is holding up a gold medal with a purple ribbon."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1022/production/_123303140_e4bc4d12-6a41-4ff0-9c6f-f606aef2d985.jpg",
-          "alt": "Woman at the edge of a swimming pool - stock photo"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/795b/live/be0d9010-fdd4-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A man with Down&#x27;s Syndrome and a football player"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8d44/live/facb3df0-fdce-11f1-857b-116d6e26972c.jpg",
-          "alt": "A man carrying a plank of wood"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/46b1/live/9fa7d490-fd85-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Joanne Young - a woman with long dark hair"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d687/live/ef3f4740-faf1-11f1-857b-116d6e26972c.jpg",
+          "alt": "James Hill (inset) and Marcus Tavernier"
         }
       ],
       "featured": false,
-      "slug": "d29b3a45d9819"
+      "slug": "dfeecda4ae484"
     },
     {
-      "title": "「特殊教育需要支援應按兒童需要，而非預算釐定」",
+      "title": "「特殊教育需要支援應按兒童需要而非預算決定」",
       "url": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T00:00:08.000Z",
       "summary": "教育管理局表示，近年用於特殊教育需要支援的開支大幅增加。",
@@ -135,34 +239,86 @@
           "alt": "A classroom with four red cups on a table, each filled with colouring pencils."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/795b/live/be0d9010-fdd4-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A man with Down&#x27;s Syndrome and a football player"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f72d/live/00757310-fe97-11f1-857b-116d6e26972c.jpg",
+          "alt": "A view of a so-called &#x27;Cold Moon&#x27; appearing behind Christmas lights."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8d44/live/facb3df0-fdce-11f1-857b-116d6e26972c.jpg",
-          "alt": "A man carrying a plank of wood"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ff5c/live/bdc1e1a0-fe43-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Joanne Young looks down the camera in a red top and has dark hair."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/46b1/live/9fa7d490-fd85-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Joanne Young - a woman with long dark hair"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0c1e/live/eea1b890-fe2f-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "A man with long brown hair and a long brown beard with an arm sling on looks past the camera."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8131/live/c9faae70-fdd0-11f1-857b-116d6e26972c.jpg",
-          "alt": "A man holds a little girl"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d9b1/live/f5f61520-fe50-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jenson Huang, a man with short grey hair and glasses, in a leather jacket"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e755/live/2bac98f0-fd62-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Philip Young custody mugshot"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f727/live/b092b8e0-fdf0-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "A person sits with their hands clasped together and a blurred out figure in the corner of the screen."
         }
       ],
       "featured": false,
       "slug": "d2deceb8a9cb2"
     },
     {
-      "title": "無障礙全接觸：殘疾新聞與心理健康",
+      "title": "威芬在北京奪得800米自由泳銀牌",
+      "url": "https://www.bbc.co.uk/sport/swimming/articles/cmpw40yzn009o?at_medium=RSS&at_campaign=rss",
+      "publishedAt": "2026-12-05T13:09:57.000Z",
+      "summary": "愛爾蘭選手丹尼爾·威芬在世界短池（25米）游泳錦標賽男子800米自由泳中屈居山姆·肖特之後，奪得個人第二枚銀牌。",
+      "sourceName": "BBC 運動（游泳）",
+      "sourceId": "bbc-swimming",
+      "images": [
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/6911/live/e0338530-f0ac-11f1-bc8d-79584d2d9d2b.jpg",
+          "alt": "Daniel Wiffen"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/35c9/live/f7eb6fc0-fe40-11f1-857b-116d6e26972c.jpg",
+          "alt": "Which striker will Manchester United target in January?"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f8c/live/d006bda0-fe1f-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Jude Bellingham"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/27e4/live/3017e870-fe09-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jude Bellingham"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/16dd/live/5fc66fe0-fe38-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Harvey Barnes has clocked a speed over 36km/h"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/151a/live/fe0380c0-fe2a-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Commentator John Murray wearing a Mexican wrestling mask"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/de8f/live/c6d0db60-fdf4-11f1-857b-116d6e26972c.jpg",
+          "alt": "Lionel Messi celebrates goal with Carlos Tevez"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d687/live/ef3f4740-faf1-11f1-857b-116d6e26972c.jpg",
+          "alt": "James Hill (inset) and Marcus Tavernier"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/405c/live/c7c46a80-fdf1-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Jake Fraser-McGurk"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pvklrt.jpg",
+          "alt": "Chelsea fan Savage Dan"
+        }
+      ],
+      "featured": false,
+      "slug": "d61569090fb9e"
+    },
+    {
+      "title": "全面關注：殘疾新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "並深入剖析當前所有與殘疾議題相關的政治爭議。",
+      "summary": "深入探討當前所有殘疾政策議題。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -179,114 +335,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "「有人說我不配領取Pip」——殘疾權益倡議者擔憂福利改革辯論",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7ry2v5y32o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-29T14:57:13.000Z",
-      "summary": "Cerys Davage表示，公眾對領取個人獨立津貼（Pip）人士的態度越來越敵視。",
-      "sourceName": "BBC 新聞（障礙）",
-      "sourceId": "bbc-disability",
-      "images": [
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4fc4/live/67fcbd10-ea86-11f1-a739-457c2295eaba.jpg",
-          "alt": "Young woman with blonde hair, with headphones on holding a microphone."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1536/cpsprodpb/70d3/live/9d39bc80-ea86-11f1-a739-457c2295eaba.jpg",
-          "alt": "Young woman with long blonde hair sat in a wheelchair, in a green dress."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/9078/live/5513eaa0-ea83-11f1-a739-457c2295eaba.jpg",
-          "alt": "A young man with brown facial hair, a dark checked jacket and a black baseball cap looks at the camera. He is standing outside next to a river surrounded by trees."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/804/cpsprodpb/1301/live/d24eb170-ea4d-11f1-99a1-253766e7ad8b.jpg",
-          "alt": "A person in a cream-coloured belted cape-style coat, black trousers and black shoes walks through a large black iron gate beside a red-brick and stone building. The person carries a brown leather shoulder bag."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1920/cpsprodpb/cbbc/live/16591ff0-ea57-11f1-b220-b9f21129b546.jpg",
-          "alt": "Four babies in individual photographs"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1600/cpsprodpb/5a71/live/cf044520-e0fc-11f1-bf0e-b9e6941e1cc7.jpg",
-          "alt": "A teenager smiles at the camera, she is driving a boat and is wearing a coat with an illuminous hood."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/795b/live/be0d9010-fdd4-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A man with Down&#x27;s Syndrome and a football player"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8d44/live/facb3df0-fdce-11f1-857b-116d6e26972c.jpg",
-          "alt": "A man carrying a plank of wood"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/46b1/live/9fa7d490-fd85-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Joanne Young - a woman with long dark hair"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8131/live/c9faae70-fdd0-11f1-857b-116d6e26972c.jpg",
-          "alt": "A man holds a little girl"
-        }
-      ],
-      "featured": false,
-      "slug": "d8b5ed1dc8420"
-    },
-    {
-      "title": "英國、法國及德國推出全新游泳賽事",
-      "url": "https://www.bbc.co.uk/sport/swimming/articles/cmdx1l4xly5no?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-25T17:00:58.000Z",
-      "summary": "英國泳術總會與法國及德國合辦全新「三國盃」，並表示是時候讓「精英游泳賽事作出革新」。",
-      "sourceName": "BBC 運動（游泳）",
-      "sourceId": "bbc-swimming",
-      "images": [
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/1008/cpsprodpb/5a77/live/91aa2a90-e8e1-11f1-a3b9-79c60ec9ab33.jpg",
-          "alt": "Adam Peaty"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/471e/live/b4dc7980-fd8d-11f1-857b-116d6e26972c.jpg",
-          "alt": "Archie Self"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a7ad/live/2bf0b8f0-fd85-11f1-857b-116d6e26972c.jpg",
-          "alt": "Theo Walcott &amp; Gabriel Martinelli"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/70b7/live/2da3f360-fd26-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Mikel Arteta"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4904/live/daddda30-fd41-11f1-857b-116d6e26972c.jpg",
-          "alt": "Player lying on football pitch"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d03f/live/5336f280-fd35-11f1-857b-116d6e26972c.jpg",
-          "alt": "Pochettino"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4e88/live/549cbfe0-fd3c-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Jake Paul"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1895/live/ef00fc00-fd31-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Beau Greaves celebrates"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d677/live/83c6b8b0-f491-11f1-8195-9b194497d3ab.jpg",
-          "alt": "Archie Self. He is wearing a grey hoodie and holding a dart."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9eab/live/dc1fe400-fd29-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Journalist outside Old Trafford"
-        }
-      ],
-      "featured": false,
-      "slug": "d8d5cd2c4c792"
-    },
-    {
-      "title": "史丹福科學家發現ADHD及焦慮症背後的三種隱藏腦型",
+      "title": "史丹福科學家發現ADHD與焦慮背後的三種隱藏腦型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "研究人員以人工智能分析數千名兒童的腦部掃描，發現ADHD及焦慮症背後有三種獨特腦型，未必符合傳統診斷。這些隱藏的生物模式可在確診前出現，有助提早發現並提供更有效的個人化治療。",
+      "summary": "人工智能分析數千名兒童的腦部掃描，發現ADHD與焦慮背後有三種不同腦型，未能完全歸入傳統診斷。這些隱藏的生物模式可在確診前出現，有助更早發現並提供更有效的個人化治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -303,62 +355,10 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "摩根：轉投曼徹斯特激發獎牌表現",
-      "url": "https://www.bbc.co.uk/sport/swimming/articles/c6x20gd79g99o?at_medium=RSS&at_campaign=rss",
-      "publishedAt": "2026-11-19T17:32:21.000Z",
-      "summary": "什羅普郡泳手奧利·摩根表示，轉到曼徹斯特訓練有助激勵他重拾贏取獎牌的狀態。",
-      "sourceName": "BBC 運動（游泳）",
-      "sourceId": "bbc-swimming",
-      "images": [
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/3840/cpsprodpb/0756/live/dd1e2e80-e42d-11f1-a630-a951c13e48b7.jpg",
-          "alt": "Ollie Morgan of Team England poses for a photo after winning the silver medal in the men&#x27;s 200m backstroke on day three of the Glasgow 2026 Commonwealth Games at Tollcross International Swimming Centre"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/471e/live/b4dc7980-fd8d-11f1-857b-116d6e26972c.jpg",
-          "alt": "Archie Self"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a7ad/live/2bf0b8f0-fd85-11f1-857b-116d6e26972c.jpg",
-          "alt": "Theo Walcott &amp; Gabriel Martinelli"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/70b7/live/2da3f360-fd26-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Mikel Arteta"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4904/live/daddda30-fd41-11f1-857b-116d6e26972c.jpg",
-          "alt": "Player lying on football pitch"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d03f/live/5336f280-fd35-11f1-857b-116d6e26972c.jpg",
-          "alt": "Pochettino"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/4e88/live/549cbfe0-fd3c-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Jake Paul"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1895/live/ef00fc00-fd31-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Beau Greaves celebrates"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d677/live/83c6b8b0-f491-11f1-8195-9b194497d3ab.jpg",
-          "alt": "Archie Self. He is wearing a grey hoodie and holding a dart."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9eab/live/dc1fe400-fd29-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Journalist outside Old Trafford"
-        }
-      ],
-      "featured": false,
-      "slug": "d651d0ecad141"
-    },
-    {
-      "title": "無障礙資訊：殘疾新聞與心理健康",
+      "title": "全面關注：殘疾新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0plb3xx?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-05T00:01:00.000Z",
-      "summary": "以及探討人工智能如何「修飾」面部有差異人士的影像。",
+      "summary": "並調查人工智能如何「修飾」面部差異人士的影像。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -375,10 +375,10 @@
       "slug": "d1def6a2f16e6"
     },
     {
-      "title": "研究190萬人發現ADHD與腸道問題存在驚人關聯",
+      "title": "190萬人研究揭示ADHD與腸胃問題的驚人關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題比率顯著較高有關。ADHD患者出現便秘的機率接近兩倍，患腸易激綜合症的機率高58%，出現遺糞症的機率則超過四倍。",
+      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題比率顯著較高有關。ADHD患者便秘機會接近兩倍，腸易激綜合症機會高58%，遺糞症機會則超過四倍。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -395,10 +395,10 @@
       "slug": "d210a90bf98f9"
     },
     {
-      "title": "ADHD 特徵成長過程中潛藏的健康影響",
+      "title": "帶著 ADHD 特徵成長的潛在健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，兒童時期出現 ADHD 跡象，影響可能遠超學業及行為。研究追蹤近 1.1 萬人由童年至中年，發現 10 歲時 ADHD 特徵明顯者，較可能在中年出現多種身體健康問題及與健康相關的殘障。",
+      "summary": "一項歷時數十年的大型研究顯示，童年出現 ADHD 跡象的影響可能遠超學業與行為。研究人員追蹤近 11,000 人由童年至中年，發現 10 歲時 ADHD 特徵明顯者，較可能出現多種身體健康問題及健康相關殘障。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -415,10 +415,10 @@
       "slug": "dae7f6ecdd7d4"
     },
     {
-      "title": "研究發現 ADHD 的優勢與較佳心理健康有關",
+      "title": "研究發現 ADHD 的優勢與更佳心理健康相關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示 ADHD 較光明的一面：懂得認識並運用自身優勢的成年人，會感到更快樂、更健康，壓力也較少。ADHD 患者較常把創造力、幽默感和高度專注視為個人優勢。運用這些優勢，整體上與較佳生活質素及較少心理健康問題相關。",
+      "summary": "新研究揭示 ADHD 較光明的一面：懂得認清並運用自身優勢的成年人更快樂、健康，壓力亦較低。ADHD 患者更常把創意、幽默和高度專注視為個人優勢；運用這些優勢與更佳生活質素及較少心理健康問題相關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -433,110 +433,6 @@
       ],
       "featured": false,
       "slug": "da31dfb8131ce"
-    },
-    {
-      "title": "機構警告：各國未能預防針對兒童的暴力",
-      "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
-      "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球每年約有一半兒童，即約 10 億名兒童，遭受身體、性或心理暴力，因而受傷、致殘甚至死亡，原因是各國未能落實既定保護策略。世界衛生組織、聯合國兒童基金會及聯合國其他機構今日發表的新報告指出這一情況。",
-      "sourceName": "世衛新聞",
-      "sourceId": "who-news",
-      "images": [
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/logos/en/h-logo-blue.svg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/africa.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/americas.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/eastern-mediterranean.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/europe.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/south-east-asia.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/western-pacific.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/logos/en/h-logo-white.svg",
-          "alt": "world health organization"
-        },
-        {
-          "src": "https://www.who.int/images/default-source/fallback/header-logos/h-logo-blue1820eae93c154e37b2588ab90fdbc17e.svg?sfvrsn=aaed4f35_20",
-          "alt": "World Health Organization"
-        },
-        {
-          "src": "https://cdn.who.int/media/images/default-source/organizational-images/who-logos/hq/world-health-organization-logo-white-horizontal.png",
-          "alt": ""
-        }
-      ],
-      "featured": false,
-      "slug": "dd9e0c110c9dc"
-    },
-    {
-      "title": "為面臨疾病死亡威脅的 1,100 萬名兒童帶來希望",
-      "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
-      "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會已大力支持兒童及青少年健康的新策略方向。該策略整合減少兒童死亡及長期殘障的關鍵措施，並旨在降低每年 140 萬名青少年的死亡人數。去年，兒童及青少年的死亡人數是相關數字的兩倍。",
-      "sourceName": "世衛新聞",
-      "sourceId": "who-news",
-      "images": [
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/logos/en/h-logo-blue.svg",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/africa.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/americas.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/eastern-mediterranean.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/europe.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/south-east-asia.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/regions/western-pacific.png",
-          "alt": ""
-        },
-        {
-          "src": "https://www.who.int/ResourcePackages/WHO/assets/dist/images/logos/en/h-logo-white.svg",
-          "alt": "world health organization"
-        },
-        {
-          "src": "https://www.who.int/images/default-source/fallback/header-logos/h-logo-blue1820eae93c154e37b2588ab90fdbc17e.svg?sfvrsn=aaed4f35_20",
-          "alt": "World Health Organization"
-        },
-        {
-          "src": "https://cdn.who.int/media/images/default-source/organizational-images/who-logos/hq/world-health-organization-logo-white-horizontal.png",
-          "alt": ""
-        }
-      ],
-      "featured": false,
-      "slug": "dc8e44f9bf700"
     }
   ]
 }
