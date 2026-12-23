@@ -170,7 +170,7 @@
 
             <div class="coach-gate-card coach-portal" id="coach-portal">
                 <h2 style="margin:0 0 0.75rem;font-size:1.2rem;color:var(--ocean-deep,#0D2847)">已登入</h2>
-                <p class="coach-note" style="margin-top:0">此瀏覽器分頁期間有效；關閉分頁後需重新輸入登入碼。</p>
+                <p class="coach-note" style="margin-top:0">同一瀏覽器分頁最長有效 12 小時；關閉分頁或登出後需重新輸入登入碼。</p>
                 <div class="coach-portal-links">
                   <a class="btn btn-primary" href="coach-app/index.html">進入會員交流區</a>
                   <button type="button" class="btn btn-secondary" id="coach-logout-btn">登出</button>
@@ -187,8 +187,8 @@
         </div>
     </footer>
 
-    <script src="js/coach-gate.js?v=20261027a"></script>
-    <script src="js/coach-auth.js?v=20261027a"></script>
+    <script src="js/coach-gate.js?v=20261217a"></script>
+    <script src="js/coach-auth.js?v=20261217a"></script>
     <script>
       document.getElementById('coach-join-form').addEventListener('submit', function (e) {
         e.preventDefault();
@@ -201,8 +201,8 @@
       document.getElementById('loading').style.display = 'none';
     </script>
     <script src="js/site-ui.js?v=20261211d" defer></script>
-        <script src="js/site-ui.js?v=20261021e" defer></script>
     <script src="js/share.js?v=20260302a" defer></script>
     <script src="js/analytics.js?v=20260525a" defer></script>
+    <script src="js/security.js"></script>
 </body>
 </html>

@@ -1,15 +1,17 @@
 # 教練分享區 — 登入碼方案
 
-靜態 GitHub Pages：**公開資料**人人可看；**限制內容**需本會發出的登入碼（瀏覽器 `sessionStorage`）。無需 Firebase。
+靜態 GitHub Pages：**公開資料**人人可看；**限制內容**需本會發出的登入碼（瀏覽器 `sessionStorage`，同一分頁最長 **12 小時**）。無需 Firebase。
 
 ## 流程
 
 1. **公開區**（`coach-share.html`）：列出入門連結；訪客可用 WhatsApp **申請登入碼**
-2. **登入**：輸入登入碼 → 進入 `coach-app/`
-3. **限制內容**：深入 `sen-swim-*.html` 會呼叫 `CoachGate.requireCoachAccess()`；未登入導回分享區
+2. **登入**：輸入登入碼 → 進入 `coach-app/`（或 `?next=` 白名單內的限制頁）
+3. **限制內容**：深入 `sen-swim-*.html` 會呼叫 `CoachGate.requireCoachAccess()`；未登入先隱藏正文並導回分享區
 4. **留言**：會員區表單以 WhatsApp 傳給本會（無雲端留言板）
 
-## 更換登入碼
+## 更換／新增／撤銷登入碼
+
+登入碼清單在 [`js/coach-gate.js`](../js/coach-gate.js) 的 `PASS_ENTRIES`（每筆含 `id`、SHA-256 `hash`，可選 `exp`）。
 
 1. 計算 SHA-256 hex（小寫）：
 
@@ -17,17 +19,31 @@
 node -e "console.log(require('crypto').createHash('sha256').update('你的新登入碼','utf8').digest('hex'))"
 ```
 
-2. 更新 [`js/coach-gate.js`](../js/coach-gate.js) 內的 `PASS_HASH`
-3. 推送後等 Pages 部署；關閉舊分頁後舊 session 即失效
+2. **新增**：在 `PASS_ENTRIES` 加一筆，例如：
 
-**注意：** 靜態站無法做到真正「伺服器端保密」；登入碼＋`noindex` 是降低外洩與搜尋曝光。勿把含敏感學員資料的內容放上網。明文登入碼**不要**寫進倉庫。
+```js
+{ id: 'cohort-2026-04', hash: '……hex……', exp: '2026-12-31T16:00:00.000Z' }
+```
+
+   - 無 `exp`：長期有效（直到從清單刪除）
+   - 有 `exp`：過期後無法再登入；已開分頁下次檢查時亦會失效
+
+3. **撤銷**：從 `PASS_ENTRIES` **刪除**該筆（或把 `exp` 改成已過期的時間）後推送部署。之後該碼在下次開啟限制頁／會員區時失效。
+
+4. **更換預設碼**：更新 `id: 'default'` 那筆的 `hash`；關閉舊分頁或等 12 小時工作階段到期後，舊碼即不可再用。
+
+5. 推送後等 Pages 部署；腳本網址 `?v=` 有更新時，請強制重新整理。
+
+**注意：** 明文登入碼**不要**寫進倉庫。
 
 ## 門檻性質（必讀）
 
 登入碼是**禮貌門檻／減少誤入**，不是機密級保護：
 
 - 限制頁的**全文仍寫在公開部署的 HTML**；任何人可「檢視原始碼」或直接下載該 URL 讀到正文。
-- `PASS_HASH` 在 [`js/coach-gate.js`](../js/coach-gate.js)，只能驗證輸入是否正確，無法阻止已取得 HTML 的人閱讀。
+- `PASS_ENTRIES` 的雜湊在 [`js/coach-gate.js`](../js/coach-gate.js)，只能驗證輸入是否正確，無法阻止已取得 HTML 的人閱讀。
+- 工作階段存的是對應雜湊與到期時間；舊版字面值 `1` 已不再視為已登入。
+- 連續輸錯 8 次會在同一分頁暫停約 60 秒（僅減慢頁面試碼）。
 - 適合：教練教材、課堂策略等「不想被搜尋引擎／路過訪客輕易點開」的內容。
 - **不適合**：學員個資、未公開教案、合約或必須保密的原文。此類內容不要放進 GitHub Pages 的 HTML。
 
@@ -45,3 +61,5 @@ node -e "console.log(require('crypto').createHash('sha256').update('你的新登
 ```bash
 node automation/generate-content-pages.mjs
 ```
+
+（會覆寫根目錄對應 HTML；若已手動調整導覽／樣式，產生後請再核對。）

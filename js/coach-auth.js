@@ -42,12 +42,18 @@
       var btn = form.querySelector('button[type="submit"]');
       if (btn) btn.disabled = true;
       CoachGate.verifyPasscode(code)
-        .then(function (ok) {
+        .then(function (result) {
+          /* 相容舊版回傳 boolean */
+          var ok = result === true || (result && result.ok === true);
           if (!ok) {
-            if (errEl) errEl.textContent = '登入碼不正確，請向本會 WhatsApp 索取。';
+            var msg =
+              (result && result.message) ||
+              (result && result.reason === 'expired'
+                ? '此登入碼已停用或過期，請向本會 WhatsApp 索取新碼。'
+                : '登入碼不正確，請向本會 WhatsApp 索取。');
+            if (errEl) errEl.textContent = msg;
             return;
           }
-          CoachGate.setUnlocked(true);
           goNext();
         })
         .catch(function (err) {

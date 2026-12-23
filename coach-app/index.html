@@ -8,9 +8,11 @@
   <link rel="icon" type="image/svg+xml" href="../images/icons/app-icon.svg">
   <link rel="stylesheet" href="../css/style.css?v=20261211d">
   <link rel="stylesheet" href="coach-app.css?v=4">
+  <style id="coach-gate-lock">html[data-coach-locked] body>*:not(#coach-js-required){visibility:hidden!important}#coach-js-required{display:none;max-width:36rem;margin:3rem auto;padding:1.5rem;font-family:sans-serif;line-height:1.7}html[data-coach-locked] #coach-js-required{display:block!important;visibility:visible!important}</style>
+  <script>document.documentElement.setAttribute('data-coach-locked','1');</script>
 </head>
 <body>
-</div>
+  <p id="coach-js-required">請啟用 JavaScript 後重新整理，或前往 <a href="../coach-share.html">教練分享區</a> 輸入登入碼。</p>
   <header class="coach-app-bar">
     <div class="coach-app-bar-inner">
       <a href="../coach-share.html" class="coach-app-brand">
@@ -74,7 +76,7 @@
     </section>
   </main>
 
-  <script src="../js/coach-gate.js?v=20261027a"></script>
+  <script src="../js/coach-gate.js?v=20261217a"></script>
   <script>
     (function () {
       var loading = document.getElementById('loading');
@@ -83,6 +85,7 @@
         CoachGate && CoachGate.requireCoachAccess();
         return;
       }
+      CoachGate.revealGatedContent();
       hideLoading();
 
       document.getElementById('coach-logout').addEventListener('click', function () {

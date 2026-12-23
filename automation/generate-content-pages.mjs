@@ -173,9 +173,14 @@ function shell({ title, description, keywords, bodyHtml, file, gated = false }) 
   const robots = gated
     ? `\n    <meta name="robots" content="noindex, nofollow">`
     : '';
+  const gateLockHead = gated
+    ? `
+    <style id="coach-gate-lock">html[data-coach-locked] body>*:not(#coach-js-required){visibility:hidden!important}#coach-js-required{display:none;max-width:36rem;margin:3rem auto;padding:1.5rem;font-family:sans-serif;line-height:1.7}html[data-coach-locked] #coach-js-required{display:block!important;visibility:visible!important}</style>
+    <script>document.documentElement.setAttribute('data-coach-locked','1');</script>`
+    : '';
   const gateScripts = gated
     ? `
-    <script src="js/coach-gate.js?v=20261027a"></script>
+    <script src="js/coach-gate.js?v=20261217a"></script>
     <script>window.CoachGate&&CoachGate.requireCoachAccess();</script>`
     : '';
   const coachBar = gated
@@ -184,6 +189,10 @@ function shell({ title, description, keywords, bodyHtml, file, gated = false }) 
   · <button type="button" id="coach-page-logout" style="border:0;background:none;color:var(--ocean-blue);cursor:pointer;font:inherit;padding:0">登出</button>
 </div>
 <script>document.getElementById('coach-page-logout')?.addEventListener('click',function(){CoachGate&&CoachGate.logout();});</script>`
+    : '';
+  const gateHint = gated
+    ? `<p id="coach-js-required">請啟用 JavaScript 後重新整理，或前往 <a href="coach-share.html">教練分享區</a> 輸入登入碼。</p>
+`
     : '';
   return `<!DOCTYPE html>
 <html lang="zh-Hant-HK">
@@ -194,10 +203,10 @@ function shell({ title, description, keywords, bodyHtml, file, gated = false }) 
     <meta name="keywords" content="${keywords}">
     <title>${title}</title>${robots}
     <link rel="icon" type="image/svg+xml" href="images/icons/app-icon.svg">
-    <link rel="stylesheet" href="${CSS_HREF}">
+    <link rel="stylesheet" href="${CSS_HREF}">${gateLockHead}
 </head>
 <body>
-<div class="nav-backdrop" id="nav-backdrop"></div>
+${gateHint}<div class="nav-backdrop" id="nav-backdrop"></div>
 ${renderHeader({ active: activeFromFile(file) })}
 ${coachBar}
     ${bodyHtml}
