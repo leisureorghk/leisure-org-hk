@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T07:05:00.114Z",
+  "updatedAt": "2026-12-25T07:26:59.251Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "為何女性成年後才發現自己患有 ADHD？",
+      "title": "為何女性到成年後才發現自己患有 ADHD？",
       "url": "https://www.bbc.co.uk/news/videos/cmrrrl188n74o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T11:35:30.000Z",
-      "summary": "克洛伊・勞倫斯二十出頭時確診 ADHD，其後再獲診斷為自閉症，終於能理解自己一直以來的行為。",
+      "summary": "Chloe Lawrence 二十出頭時確診 ADHD，後來再確診自閉症，終於能理解自己一直以來的行為。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -15,16 +15,24 @@
           "alt": "Blonde woman wth black top looking at camera"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf95/live/d4b2d480-ff67-11f1-83aa-1be806eb3ef7.jpg",
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Steve Rosenberg reports from Russia"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg",
+          "alt": "Two women standing next to each other during interview on the street. One has short blonde hair and wears a white beanie, on the left, and the one on the right, has long dark hair"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3af1/live/5f034340-ff72-11f1-857b-116d6e26972c.jpg",
+          "alt": "People dressed as Santa Claus skiing in Switzerland"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fca6/live/5386cc90-ff6c-11f1-b462-6bbda1ac84cb.jpg",
           "alt": "Clint Eastwood pictured in 1986 in Carmel on the day he was elected as Major wearing a beige suit, cream shirt and and dark purple tie against a green background smiling to the left"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/18e9/live/5bbd11d0-fed6-11f1-857b-116d6e26972c.jpg",
           "alt": "Left, Paul Adams stands in the recreation ground. Right, a woman clambers down destroyed steps."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ae51/live/b2cb4150-fe80-11f1-903c-8ff8f294da8d.jpg",
-          "alt": "Clint Eastwood in 1967"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
@@ -41,24 +49,16 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/476c/live/bb987400-fd69-11f1-857b-116d6e26972c.jpg",
           "alt": "Andrew Mountbatten-Windsor, a man with short grey hair in a dark suit"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/92af/live/f0b88850-fd37-11f1-bbf3-2f61110603a9.jpg",
-          "alt": "Singer Frankie Valli on the Hollywood Walk of Fame posing for pictures from paparazzi. He is wearing a blue t-shirt underneath a black blazer and sunglasses and has his arms outstretched while facing the camera"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b191/live/21fbdad0-fd0a-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A drone on the ground at night with a package attached to its underside"
         }
       ],
       "featured": true,
       "slug": "d229a31a7dd1c"
     },
     {
-      "title": "「我以前很害怕聖誕節」——運動員面對節日挑戰的經歷",
+      "title": "「我以前很怕過聖誕」——運動員面對節日挑戰的經歷",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T06:31:41.000Z",
-      "summary": "前英國游泳運動員安珀・基根向 BBC 體育講述，為何聖誕期間對運動員而言可能格外艱難；她曾受飲食失調困擾。",
+      "summary": "前英國泳手 Amber Keegan 向 BBC Sport 表示，聖誕期間對運動員而言可能很難熬，她亦曾與飲食失調搏鬥。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -71,46 +71,46 @@
           "alt": "Amber Keegan sat on a stage wearing a microphone. She is wearing a black dress with a pearl necklace around her neck."
         },
         {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0413/live/e131d570-f7ca-11f1-8195-9b194497d3ab.jpg",
+          "alt": "Kelly Cates smiles above cut outs of Macaulay Culkin, Hugh Grant and Danny Devito"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2a8/live/c7987780-fdfc-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Conor Gallagher, James Maddison and Sandro Tonali"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b500/live/7248fdf0-e4f6-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Aston Villa and German midfielder Leon Goretzka shows BBC Sport his Christmas dinner"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e809/live/5b9b2880-ffb3-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Sone Aluko"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6d63/live/61b719d0-ff8c-11f1-857b-116d6e26972c.jpg",
+          "alt": "David Moyes"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e5aa/live/3880ff80-fd5d-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Angry Ginge with a santa hat on"
+        },
+        {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8bf0/live/322af070-fefa-11f1-83aa-1be806eb3ef7.jpg",
           "alt": "Jake Paul pushes Cedric Doumbe at weigh-in"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b535/live/f0b13890-fee8-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Xabi Alonso in favor of a winter Break in the Premier League"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/93ae/live/550429c0-fee8-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Mikel Arteta"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b81/live/854e9e80-fed4-11f1-857b-116d6e26972c.jpg",
-          "alt": "Ollie Robinson celebrating a wicket. He is wearing a white England shirt."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0922/live/46fc8410-fed1-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Maresca and Donnarumma"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f8ac/live/1c7988f0-fec7-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Rafael Jodar. He is wearing a red shirt."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cdb3/live/d376bf30-feb0-11f1-857b-116d6e26972c.jpg",
-          "alt": "Keely Hodgkinson at BBC Sports Personality of the Year"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6d80/live/8f37c170-fece-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Thierno Barry of Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b64a/live/248598f0-f7e6-11f1-a11e-7d1d67700488.jpg",
+          "alt": "Josh Kerr"
         }
       ],
       "featured": false,
       "slug": "df9485b39a05f"
     },
     {
-      "title": "少年咸美頓在都柏林刷新愛爾蘭紀錄",
+      "title": "少年 Hamilton 在都柏林刷新愛爾蘭紀錄",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cm9qqgx74711o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T21:30:29.000Z",
-      "summary": "北愛爾蘭少年馬修・咸美頓在愛爾蘭冬季錦標賽贏得男子及公開組 100 米蝶泳，並打破全國紀錄。",
+      "summary": "北愛爾蘭少年 Matthew Hamilton 在愛爾蘭冬季錦標賽奪得男子及公開組 100 米蝶泳冠軍，並刷新全國紀錄。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -119,50 +119,50 @@
           "alt": "Matthew Hamilton"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0ps53fl.jpg",
-          "alt": "Fulham&#x27;s Shea Charles, Spurs&#x27; Conor Gallagher, Everton&#x27;s James Tarkowski and Sunderland&#x27;s  Noah Sadiki, all wearing Christmas hats"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0413/live/e131d570-f7ca-11f1-8195-9b194497d3ab.jpg",
+          "alt": "Kelly Cates smiles above cut outs of Macaulay Culkin, Hugh Grant and Danny Devito"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0ptcm55.jpg",
-          "alt": "Bournemouth owner Bill Foley attends local pub with fans before a game"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2a8/live/c7987780-fdfc-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Conor Gallagher, James Maddison and Sandro Tonali"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b500/live/7248fdf0-e4f6-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Aston Villa and German midfielder Leon Goretzka shows BBC Sport his Christmas dinner"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e809/live/5b9b2880-ffb3-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Sone Aluko"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6d63/live/61b719d0-ff8c-11f1-857b-116d6e26972c.jpg",
+          "alt": "David Moyes"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e5aa/live/3880ff80-fd5d-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Angry Ginge with a santa hat on"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8bf0/live/322af070-fefa-11f1-83aa-1be806eb3ef7.jpg",
           "alt": "Jake Paul pushes Cedric Doumbe at weigh-in"
         },
         {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b64a/live/248598f0-f7e6-11f1-a11e-7d1d67700488.jpg",
+          "alt": "Josh Kerr"
+        },
+        {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b535/live/f0b13890-fee8-11f1-83aa-1be806eb3ef7.jpg",
           "alt": "Xabi Alonso in favor of a winter Break in the Premier League"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/93ae/live/550429c0-fee8-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Mikel Arteta"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b81/live/854e9e80-fed4-11f1-857b-116d6e26972c.jpg",
-          "alt": "Ollie Robinson celebrating a wicket. He is wearing a white England shirt."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0922/live/46fc8410-fed1-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Maresca and Donnarumma"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f8ac/live/1c7988f0-fec7-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Rafael Jodar. He is wearing a red shirt."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cdb3/live/d376bf30-feb0-11f1-857b-116d6e26972c.jpg",
-          "alt": "Keely Hodgkinson at BBC Sports Personality of the Year"
         }
       ],
       "featured": false,
       "slug": "d4f6d821fc221"
     },
     {
-      "title": "游泳運動如何突破奧運以外的目光",
+      "title": "游泳運動如何跳出奧運框架吸引目光",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T06:26:40.000Z",
-      "summary": "BBC 體育探討兩項賽事如何協助游泳運動走出奧運這座「高山」，吸引更多關注。",
+      "summary": "BBC Sport 探討兩項賽事如何協助游泳運動在奧運這座「高山」以外尋求發展。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -179,39 +179,39 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0ps53fl.jpg",
-          "alt": "Fulham&#x27;s Shea Charles, Spurs&#x27; Conor Gallagher, Everton&#x27;s James Tarkowski and Sunderland&#x27;s  Noah Sadiki, all wearing Christmas hats"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0413/live/e131d570-f7ca-11f1-8195-9b194497d3ab.jpg",
+          "alt": "Kelly Cates smiles above cut outs of Macaulay Culkin, Hugh Grant and Danny Devito"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0ptcm55.jpg",
-          "alt": "Bournemouth owner Bill Foley attends local pub with fans before a game"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2a8/live/c7987780-fdfc-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Conor Gallagher, James Maddison and Sandro Tonali"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b500/live/7248fdf0-e4f6-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Aston Villa and German midfielder Leon Goretzka shows BBC Sport his Christmas dinner"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e809/live/5b9b2880-ffb3-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Sone Aluko"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6d63/live/61b719d0-ff8c-11f1-857b-116d6e26972c.jpg",
+          "alt": "David Moyes"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e5aa/live/3880ff80-fd5d-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Angry Ginge with a santa hat on"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8bf0/live/322af070-fefa-11f1-83aa-1be806eb3ef7.jpg",
           "alt": "Jake Paul pushes Cedric Doumbe at weigh-in"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b535/live/f0b13890-fee8-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Xabi Alonso in favor of a winter Break in the Premier League"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/93ae/live/550429c0-fee8-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Mikel Arteta"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b81/live/854e9e80-fed4-11f1-857b-116d6e26972c.jpg",
-          "alt": "Ollie Robinson celebrating a wicket. He is wearing a white England shirt."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0922/live/46fc8410-fed1-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Maresca and Donnarumma"
         }
       ],
       "featured": false,
       "slug": "dfeecda4ae484"
     },
     {
-      "title": "「特殊教育需要支援應按兒童需要而非預算決定」",
+      "title": "「特殊教育需要支援應按兒童需要而定，而非取決於預算」",
       "url": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T00:00:08.000Z",
       "summary": "教育管理局表示，近年用於特殊教育需要支援的開支大幅增加。",
@@ -239,34 +239,34 @@
           "alt": "A classroom with four red cups on a table, each filled with colouring pencils."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9885/live/c6d197a0-ff05-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "A split screen image. At the top, Clint Eastwood. At the bottom, an album cover from music band Gorillaz."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/38f6/live/457795a0-002d-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Turkey dinner"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9d69/live/2aec9ad0-ff03-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Jake Paul faces off  mixed martial arts fighter Cedric Doumbe during the public weigh-in"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ae48/live/c0668e90-ff71-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "A woman with brown hair holds up a red Christmas jumper with a festive alpaca on it. She is pulling the jumper out of a gift box and has a disgusted expression on her face."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1d47/live/ecce9ea0-fed1-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "A polar bear walks down a snowy street with mountains in the background."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6445/live/78bc7100-ff9d-11f1-857b-116d6e26972c.jpg",
+          "alt": "A colony of black and white Gentoo penguins spread over rocks in Antarctica. Snow is visible on hills in the background."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e5b9/live/c44a8dc0-fe38-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A black and white cat inside a plastic container, stood up pawing at the window"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f5b9/live/55919340-ffc5-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "A young woman with long dark hair speaks into a clip-on mic. She is wearing a Santa hat, a white long-sleeved T-shirt, a pink pinafore dress and a small pendant."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f72d/live/00757310-fe97-11f1-857b-116d6e26972c.jpg",
-          "alt": "A view of a so-called &#x27;Cold Moon&#x27; appearing behind Christmas lights."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5471/live/bf2e1220-ffbf-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "A close-up of an ink sketch of the Gruffalo, drawn in  black ink. The picture is taken over the shoulder of the artists, Axel Scheffler. His hand is visible holding his pen."
         }
       ],
       "featured": false,
       "slug": "d2deceb8a9cb2"
     },
     {
-      "title": "維芬在北京800米自由泳奪銀",
+      "title": "威芬在北京奪得800米自由泳銀牌",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmpw40yzn009o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T13:09:57.000Z",
-      "summary": "愛爾蘭泳手丹尼爾·維芬在世界短池（25米）錦標賽男子800米自由泳屈居薩姆·肖特之後，奪得個人第二枚銀牌。",
+      "summary": "愛爾蘭泳手丹尼爾·威芬在北京舉行的世界短池（25米）游泳錦標賽男子800米自由泳中屈居山姆·肖特之後，奪得個人第二枚銀牌。",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -275,50 +275,50 @@
           "alt": "Daniel Wiffen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0ps53fl.jpg",
-          "alt": "Fulham&#x27;s Shea Charles, Spurs&#x27; Conor Gallagher, Everton&#x27;s James Tarkowski and Sunderland&#x27;s  Noah Sadiki, all wearing Christmas hats"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0413/live/e131d570-f7ca-11f1-8195-9b194497d3ab.jpg",
+          "alt": "Kelly Cates smiles above cut outs of Macaulay Culkin, Hugh Grant and Danny Devito"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0ptcm55.jpg",
-          "alt": "Bournemouth owner Bill Foley attends local pub with fans before a game"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2a8/live/c7987780-fdfc-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Conor Gallagher, James Maddison and Sandro Tonali"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b500/live/7248fdf0-e4f6-11f1-a094-5fdc692f3e33.jpg",
+          "alt": "Aston Villa and German midfielder Leon Goretzka shows BBC Sport his Christmas dinner"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e809/live/5b9b2880-ffb3-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Sone Aluko"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6d63/live/61b719d0-ff8c-11f1-857b-116d6e26972c.jpg",
+          "alt": "David Moyes"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/e5aa/live/3880ff80-fd5d-11f1-83aa-1be806eb3ef7.jpg",
+          "alt": "Angry Ginge with a santa hat on"
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8bf0/live/322af070-fefa-11f1-83aa-1be806eb3ef7.jpg",
           "alt": "Jake Paul pushes Cedric Doumbe at weigh-in"
         },
         {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b64a/live/248598f0-f7e6-11f1-a11e-7d1d67700488.jpg",
+          "alt": "Josh Kerr"
+        },
+        {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b535/live/f0b13890-fee8-11f1-83aa-1be806eb3ef7.jpg",
           "alt": "Xabi Alonso in favor of a winter Break in the Premier League"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/93ae/live/550429c0-fee8-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Mikel Arteta"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3b81/live/854e9e80-fed4-11f1-857b-116d6e26972c.jpg",
-          "alt": "Ollie Robinson celebrating a wicket. He is wearing a white England shirt."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/0922/live/46fc8410-fed1-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Maresca and Donnarumma"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f8ac/live/1c7988f0-fec7-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Rafael Jodar. He is wearing a red shirt."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/cdb3/live/d376bf30-feb0-11f1-857b-116d6e26972c.jpg",
-          "alt": "Keely Hodgkinson at BBC Sports Personality of the Year"
         }
       ],
       "featured": false,
       "slug": "d61569090fb9e"
     },
     {
-      "title": "全方位接觸：殘疾新聞與心理健康",
+      "title": "Access All：殘疾新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "深入探討當前各項殘疾權益政治議題。",
+      "summary": "並深入探討當前所有殘疾政策議題。",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -335,10 +335,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "史丹福科學家發現ADHD與焦慮症背後的三種隱藏腦型",
+      "title": "史丹福科學家發現ADHD與焦慮背後的三種隱藏腦型",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童的腦部掃描，發現三種有別於傳統診斷、與ADHD及焦慮症相關的腦型。這些潛藏的生物模式可能在確診前出現，有望協助及早識別並提供更有效的個人化治療。",
+      "summary": "人工智能分析數千名兒童的腦部掃描，發現ADHD與焦慮背後有三種不同腦型，未必符合傳統診斷。這些潛藏的生物模式可在確診前出現，或有助更早發現並提供更有效的個人化治療。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -355,7 +355,7 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "全方位接觸：殘疾新聞與心理健康",
+      "title": "Access All：殘疾新聞與心理健康",
       "url": "https://www.bbc.co.uk/sounds/play/p0plb3xx?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-05T00:01:00.000Z",
       "summary": "並調查人工智能如何「修飾」面部差異人士的影像。",
@@ -375,10 +375,10 @@
       "slug": "d1def6a2f16e6"
     },
     {
-      "title": "190萬人研究揭示ADHD與腸道問題的驚人關聯",
+      "title": "190萬人研究發現ADHD與腸道問題有驚人關聯",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題比率顯著上升有關。ADHD患者便秘機率接近兩倍，腸易激綜合症機率高58%，遺糞症機率則超過四倍。",
+      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題比率顯著較高。ADHD患者便秘的機會接近兩倍，腸易激綜合症高58%，遺糞症則高出四倍以上。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -395,10 +395,10 @@
       "slug": "d210a90bf98f9"
     },
     {
-      "title": "ADHD 特徵對成長後健康的隱藏影響",
+      "title": "ADHD特徵成長過程中潛藏的健康影響",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，童年出現 ADHD 跡象的影響可能遠超學業和行為問題。研究追蹤近1.1萬人由童年至中年，發現10歲時有明顯 ADHD 特徵者，到了中年更可能出現多種身體健康問題及與健康相關的殘障。",
+      "summary": "一項歷時數十年的大型研究顯示，兒童期出現ADHD徵象的影響可能遠超學業與行為。研究人員追蹤近1.1萬人由童年至中年，發現10歲時ADHD特徵明顯者，較可能出現多種身體健康問題及健康相關殘障。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -415,10 +415,10 @@
       "slug": "dae7f6ecdd7d4"
     },
     {
-      "title": "研究發現 ADHD 的優勢與較佳精神健康有關",
+      "title": "研究發現ADHD的優勢與較佳心理健康有關",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示 ADHD 較光明的一面：能夠認識並運用自身優勢的成年人，會感到更快樂、更健康，壓力也較少。ADHD 患者較常把創意、幽默感和高度專注視為個人優勢。運用這些優勢，整體而言與較佳生活質素及較少精神健康問題有關。",
+      "summary": "新研究揭示ADHD較光明的一面：能認識並發揮自身優勢的成年人，會感到更快樂、更健康，壓力也較少。ADHD患者更常把創意、幽默和高度專注視為個人優勢。運用這些優勢，整體上與較佳生活質素及較少心理健康問題相關。",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -435,10 +435,10 @@
       "slug": "da31dfb8131ce"
     },
     {
-      "title": "機構警告：各國未能預防針對兒童的暴力",
+      "title": "多個機構警告：各國未能預防針對兒童的暴力",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球每年約有一半兒童，即約10億人，遭受身體、性或心理暴力，導致受傷、殘障甚至死亡，原因包括各國未能落實既定的兒童保護策略。這是世界衛生組織、聯合國兒童基金會及聯合國……今日發布的新報告所述。",
+      "summary": "全球每年約有10億名兒童，即一半兒童，遭受身體、性或心理暴力，因各國未能落實既定保護策略而導致受傷、殘障甚至死亡。這是世衛組織、聯合國兒童基金會及聯合國其他機構今日發表的新報告所述。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -487,10 +487,10 @@
       "slug": "dd9e0c110c9dc"
     },
     {
-      "title": "為1100萬名面臨疾病死亡威脅的兒童帶來希望",
+      "title": "為1,100萬名面臨疾病死亡風險的兒童帶來希望",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向。該策略匯集減少兒童死亡和長期殘障的關鍵措施，亦旨在降低每年140萬名青少年死亡的人數。去年，兒童及青少年死亡人數是……的兩倍。",
+      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向。該策略整合減少兒童死亡和長期殘障的關鍵措施，亦旨在降低每年140萬名青少年的死亡人數。去年，兒童及青少年死亡人數是……的兩倍。",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
