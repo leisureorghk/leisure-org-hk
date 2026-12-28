@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:53:10.550Z",
+  "updatedAt": "2026-12-28T07:46:54.438Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
@@ -13,6 +13,18 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/52da/live/40e613f0-fd2a-11f1-857b-116d6e26972c.jpg",
           "alt": "Blonde woman wth black top looking at camera"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
+          "alt": "An astronaut completes engineering work outside of a space station."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Lina Sinjab at a funeral procession in Beirut"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
+          "alt": "Israeli flags and the red light of a flare can be seen at a protest at night."
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
@@ -37,18 +49,6 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b061/live/37aa92e0-0061-11f2-857b-116d6e26972c.jpg",
           "alt": "King Charles, William, Prince of Wales, Kate, Princess of Wales, Prince George, Prince Louis and Princess Charlotte walk into St. Mary Magdalene church"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a98f/live/d6c8b400-ff9a-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "Steve Rosenberg reports from Russia"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "Didj Mick Hopkins - a man wearing a cap and a grey beard - speaks toward camera while filming a selfie video as snow falls all around him outside in Charlotte Pass."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/506d/live/bad93d80-ffec-11f1-b462-6bbda1ac84cb.jpg",
-          "alt": "A split screen: Trump answering phone call on the left; Norad&#x27;s Santa tracker on the right."
         }
       ],
       "featured": true,
@@ -71,36 +71,36 @@
           "alt": "Amber Keegan sat on a stage wearing a microphone. She is wearing a black dress with a pearl necklace around her neck."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/84b1/live/5e700bf0-018b-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Enzo Maresca applauding on the touchline during Manchester City&#x27;s 2-1 win against Newcastle United while wearing an oversized jumper"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9231/live/cb1a7e20-f871-11f1-a11e-7d1d67700488.jpg",
+          "alt": "Mike Jenkins"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1f8b/live/5c71c690-016d-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Rangers manager Derek McInnes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3af4/live/0a225200-024f-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Mark Chapman and Dion Dublin laughing"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/213d/live/1c0acb80-018e-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes and Wayne Rooney"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/559f/live/39869210-0162-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "James Maddison taking part in a post-match interview after Tottenham&#x27;s 1-0 win over Bournemouth"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pwbx66.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5e5/live/4a39cf90-0154-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Joe Root and a boundary peg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aaeb/live/be21ce10-0237-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Man Utd fan Beth Tucker"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/21ee/live/505b0a80-014d-11f2-857b-116d6e26972c.jpg",
-          "alt": "Alejandro Garnacho"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78f1/live/6b9cf380-021a-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Dan Lawrence"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eb8f/live/4ccfec50-016b-11f2-857b-116d6e26972c.jpg",
-          "alt": "Martin O&#x27;Neill"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b767/live/175d7300-0231-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Nottingham Forest fan Ellie Molloson"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d43e/live/26a9a350-015b-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Sunderland&#x27;s Noah Sadiki taking part in a post-match interview after a 2-0 win over Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1cf2/live/bb8725d0-0212-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Manchester United fan"
         }
       ],
       "featured": false,
@@ -119,40 +119,40 @@
           "alt": "Matthew Hamilton"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/84b1/live/5e700bf0-018b-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Enzo Maresca applauding on the touchline during Manchester City&#x27;s 2-1 win against Newcastle United while wearing an oversized jumper"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9231/live/cb1a7e20-f871-11f1-a11e-7d1d67700488.jpg",
+          "alt": "Mike Jenkins"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1f8b/live/5c71c690-016d-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Rangers manager Derek McInnes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3af4/live/0a225200-024f-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Mark Chapman and Dion Dublin laughing"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/213d/live/1c0acb80-018e-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes and Wayne Rooney"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/559f/live/39869210-0162-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "James Maddison taking part in a post-match interview after Tottenham&#x27;s 1-0 win over Bournemouth"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pwbx66.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5e5/live/4a39cf90-0154-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Joe Root and a boundary peg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aaeb/live/be21ce10-0237-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Man Utd fan Beth Tucker"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/21ee/live/505b0a80-014d-11f2-857b-116d6e26972c.jpg",
-          "alt": "Alejandro Garnacho"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78f1/live/6b9cf380-021a-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Dan Lawrence"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eb8f/live/4ccfec50-016b-11f2-857b-116d6e26972c.jpg",
-          "alt": "Martin O&#x27;Neill"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b767/live/175d7300-0231-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Nottingham Forest fan Ellie Molloson"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d43e/live/26a9a350-015b-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Sunderland&#x27;s Noah Sadiki taking part in a post-match interview after a 2-0 win over Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1cf2/live/bb8725d0-0212-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Manchester United fan"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/dd6e/live/cf2feac0-0142-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Ilia Gruev has his head in his hands after scoring an own goal against Aston Villa"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pwbbqn.jpg",
+          "alt": "Chelsea fan Savage Dan"
         }
       ],
       "featured": false,
@@ -179,32 +179,32 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/84b1/live/5e700bf0-018b-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Enzo Maresca applauding on the touchline during Manchester City&#x27;s 2-1 win against Newcastle United while wearing an oversized jumper"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9231/live/cb1a7e20-f871-11f1-a11e-7d1d67700488.jpg",
+          "alt": "Mike Jenkins"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1f8b/live/5c71c690-016d-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Rangers manager Derek McInnes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3af4/live/0a225200-024f-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Mark Chapman and Dion Dublin laughing"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/213d/live/1c0acb80-018e-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes and Wayne Rooney"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/559f/live/39869210-0162-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "James Maddison taking part in a post-match interview after Tottenham&#x27;s 1-0 win over Bournemouth"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pwbx66.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5e5/live/4a39cf90-0154-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Joe Root and a boundary peg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aaeb/live/be21ce10-0237-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Man Utd fan Beth Tucker"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/21ee/live/505b0a80-014d-11f2-857b-116d6e26972c.jpg",
-          "alt": "Alejandro Garnacho"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78f1/live/6b9cf380-021a-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Dan Lawrence"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eb8f/live/4ccfec50-016b-11f2-857b-116d6e26972c.jpg",
-          "alt": "Martin O&#x27;Neill"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b767/live/175d7300-0231-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Nottingham Forest fan Ellie Molloson"
         }
       ],
       "featured": false,
@@ -239,24 +239,24 @@
           "alt": "A classroom with four red cups on a table, each filled with colouring pencils."
         },
         {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5314/live/b41dc920-028a-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "A close-up photo of the former Bangladesh PM Sheikh Hasina dressed in green material draped over her head."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/826a/live/7029d930-021b-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Israeli flags and the red light of a flare can be seen at a protest at night."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b716/live/17a82480-ffa8-11f1-857b-116d6e26972c.jpg",
+          "alt": "Abbie and Alfie together. Abbie is walking Alfie down the road in her wheelchair."
+        },
+        {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8a39/live/34bf6840-01be-11f2-857b-116d6e26972c.jpg",
           "alt": "Home Simpson in a tuxedo"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1ab4/live/b6c995d0-01a6-11f2-857b-116d6e26972c.jpg",
-          "alt": "A close-up image of a black Labrador dog with an orange ball in its mouth"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/f531/live/bce7a7d0-0170-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Smoke rising from a bright light behind trees on a snowy hillside in Finland"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3f05/live/413e59e0-010b-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Paul Adams looks to camera"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2b99/live/91022ad0-0087-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Sarah Keith-Lucas speaks to camera while standing on a balcony at London&#x27;s BBC Broadcasting House with buildings and a cloudy sky in the background."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8e54/live/b92cb720-017a-11f2-857b-116d6e26972c.jpg",
+          "alt": "A crowded British street"
         }
       ],
       "featured": false,
@@ -275,40 +275,40 @@
           "alt": "Daniel Wiffen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/84b1/live/5e700bf0-018b-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Enzo Maresca applauding on the touchline during Manchester City&#x27;s 2-1 win against Newcastle United while wearing an oversized jumper"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9231/live/cb1a7e20-f871-11f1-a11e-7d1d67700488.jpg",
+          "alt": "Mike Jenkins"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1f8b/live/5c71c690-016d-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Rangers manager Derek McInnes"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3af4/live/0a225200-024f-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Mark Chapman and Dion Dublin laughing"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/213d/live/1c0acb80-018e-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes and Wayne Rooney"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/559f/live/39869210-0162-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "James Maddison taking part in a post-match interview after Tottenham&#x27;s 1-0 win over Bournemouth"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pwbx66.jpg",
+          "alt": "Crystal Palace fan Ollie Thomas"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b5e5/live/4a39cf90-0154-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Joe Root and a boundary peg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/aaeb/live/be21ce10-0237-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Man Utd fan Beth Tucker"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/21ee/live/505b0a80-014d-11f2-857b-116d6e26972c.jpg",
-          "alt": "Alejandro Garnacho"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/78f1/live/6b9cf380-021a-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Dan Lawrence"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/eb8f/live/4ccfec50-016b-11f2-857b-116d6e26972c.jpg",
-          "alt": "Martin O&#x27;Neill"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b767/live/175d7300-0231-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Nottingham Forest fan Ellie Molloson"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d43e/live/26a9a350-015b-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Sunderland&#x27;s Noah Sadiki taking part in a post-match interview after a 2-0 win over Everton"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1cf2/live/bb8725d0-0212-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Manchester United fan"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/dd6e/live/cf2feac0-0142-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Ilia Gruev has his head in his hands after scoring an own goal against Aston Villa"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/galileo/p0pwbbqn.jpg",
+          "alt": "Chelsea fan Savage Dan"
         }
       ],
       "featured": false,
