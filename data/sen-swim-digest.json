@@ -1,18 +1,38 @@
 {
-  "updatedAt": "2026-12-29T07:55:14.743Z",
+  "updatedAt": "2026-12-30T07:39:30.571Z",
   "disclaimer": "僅收錄與 SEN／游泳相關之公開 RSS 項目；非繁中標題／摘要經 API 譯為繁中；詳情頁長文翻譯預設關閉以節省用量，圖片連結指向原站；請以「閱讀原文」核對內容與版權歸屬。",
   "items": [
     {
-      "title": "為何女性成年後才發現自己患有 ADHD？",
+      "title": "Why are women discovering they have ADHD as adults?",
       "url": "https://www.bbc.co.uk/news/videos/cmrrrl188n74o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T11:35:30.000Z",
-      "summary": "克洛伊・勞倫斯二十出頭時確診 ADHD，其後再確診自閉症，終於能理解自己多年來的行為。",
+      "summary": "Chloe Lawrence had been diagnosed with ADHD in her early 20s, but after a subsequent autism diagnosis, she felt able to make sense of her behaviour throughout her life.",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/52da/live/40e613f0-fd2a-11f1-857b-116d6e26972c.jpg",
           "alt": "Blonde woman wth black top looking at camera"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Alina Farnandez"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9f0b/live/5879ab60-0420-11f2-b462-6bbda1ac84cb.png",
+          "alt": "A splitscreen image. On the left, Tom Bateman. On the right, inside the UN Security Council meeting."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1c6b/live/17ce1a90-03af-11f2-857b-116d6e26972c.jpg",
+          "alt": "Lava spews from a volcano during an eruption."
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+          "alt": "Split screen with downed Russian missile in Finland covered in snow next to Finnish President Alexander Stubb"
+        },
+        {
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/abf9/live/32196750-02f7-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "A split screen. Left, a black and white image of Fidel Castro at a desk leaning over a microphone. Right, people protesting holding Cuba and US flags outside the White House."
         },
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b248/live/7bad9c00-0357-11f2-b462-6bbda1ac84cb.jpg",
@@ -29,36 +49,16 @@
         {
           "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/7872/live/00063900-0225-11f2-857b-116d6e26972c.jpg",
           "alt": "An astronaut completes engineering work outside of a space station."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1c55/live/d180b020-0214-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Lina Sinjab at a funeral procession in Beirut"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
-          "alt": "Israeli flags and the red light of a flare can be seen at a protest at night."
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
-          "alt": "A woman wearing jeans and a grey t-shirt, and a man wearing a white t-shirt, standing in a kitchen preparing food"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
-          "alt": "A pavement opening up in between a parked car and a grassy hill"
-        },
-        {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c0eb/live/b2ac7140-014a-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Long exposure shows motion blur as people walk past a red sign reading &#x27;sale - up to 50% off&#x27; on a high street in London on Saturday."
         }
       ],
       "featured": true,
       "slug": "d229a31a7dd1c"
     },
     {
-      "title": "「我以前很怕聖誕節」——運動員面對節日挑戰的經歷",
+      "title": "'I used to dread Christmas' - an athlete's experience of festive challenges",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-22T06:31:41.000Z",
-      "summary": "前英國游泳選手安珀・基根向 BBC 體育講述為何聖誕節期間對運動員而言可能很難熬；她曾受進食障礙困擾。",
+      "summary": "Former GB swimmer Amber Keegan tells BBC Sport why the Christmas period can be a difficult time for athletes, having previously struggled with an eating disorder.",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -71,46 +71,46 @@
           "alt": "Amber Keegan sat on a stage wearing a microphone. She is wearing a black dress with a pearl necklace around her neck."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9f/live/a3fd72d0-0306-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Donnarumma kneels on the pitch with his hands on his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/da67/live/7c1f3500-03c4-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Will there be a way back for Donnarumma at Manchester City?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fdcc/live/d1437b00-030f-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Rashford celebrates scoring a goal for Manchester United against Nottingham Forest"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f10/live/a4e114a0-03cd-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Tommy Smith praises Roberto De Zerbi&#x27;s man management"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9f93/live/bf293210-02de-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Trescothick"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e70/live/72e66230-03bd-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Nick Griffin, the Little Plough pub"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/25ee/live/cd5a4d00-02da-11f2-857b-116d6e26972c.jpg",
-          "alt": "Are Arsenal&#x27;s forwards the cause of their defensive problems?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/510d/live/35214200-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Beau Greaves"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe8/live/9a0d3e10-02d7-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Roberto De Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9dce/live/0cb593b0-02d6-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes looking angry with his arms crossed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad03/live/f85ad3d0-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Luke Littler"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8232/live/669d8bf0-02d4-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Szoboszlai playing for Liverpool"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ec3/live/8f34ada0-0383-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Owen Binks with darts fans"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2ae2/live/4435c600-02ce-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "FPL Heisenberg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b925/live/21c081c0-03a8-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Sone Aluko in press conference"
         }
       ],
       "featured": false,
       "slug": "df9485b39a05f"
     },
     {
-      "title": "少年漢密爾頓在都柏林刷新愛爾蘭紀錄",
+      "title": "Teenager Hamilton sets new Irish record in Dublin",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cm9qqgx74711o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-20T21:30:29.000Z",
-      "summary": "北愛爾蘭少年馬修・漢密爾頓在愛爾蘭冬季錦標賽贏得男子及公開組 100 米蝶泳冠軍，並打破全國紀錄。",
+      "summary": "Northern Ireland teenager Matthew Hamilton broke the national record as he won the male and open 100m butterfly at the Irish Winter Championships.",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -119,50 +119,50 @@
           "alt": "Matthew Hamilton"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9f/live/a3fd72d0-0306-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Donnarumma kneels on the pitch with his hands on his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/da67/live/7c1f3500-03c4-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Will there be a way back for Donnarumma at Manchester City?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fdcc/live/d1437b00-030f-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Rashford celebrates scoring a goal for Manchester United against Nottingham Forest"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f10/live/a4e114a0-03cd-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Tommy Smith praises Roberto De Zerbi&#x27;s man management"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9f93/live/bf293210-02de-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Trescothick"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e70/live/72e66230-03bd-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Nick Griffin, the Little Plough pub"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/25ee/live/cd5a4d00-02da-11f2-857b-116d6e26972c.jpg",
-          "alt": "Are Arsenal&#x27;s forwards the cause of their defensive problems?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/510d/live/35214200-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Beau Greaves"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe8/live/9a0d3e10-02d7-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Roberto De Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9dce/live/0cb593b0-02d6-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes looking angry with his arms crossed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad03/live/f85ad3d0-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Luke Littler"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8232/live/669d8bf0-02d4-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Szoboszlai playing for Liverpool"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ec3/live/8f34ada0-0383-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Owen Binks with darts fans"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2ae2/live/4435c600-02ce-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "FPL Heisenberg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b925/live/21c081c0-03a8-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Sone Aluko in press conference"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/918c/live/731f4b30-02ba-11f2-857b-116d6e26972c.jpg",
-          "alt": "Mark Ogden and Nedum Onuoha on the pressure surrounding Manchester United"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3d64/live/72c5b340-039b-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Joe Root"
         }
       ],
       "featured": false,
       "slug": "d4f6d821fc221"
     },
     {
-      "title": "游泳運動如何突破奧運會以外的目光局限",
+      "title": "How swimming is trying to catch the eye beyond the Olympics",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-19T06:26:40.000Z",
-      "summary": "BBC 體育探討兩項賽事如何協助游泳運動走出奧運這座「高山」的陰影。",
+      "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -179,42 +179,42 @@
           "alt": "Head and shoulders view of a wet-faced Adam Ramsay-Peaty, wearing black, blue and purple swimming goggles, pulled up above his eyes, plus a largely red swimming cap featuring a union jack flag image and GBR RAMSAY-PEATY in white lettering"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9f/live/a3fd72d0-0306-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Donnarumma kneels on the pitch with his hands on his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/da67/live/7c1f3500-03c4-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Will there be a way back for Donnarumma at Manchester City?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fdcc/live/d1437b00-030f-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Rashford celebrates scoring a goal for Manchester United against Nottingham Forest"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f10/live/a4e114a0-03cd-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Tommy Smith praises Roberto De Zerbi&#x27;s man management"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9f93/live/bf293210-02de-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Trescothick"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e70/live/72e66230-03bd-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Nick Griffin, the Little Plough pub"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/25ee/live/cd5a4d00-02da-11f2-857b-116d6e26972c.jpg",
-          "alt": "Are Arsenal&#x27;s forwards the cause of their defensive problems?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/510d/live/35214200-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Beau Greaves"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe8/live/9a0d3e10-02d7-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Roberto De Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9dce/live/0cb593b0-02d6-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes looking angry with his arms crossed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad03/live/f85ad3d0-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Luke Littler"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8232/live/669d8bf0-02d4-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Szoboszlai playing for Liverpool"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ec3/live/8f34ada0-0383-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Owen Binks with darts fans"
         }
       ],
       "featured": false,
       "slug": "dfeecda4ae484"
     },
     {
-      "title": "「特殊教育需要支援應按兒童需要而非預算決定」",
+      "title": "'SEN provision should be based on children's needs, not budgets'",
       "url": "https://www.bbc.co.uk/news/articles/cqze776x89g7o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-18T00:00:08.000Z",
-      "summary": "教育管理局表示，近年投放於特殊教育需要支援的資金大幅增加。",
+      "summary": "The EA said there had been a massive rise in the amount of money spent on SEN support in recent years.",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -239,34 +239,34 @@
           "alt": "A classroom with four red cups on a table, each filled with colouring pencils."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/87f9/live/a92751a0-0350-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Julianne Moore has ginger hair and looks confused down the camera."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3249/live/114caf80-03bc-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "A tractor smashes into a shop front."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a839/live/304987b0-0357-11f2-857b-116d6e26972c.jpg",
-          "alt": "Large amounts of snow sitting on top of a tree branch."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f3c/live/42a224d0-041a-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Dr Rosemary Coogan, British astronaut"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a091/live/87067ec0-0355-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "A grey dog with a foot strapping runs between a number of large poles."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/962f/live/80226c90-03aa-11f2-857b-116d6e26972c.jpg",
+          "alt": "A row of people stood chest-deep in water wearing orange life jackets. In the background is a small boat crowded with more people wearing orange life jackets."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2036/live/e11c0f50-0356-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "A meteor passes a colourful sky with trees in the foreground"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/a52b/live/cd834660-041a-11f2-857b-116d6e26972c.jpg",
+          "alt": "Sone Aluko sits speaking to a crowd with a microphone."
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/d2cc/live/fab67840-02c2-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "A woman stands speaking into a microphone with a head covering and glasses."
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2600/live/7e9aff80-0379-11f2-857b-116d6e26972c.jpg",
+          "alt": "ristiano Ronaldo has short dark hair and is wearing a blue blazer over a white t-shirt."
         }
       ],
       "featured": false,
       "slug": "d2deceb8a9cb2"
     },
     {
-      "title": "威芬在北京奪得800米自由泳銀牌",
+      "title": "Wiffen earns 800m freestyle silver in Beijing",
       "url": "https://www.bbc.co.uk/sport/swimming/articles/cmpw40yzn009o?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-05T13:09:57.000Z",
-      "summary": "愛爾蘭泳手丹尼爾·威芬在北京舉行的世界短池（25米）游泳錦標賽男子800米自由泳中，以第二名完成，繼而成為山姆·肖特之後的亞軍，並取得個人第二枚銀牌。",
+      "summary": "Ireland's Daniel Wiffen earns his second silver medal at the World Short Course (25m) Championships as he finishes second behind Sam Short in the men's 800m freestyle in Beijing.",
       "sourceName": "BBC 運動（游泳）",
       "sourceId": "bbc-swimming",
       "images": [
@@ -275,50 +275,50 @@
           "alt": "Daniel Wiffen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/bf9f/live/a3fd72d0-0306-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Donnarumma kneels on the pitch with his hands on his head"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/da67/live/7c1f3500-03c4-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Will there be a way back for Donnarumma at Manchester City?"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/fdcc/live/d1437b00-030f-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Rashford celebrates scoring a goal for Manchester United against Nottingham Forest"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/5f10/live/a4e114a0-03cd-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Tommy Smith praises Roberto De Zerbi&#x27;s man management"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9f93/live/bf293210-02de-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Marcus Trescothick"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/1e70/live/72e66230-03bd-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Nick Griffin, the Little Plough pub"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/25ee/live/cd5a4d00-02da-11f2-857b-116d6e26972c.jpg",
-          "alt": "Are Arsenal&#x27;s forwards the cause of their defensive problems?"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/510d/live/35214200-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Beau Greaves"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ffe8/live/9a0d3e10-02d7-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "Roberto De Zerbi"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/c8e0/live/9adf4640-fd54-11f1-b462-6bbda1ac84cb.jpg",
+          "alt": "Beau Greaves and Michael van Gerwen"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/9dce/live/0cb593b0-02d6-11f2-b462-6bbda1ac84cb.jpg",
-          "alt": "David Moyes looking angry with his arms crossed"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/ad03/live/f85ad3d0-02a8-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Luke Littler"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/8232/live/669d8bf0-02d4-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "Szoboszlai playing for Liverpool"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3ec3/live/8f34ada0-0383-11f2-83aa-1be806eb3ef7.jpg",
+          "alt": "Owen Binks with darts fans"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/2ae2/live/4435c600-02ce-11f2-83aa-1be806eb3ef7.jpg",
-          "alt": "FPL Heisenberg"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/b925/live/21c081c0-03a8-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Sone Aluko in press conference"
         },
         {
-          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/918c/live/731f4b30-02ba-11f2-857b-116d6e26972c.jpg",
-          "alt": "Mark Ogden and Nedum Onuoha on the pressure surrounding Manchester United"
+          "src": "https://ichef.bbci.co.uk/ace/standard/400/cpsprodpb/3d64/live/72c5b340-039b-11f2-b462-6bbda1ac84cb.jpg",
+          "alt": "Joe Root"
         }
       ],
       "featured": false,
       "slug": "d61569090fb9e"
     },
     {
-      "title": "無障礙全方位：殘疾新聞與心理健康",
+      "title": "Access All: Disability News and Mental Health",
       "url": "https://www.bbc.co.uk/sounds/play/p0pr1wpy?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-12-03T00:01:00.000Z",
-      "summary": "並深入檢視當前所有與殘疾相關的政治議題。",
+      "summary": "And a close look at all the disability politics happening now",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -335,10 +335,10 @@
       "slug": "d8ddd2dc931de"
     },
     {
-      "title": "史丹福科學家發現ADHD與焦慮背後的3種隱藏腦型",
+      "title": "Stanford scientists discover 3 hidden brain types behind ADHD and anxiety",
       "url": "https://www.sciencedaily.com/releases/2026/11/261124055713.htm",
       "publishedAt": "2026-11-25T04:11:59.000Z",
-      "summary": "人工智能分析數千名兒童的腦部掃描，發現ADHD與焦慮背後有三種不同腦型，未能完全符合傳統診斷。這些隱藏的生物模式可在確診前出現，有望協助及早發現並提供更有效的個人化治療。",
+      "summary": "An AI-powered analysis of thousands of children's brain scans has revealed three distinct brain types underlying ADHD and anxiety that do not neatly fit traditional diagnoses. These hidden biological patterns can appear before a diagnosis is made, potentially enabling earlier detection and more effective, personalized treatments.",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -355,10 +355,10 @@
       "slug": "d6e234b292265"
     },
     {
-      "title": "無障礙全方位：殘疾新聞與心理健康",
+      "title": "Access All: Disability News and Mental Health",
       "url": "https://www.bbc.co.uk/sounds/play/p0plb3xx?at_medium=RSS&at_campaign=rss",
       "publishedAt": "2026-11-05T00:01:00.000Z",
-      "summary": "以及調查人工智能如何「修飾」面部有差異人士的影像。",
+      "summary": "And the investigation into AI \"touching up\" images of people with facial difference.",
       "sourceName": "BBC 新聞（障礙）",
       "sourceId": "bbc-disability",
       "images": [
@@ -375,10 +375,10 @@
       "slug": "d1def6a2f16e6"
     },
     {
-      "title": "研究190萬人發現ADHD與腸道問題有驚人關聯",
+      "title": "Study of 1.9 million people finds a striking link between ADHD and gut problems",
       "url": "https://www.sciencedaily.com/releases/2026/09/260911003840.htm",
       "publishedAt": "2026-09-11T11:26:08.000Z",
-      "summary": "研究人員分析逾190萬人的數據，發現ADHD與消化問題比率顯著較高。ADHD患者便秘的機率接近兩倍，腸易激綜合症機率高58%，遺糞症機率則超過四倍。",
+      "summary": "Researchers analyzing data from more than 1.9 million people found that ADHD is associated with substantially higher rates of digestive problems. People with ADHD had nearly double the odds of constipation, 58% higher odds of irritable bowel syndrome, and more than four times the odds of encopresis.",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -395,10 +395,10 @@
       "slug": "d210a90bf98f9"
     },
     {
-      "title": "ADHD特徵成長過程中隱藏的健康影響",
+      "title": "The hidden health impact of growing up with ADHD traits",
       "url": "https://www.sciencedaily.com/releases/2026/01/260124073920.htm",
       "publishedAt": "2026-01-24T12:39:20.000Z",
-      "summary": "一項歷時數十年的大型研究顯示，童年ADHD徵狀的影響可能遠超學業和行為。研究追蹤近1.1萬人由童年至中年，發現10歲時ADHD特徵明顯者，較可能出現多种身體健康問題及健康相關殘障，到了……",
+      "summary": "A large, decades-long study suggests that signs of ADHD in childhood may have consequences that extend well beyond school and behavior. Researchers followed nearly 11,000 people from childhood into midlife and found that those with strong ADHD traits at age 10 were more likely to experience multiple physical health problems and health-related disability by t",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -415,10 +415,10 @@
       "slug": "dae7f6ecdd7d4"
     },
     {
-      "title": "研究發現ADHD的優勢與較佳心理健康有關",
+      "title": "Researchers find ADHD strengths linked to better mental health",
       "url": "https://www.sciencedaily.com/releases/2025/12/251223084852.htm",
       "publishedAt": "2025-12-31T15:51:21.000Z",
-      "summary": "新研究揭示ADHD較光明的一面：懂得認識並發揮自身優勢的成年人，會感到更快樂、更健康，壓力亦較少。ADHD患者更傾向把創意、幽默和高度專注視為個人優勢。整體而言，運用這些優勢與較佳生活質素及較少心理健康問題有關。",
+      "summary": "New research reveals a brighter side of ADHD, showing that adults who recognize and use their strengths feel happier, healthier, and less stressed. People with ADHD were more likely to identify traits like creativity, humor, and hyperfocus as personal strengths. Across the board, using these strengths was linked to better quality of life and fewer mental hea",
       "sourceName": "《科學日報》心理與大腦",
       "sourceId": "sciencedaily-mental",
       "images": [
@@ -435,10 +435,10 @@
       "slug": "da31dfb8131ce"
     },
     {
-      "title": "機構警告：各國未能防止針對兒童的暴力",
+      "title": "Countries failing to prevent violence against children, agencies warn",
       "url": "https://www.who.int/news/item/18-06-2020-countries-failing-to-prevent-violence-against-children-agencies-warn",
       "publishedAt": "2020-06-18T13:00:57.000Z",
-      "summary": "全球一半兒童，即每年約10億名兒童，受到身體、性或心理暴力影響，因各國未能落實既定保護策略而遭受傷害、殘障甚至死亡。這是根據世界衛生組織、聯合國兒童基金會及聯合國……今日發布的新報告。",
+      "summary": "Half of the world’s children, or approximately 1 billion children each year are affected by physical, sexual or psychological violence, suffering injuries, disabilities and death, because countries have failed to follow established strategies to protect them. This is according to a new report published today by the World Health Organization (WHO), UNICEF, UN",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
@@ -487,10 +487,10 @@
       "slug": "dd9e0c110c9dc"
     },
     {
-      "title": "為1,100萬名面臨疾病死亡威脅的兒童帶來希望",
+      "title": "Hope for 11 million children facing death from illnesses",
       "url": "https://www.who.int/news/item/26-05-2003-efdef5c2-0e18-435f-a4d3-37757f7b178f",
       "publishedAt": "2020-03-19T09:17:06.000Z",
-      "summary": "世界衛生大會大力支持兒童及青少年健康的新策略方向。該策略整合減少兒童死亡和長期殘障的關鍵措施，亦旨在降低每年140萬名青少年死亡人數。去年死亡的兒童及青少年人數是……的兩倍。",
+      "summary": "The World Health Assembly has given a powerful endorsement to new strategic directions for child and adolescent health. The strategy brings together crucial elements to reduce childhood deaths and long term disability. It also aims to reduce the 1.4 million adolescent deaths each year. Last year, the number of children and adolescents who died was double the",
       "sourceName": "世衛新聞",
       "sourceId": "who-news",
       "images": [
